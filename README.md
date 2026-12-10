@@ -154,4 +154,4 @@ More details on the licenses of the used software [Locale-Emulator](licenses/Loc
 - [ModDB](https://www.moddb.com/members/emuyia)
 - [Email](emuyiahere@gmail.com)
 
-Feel free to join the [White Day Community Discord Server](https://discord.gg/Fp7ywEm).
+Feel free to join the [White Day Community Discord Server](https://discord.gg/mXMwkV6Jyy).
