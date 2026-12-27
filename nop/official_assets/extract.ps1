@@ -192,6 +192,42 @@ function Extract-NopPackages($packages, $outputDir, $label) {
     Write-Host "  ${label}: $extractedCount extracted, $missingCount missing" -ForegroundColor White
 }
 
+# convert extracted text files from EUC-KR to UTF-8, to match the rest of the repo
+function Convert-TextToUtf8($dir, $label) {
+    Write-Header "Converting $label text files to UTF-8"
+
+    $textExtensions = @('.scp', '.scp--', '.txt', '.ini', '.wdb', '.wep', '.mmp', '.dsp', '.bak')
+
+    # both throw on invalid input, instead of replacing characters
+    $utf8 = New-Object System.Text.UTF8Encoding($false, $true)
+    $euckr = [System.Text.Encoding]::GetEncoding(949, [System.Text.EncoderFallback]::ExceptionFallback, [System.Text.DecoderFallback]::ExceptionFallback)
+
+    $converted = 0
+    $failed = 0
+
+    foreach ($file in Get-ChildItem -LiteralPath $dir -Recurse -File -Force) {
+        if ($textExtensions -notcontains $file.Extension.ToLower()) { continue }
+
+        $bytes = [System.IO.File]::ReadAllBytes($file.FullName)
+        if ([Array]::IndexOf($bytes, [byte]0) -ge 0) { continue }  # binary
+
+        # plain ASCII or already UTF-8
+        try { [void]$utf8.GetString($bytes); continue } catch { }
+
+        try {
+            $text = $euckr.GetString($bytes)
+        } catch {
+            Write-Warning "$($file.FullName) is not valid EUC-KR, left as is"
+            $failed++
+            continue
+        }
+        [System.IO.File]::WriteAllBytes($file.FullName, $utf8.GetBytes($text))
+        $converted++
+    }
+
+    Write-Success "$converted files converted, $failed failed"
+}
+
 # cleanup temp files
 function Cleanup-TempFiles {
     Write-Header "Cleaning up"
@@ -222,6 +258,10 @@ Extract-NopPackages $WhiteDayOfficialPackages $WhiteDayOutputDir "White Day"
 
 # extract mod_beanbag packages
 Extract-NopPackages $BeanbagOfficialPackages $BeanbagOutputDir "Oh!Jaemi"
+
+# convert text files to UTF-8
+Convert-TextToUtf8 $WhiteDayOutputDir "White Day"
+Convert-TextToUtf8 $BeanbagOutputDir "Oh!Jaemi"
 
 # cleanup
 Cleanup-TempFiles
