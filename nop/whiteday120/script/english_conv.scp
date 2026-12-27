@@ -8,15 +8,15 @@
 //
 //  (C) Sonnori 2000				english_conv.scp
 //
-//	æğúìman: agneau			last modified: 2001.11.06
+//	ç†±è¡€man: agneau			last modified: 2001.11.06
 //  --------------------------------------------------
 
-e_½Ã°èÀÌº¥Æ®()
+e_ì‹œê³„ì´ë²¤íŠ¸()
 {
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("clock1") + " " + GetObjValue("hour") + GetString("clock2") + " " + GetObjValue("minute") + GetString("clock3"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("clock1") + " " + GetObjValue("hour") + GetString("clock2") + " " + GetObjValue("minute") + GetString("clock3"));
 }
 
-o_°ø»óÀÚ()
+o_ê³µìƒì()
 {	
 	// $verb = GetObjValue("total_ball") > 1 ? "are " : "is ";
 	$verb = "'s ";
@@ -72,10 +72,10 @@ o_°ø»óÀÚ()
 			break;
 	}
 
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", "There" + $verb + $text);
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", "There" + $verb + $text);
 }
 
-o_¹è±¸°ø»óÀÚ()
+o_ë°°êµ¬ê³µìƒì()
 {
 	if(GetObjValue("total") > 1)
 		SetObjValue("InfoText", GetString("ballVolleyP1") + " " + GetObjValue("total") + GetString("ballVolleyP2"));
@@ -83,7 +83,7 @@ o_¹è±¸°ø»óÀÚ()
 		SetObjValue("InfoText", GetString("ballVolleyS1") + " " + GetObjValue("total") + GetString("ballVolleyS2"));
 }
 
-o_Ãà±¸°ø»óÀÚ()
+o_ì¶•êµ¬ê³µìƒì()
 {
 	if(GetObjValue("total") > 1)
 		SetObjValue("InfoText", GetString("ballFootP1") + " " + GetObjValue("total") + GetString("ballFootP2"));
@@ -91,7 +91,7 @@ o_Ãà±¸°ø»óÀÚ()
 		SetObjValue("InfoText", GetString("ballFootS1") + " " + GetObjValue("total") + GetString("ballFootS2"));
 }
 
-o_³ó±¸°ø»óÀÚ()
+o_ë†êµ¬ê³µìƒì()
 {
 	if(GetObjValue("total") > 1)
 		SetObjValue("InfoText", GetString("ballBasketP1") + " " + GetObjValue("total") + GetString("ballBasketP2"));
@@ -99,7 +99,7 @@ o_³ó±¸°ø»óÀÚ()
 		SetObjValue("InfoText", GetString("ballBasketS1") + " " + GetObjValue("total") + GetString("ballBasketS2"));
 }
 
-o_¾ß±¸°ø»óÀÚ()
+o_ì•¼êµ¬ê³µìƒì()
 {
 	if(GetObjValue("total") > 1)
 		SetObjValue("InfoText", GetString("ballBaseP1") + " " + GetObjValue("total") + GetString("ballBaseP2"));
@@ -107,49 +107,49 @@ o_¾ß±¸°ø»óÀÚ()
 		SetObjValue("InfoText", GetString("ballBaseS1") + " " + GetObjValue("total") + GetString("ballBaseS2"));
 }
 
-o_ÀÚÆÇ±â_1()
+o_ìíŒê¸°_1()
 {	
-	if(GetObjValue("item") == "ÄµÄ¿ÇÇ")
-				SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("vend01"));	// s_recheck
+	if(GetObjValue("item") == "ìº”ì»¤í”¼")
+				SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("vend01"));	// s_recheck
 			else
-				SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("vend02"));
+				SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("vend02"));
 }
 
-o_ÀÚÆÇ±â_2()
+o_ìíŒê¸°_2()
 {
 	if(GetObjValue("coin") > 1)
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("vend04") + " " + GetObjValue("coin") + GetString("vend05"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("vend04") + " " + GetObjValue("coin") + GetString("vend05"));
 	else
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("vend04") + " " + GetObjValue("coin") + GetString("vend06"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("vend04") + " " + GetObjValue("coin") + GetString("vend06"));
 }
 
-o_ÀÚÆÇ±â_3()
+o_ìíŒê¸°_3()
 {
 	if(GetObjValue("coin") > 1)
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("vend04") + " " + GetObjValue("coin") + GetString("vend05"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("vend04") + " " + GetObjValue("coin") + GetString("vend05"));
 	else
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("vend04") + " " + GetObjValue("coin") + GetString("vend06"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("vend04") + " " + GetObjValue("coin") + GetString("vend06"));
 }
 
-_Áöµµ()
+_ì§€ë„()
 {
 	switch(GetObjName())
 	{
-		case "º»°ü1±¸¿ª":
+		case "ë³¸ê´€1êµ¬ì—­":
 			$text = GetString("smap01");
 			break;
-		case "º»°ü2±¸¿ª":
+		case "ë³¸ê´€2êµ¬ì—­":
 			$text = GetString("smap02");
 			break;
-		case "½Å°ü":
+		case "ì‹ ê´€":
 			$text = GetString("smap03");
 			break;
-		case "°­´ç":
+		case "ê°•ë‹¹":
 			$text = GetString("smap04");
 			break;
 	}
 
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("smdi01") + $text + GetString("smdi02"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("smdi01") + $text + GetString("smdi02"));
 }
 
  // ------ english banners ------ by hgdagon
@@ -183,34 +183,34 @@ ShowDate()
 }
 LocalBanner()
 {
-	SendMessage("ÀÚ¸·", "XÆÄÀÏÀÚ¸·", "9," + $ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë + "\n" + ShowDate() + "\n\<img src=" + $ÀÚ¸·ÀÌ¹ÌÁö + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
+	SendMessage("ìë§‰", "XíŒŒì¼ìë§‰", "9," + $í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© + "\n" + ShowDate() + "\n\<img src=" + $ìë§‰ì´ë¯¸ì§€ + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
 }
 LocalBannerFirst()
 {
-	SendMessage("ÀÚ¸·", "XÆÄÀÏÀÚ¸·", "9," + $ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë + "\n" + ShowDate() + "\n\<img src=" + $ÀÚ¸·ÀÌ¹ÌÁö + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
+	SendMessage("ìë§‰", "XíŒŒì¼ìë§‰", "9," + $í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© + "\n" + ShowDate() + "\n\<img src=" + $ìë§‰ì´ë¯¸ì§€ + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
 }
 // ShowLocalResult() // ----- already implemented in whiteday.scp
 // {
-// 	switch($ÇöÀç½ºÅ×ÀÌÁö)
+// 	switch($í˜„ì¬ìŠ¤í…Œì´ì§€)
 // 	{
-// 		case "º»°ü1" :
+// 		case "ë³¸ê´€1" :
 // 			$DispStage = GetString("map_0"); 
 // 			break;
-// 		case "º»°ü2" :
+// 		case "ë³¸ê´€2" :
 // 			$DispStage = GetString("map_1");
 // 			break;
-// 		case "½Å°ü" :
+// 		case "ì‹ ê´€" :
 // 			$DispStage = GetString("map_2");
 // 			break;
-// 		case "°­´ç";
+// 		case "ê°•ë‹¹";
 // 			$DispStage = GetString("Map_GYM");
 // 			break;
-// 		case "¹Ì±Ã" :
+// 		case "ë¯¸ê¶" :
 // 			$DispStage = GetString("Map_LAB");
 // 			break;
 // 		default:
 //			break;
 // 	}
-// 	SendMessage("ÀÚ¸·","¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s3") + "\n\1" + $DispStage + " / " + $ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ + "\0");
+// 	SendMessage("ìë§‰","ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s3") + "\n\1" + $DispStage + " / " + $í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© + "\0");
 // }
  // ----------------------------- by hgdagon

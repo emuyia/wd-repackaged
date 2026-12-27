@@ -11,8 +11,8 @@ TrackNum=5
 	TrackType="SCRIPT"
  	EventNum=1
 	Event=0.000	[ 
-RunScript("","_whiteday._¸ÅÅ©·Î½ÃÀÛ");
-SendMessage("ÀÚ¸·", "ÀÚ¸·¼±ÅÃ", GetString("s302"));
+RunScript("","_whiteday._ë§¤í¬ë¡œì‹œì‘");
+SendMessage("ìë§‰", "ìë§‰ì„ íƒ", GetString("s302"));
  ]
 
 	TrackName=""
@@ -24,15 +24,15 @@ SendMessage("ÀÚ¸·", "ÀÚ¸·¼±ÅÃ", GetString("s302"));
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc45_cut02_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc45_cut02_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1394.60 131.60 979.70 Rot=0.00 97.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1394.60 131.60 979.70 Rot=0.00 97.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 
 CutName="cut02"
@@ -42,13 +42,13 @@ TrackNum=8
 	TrackType="SCRIPT"
  	EventNum=2
 	Event=0.000	[ 
-$¼Ò¿µ_È£°¨µµ+=1;
-SendMessage("À¯Àú", "Æó±â", "@¼Ò¿µ´ÙÀÌ¾î¸®");
-SendMessage("¸ÅÅ©·Î´ÙÀÌ¾î¸®_2", "ÆäÀÌµå", "Recursive 0 1 1");
+$ì†Œì˜_í˜¸ê°ë„+=1;
+SendMessage("ìœ ì €", "íê¸°", "@ì†Œì˜ë‹¤ì´ì–´ë¦¬");
+SendMessage("ë§¤í¬ë¡œë‹¤ì´ì–´ë¦¬_2", "í˜ì´ë“œ", "Recursive 0 1 1");
  ]
 	Event=6.643	[ 
-SendMessage("¸ÅÅ©·Î´ÙÀÌ¾î¸®_2", "ÆäÀÌµå", "Recursive 0 0 0");
-SendMessage("¸ÅÅ©·Î", "Play", "cut03");
+SendMessage("ë§¤í¬ë¡œë‹¤ì´ì–´ë¦¬_2", "í˜ì´ë“œ", "Recursive 0 0 0");
+SendMessage("ë§¤í¬ë¡œ", "Play", "cut03");
  ]
 
 	TrackName=""
@@ -61,30 +61,30 @@ SendMessage("¸ÅÅ©·Î", "Play", "cut03");
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut02_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut02_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1395.89 131.60 991.21 Rot=0.00 162.00 0.00 Speed=1.00 Motion="%Sc46_cut02_Èñ¹Î.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1395.89 131.60 991.21 Rot=0.00 162.00 0.00 Speed=1.00 Motion="%Sc46_cut02_í¬ë¯¼.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 	TrackName="d12b_044"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_044" Name="¼Ò¿µ"  ]
+	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_044" Name="ì†Œì˜"  ]
 
 	TrackName="d12b_045"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=3.480	[ Sync=1 Disable=0 Tag="d12b_045" Name="¼Ò¿µ"  ]
+	Event=3.480	[ Sync=1 Disable=0 Tag="d12b_045" Name="ì†Œì˜"  ]
 
-	TrackName="¸ÅÅ©·Î´ÙÀÌ¾î¸®_2"
+	TrackName="ë§¤í¬ë¡œë‹¤ì´ì–´ë¦¬_2"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1405.10 133.16 987.63 Rot=0.00 173.00 -9.00 Speed=1.00 Motion="ÈÖ¸®¸¯" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1405.10 133.16 987.63 Rot=0.00 173.00 -9.00 Speed=1.00 Motion="íœ˜ë¦¬ë¦­" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 
 CutName="cut03"
@@ -95,7 +95,7 @@ TrackNum=6
  	EventNum=1
 	Event=2.800	[ 
 
-SendMessage("ÀÚ¸·", "ÀÚ¸·¼±ÅÃ", GetString("s2010") + " " + $¼º + " " + $ÀÌ¸§ + GetString("s2011"));	// s_recheck
+SendMessage("ìë§‰", "ìë§‰ì„ íƒ", GetString("s2010") + " " + $ì„± + " " + $ì´ë¦„ + GetString("s2011"));	// s_recheck
 
  ]
 
@@ -108,20 +108,20 @@ SendMessage("ÀÚ¸·", "ÀÚ¸·¼±ÅÃ", GetString("s2010") + " " + $¼º + " " + $ÀÌ¸§ + G
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut03_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut03_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 	TrackName="d12b_046"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_046" Name="¼Ò¿µ"  ]
+	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_046" Name="ì†Œì˜"  ]
 
 
 CutName="cut04"
@@ -131,8 +131,8 @@ TrackNum=6
 	TrackType="SCRIPT"
  	EventNum=1
 	Event=2.660	[ 
-SendMessage("Èñ¹Î","NOCLIP","on");
-SendMessage("¸ÅÅ©·Î", "Play", "cut05");
+SendMessage("í¬ë¯¼","NOCLIP","on");
+SendMessage("ë§¤í¬ë¡œ", "Play", "cut05");
  ]
 
 	TrackName=""
@@ -144,20 +144,20 @@ SendMessage("¸ÅÅ©·Î", "Play", "cut05");
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut04_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut04_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 	TrackName="d12b_047"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=0.190	[ Sync=1 Disable=0 Tag="d12b_047" Name="¼Ò¿µ"  ]
+	Event=0.190	[ Sync=1 Disable=0 Tag="d12b_047" Name="ì†Œì˜"  ]
 
 
 CutName="cut05"
@@ -167,7 +167,7 @@ TrackNum=5
 	TrackType="SCRIPT"
  	EventNum=1
 	Event=0.000	[ 
-SendMessage("ÀÚ¸·", "ÀÚ¸·¼±ÅÃ", GetString("s303"));
+SendMessage("ìë§‰", "ìë§‰ì„ íƒ", GetString("s303"));
  ]
 
 	TrackName=""
@@ -179,15 +179,15 @@ SendMessage("ÀÚ¸·", "ÀÚ¸·¼±ÅÃ", GetString("s303"));
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut05_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut05_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 90.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 90.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 
 CutName="cut05-(1)"
@@ -197,10 +197,10 @@ TrackNum=6
 	TrackType="SCRIPT"
  	EventNum=2
 	Event=0.000	[ 
-$¼Ò¿µ_È£°¨µµ+=1;
+$ì†Œì˜_í˜¸ê°ë„+=1;
  ]
 	Event=4.700	[ 
-SendMessage("¸ÅÅ©·Î", "Play", "sc46.cut06");
+SendMessage("ë§¤í¬ë¡œ", "Play", "sc46.cut06");
  ]
 
 	TrackName=""
@@ -212,20 +212,20 @@ SendMessage("¸ÅÅ©·Î", "Play", "sc46.cut06");
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut05-1_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut05-1_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 	TrackName="d12b_048"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_048" Name="¼Ò¿µ"  ]
+	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_048" Name="ì†Œì˜"  ]
 
 
 CutName="cut05-(2)"
@@ -235,10 +235,10 @@ TrackNum=6
 	TrackType="SCRIPT"
  	EventNum=2
 	Event=0.000	[ 
-$¼Ò¿µ_È£°¨µµ-=1;
+$ì†Œì˜_í˜¸ê°ë„-=1;
  ]
 	Event=2.860	[ 
-SendMessage("¸ÅÅ©·Î", "Play", "sc46.cut06");
+SendMessage("ë§¤í¬ë¡œ", "Play", "sc46.cut06");
  ]
 
 	TrackName=""
@@ -250,20 +250,20 @@ SendMessage("¸ÅÅ©·Î", "Play", "sc46.cut06");
 	TrackType="SOUND"
  	EventNum=0
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut05-2_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 983.00 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut05-2_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1394.30 131.60 991.90 Rot=0.00 162.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 	TrackName="d12b_049"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_049" Name="¼Ò¿µ"  ]
+	Event=0.000	[ Sync=1 Disable=0 Tag="d12b_049" Name="ì†Œì˜"  ]
 
 
 CutName="cut06"
@@ -273,16 +273,16 @@ TrackNum=6
 	TrackType="SCRIPT"
  	EventNum=2
 	Event=0.000	[ 
-$¼Ò¿µ_È£°¨µµ-=1;
+$ì†Œì˜_í˜¸ê°ë„-=1;
  ]
 	Event=2.060	[ 
-SendMessage("Èñ¹Î","NOCLIP","off");
-RunScript("","_whiteday._¸ÅÅ©·Î³¡");
-$´ëÈ­´Ü°è = 0;
-$´ëÈ­»óÅÂ= OFF;
-$´ëÈ­_¼Ò¿µ = "_´ëÈ­12B_3";
-//SetTimer(0,"_new._¼Ò¿µ.Ã·ºÎÅÍ *obj ¼Ò¿µ");
-RunScript("¼Ò¿µ", "Ä³¸¯ÅÍ_¼Ò¿µ._¼Ò¿µ.µû¶ó°¡±â");
+SendMessage("í¬ë¯¼","NOCLIP","off");
+RunScript("","_whiteday._ë§¤í¬ë¡œë");
+$ëŒ€í™”ë‹¨ê³„ = 0;
+$ëŒ€í™”ìƒíƒœ= OFF;
+$ëŒ€í™”_ì†Œì˜ = "_ëŒ€í™”12B_3";
+//SetTimer(0,"_new._ì†Œì˜.ì²¨ë¶€í„° *obj ì†Œì˜");
+RunScript("ì†Œì˜", "ìºë¦­í„°_ì†Œì˜._ì†Œì˜.ë”°ë¼ê°€ê¸°");
  ]
 
 	TrackName=""
@@ -293,20 +293,20 @@ RunScript("¼Ò¿µ", "Ä³¸¯ÅÍ_¼Ò¿µ._¼Ò¿µ.µû¶ó°¡±â");
 	TrackName=""
 	TrackType="SOUND"
  	EventNum=1
-	Event=0.900	[ Path="macro/ÀÇÀÚ02.wav" Name=""  ]
+	Event=0.900	[ Path="macro/ì˜ì02.wav" Name=""  ]
 
-	TrackName="¼Ò¿µ"
+	TrackName="ì†Œì˜"
 	TrackType="PUPPET"
  	EventNum=2
-	Event=0.000	[ Sync=1 Pos=1438.90 134.20 982.80 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut06_¼Ò¿µ.MTN" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
-	Event=2.033	[ Sync=1 Pos=1436.40 134.20 957.90 Rot=0.00 276.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1438.90 134.20 982.80 Rot=0.00 174.00 0.00 Speed=1.00 Motion="%Sc46_cut06_ì†Œì˜.MTN" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
+	Event=2.033	[ Sync=1 Pos=1436.40 134.20 957.90 Rot=0.00 276.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
-	TrackName="Èñ¹Î"
+	TrackName="í¬ë¯¼"
 	TrackType="PUPPET"
  	EventNum=1
-	Event=0.000	[ Sync=1 Pos=1384.00 131.60 954.00 Rot=0.00 90.00 0.00 Speed=1.00 Motion="¼­ÀÖ±â" Action="¿öÇÁ+¾Ö´Ï¸ŞÀÌ¼Ç" Loop=0  ]
+	Event=0.000	[ Sync=1 Pos=1384.00 131.60 954.00 Rot=0.00 90.00 0.00 Speed=1.00 Motion="ì„œìˆê¸°" Action="ì›Œí”„+ì• ë‹ˆë©”ì´ì…˜" Loop=0  ]
 
 	TrackName="d12b_050"
 	TrackType="AUDIO"
  	EventNum=1
-	Event=0.230	[ Sync=1 Disable=0 Tag="d12b_050" Name="¼Ò¿µ"  ]
+	Event=0.230	[ Sync=1 Disable=0 Tag="d12b_050" Name="ì†Œì˜"  ]

@@ -1,3 +1,12 @@
 {
-    "dotnet.preferCSharpExtension": true
+    "dotnet.preferCSharpExtension": true,
+    "markdownlint.config": {
+        "MD033": false,
+        "MD041": false
+    },
+    "files.associations": {
+        "*.scp": "javascript",
+        "*.wep": "ini",
+        "**/nop/**/*.txt": "ini"
+    }
 }

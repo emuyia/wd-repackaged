@@ -7,135 +7,135 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000				o_¾îÇĞ½Ç³ìÀ½±â.scp
+//  (C) Sonnori 2000				o_ì–´í•™ì‹¤ë…¹ìŒê¸°.scp
 //
-//	æğúìman: agneau			last update: 2000.10.24
+//	ç†±è¡€man: agneau			last update: 2000.10.24
 //  --------------------------------------------------
 
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "button " + $G_File + ".play");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "cover_case " + $G_File + ".change");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "button " + $G_File + ".play");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "cover_case " + $G_File + ".change");
 
-	SetObjValue("ÇÔº¸±â", 0);
+	SetObjValue("í•¨ë³´ê¸°", 0);
 	SetObjValue("Step", 0);	
 
 	SetObjValue("MotionName" , "");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band 0 0 0");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band_twist 0 0 0");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band 0 0 0");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band_twist 0 0 0");
 
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤»ö","play 128 255 128");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤»ö","stop 255 128 128");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘ìƒ‰","play 128 255 128");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘ìƒ‰","stop 255 128 128");
 
-	if($b_²÷¾îÁøº§Æ® == 1)
-		SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band01 0 0 0");
+	if($b_ëŠì–´ì§„ë²¨íŠ¸ == 1)
+		SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band01 0 0 0");
 
-	switch($½Å°ü_¼¼È¯_º§Æ®¹æÇâ)
+	switch($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥)
 	{		
 		case 1:
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band 0 1 1");
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band 0 1 1");
 			break;
 		case -1:
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band_twist 0 1 1");
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band_twist 0 1 1");
 			break;
 	}
 }
 
 play.pick()
 {
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
-		return "ÀÚµ¿ÈÄÁø";
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
+		return "ìë™í›„ì§„";
 
-	if(GetObjValue("ÇÔº¸±â") == 0 || $¼öÀ§ÃßÀû¸ğµå == ON || $G_LightFactor < $standard_light)
-		return "º¸±â";
+	if(GetObjValue("í•¨ë³´ê¸°") == 0 || $ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON || $G_LightFactor < $standard_light)
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 
 play.click()
 {
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
 	{
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "Á¶ÀÛºÒ°¡.wav");
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s12"));
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì¡°ì‘ë¶ˆê°€.wav");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s12"));
 		return;
 	}
 
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if($½Å°ü_¼¼È¯_À½¾Ç¼±»ı´ÔÀÌº¥Æ® == TRUE)
+	if($ì‹ ê´€_ì„¸í™˜_ìŒì•…ì„ ìƒë‹˜ì´ë²¤íŠ¸ == TRUE)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s79"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s79"));
 		return;
 	}
 
-	if(GetObjValue("ÇÔº¸±â") == 0 || $¼öÀ§ÃßÀû¸ğµå == ON)
+	if(GetObjValue("í•¨ë³´ê¸°") == 0 || $ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s80"));
-		SetObjValue("ÇÔº¸±â",1);
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s80"));
+		SetObjValue("í•¨ë³´ê¸°",1);
 	}	
 	else
 	{
-		if($½Å°ü_¼¼È¯_Å×ÀÌÇÁÀÖ³ª == 1)
+		if($ì‹ ê´€_ì„¸í™˜_í…Œì´í”„ìˆë‚˜ == 1)
 		{
-			if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ == 0)
+			if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ == 0)
 			{
-				SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-				SendMessage("ÀÚ¸·","¿ÍÀÌµå¸ğµå","ÄÑ±â");					
-				SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("recorder"));
+				SendMessage("ìë§‰", "í™œì„±í™”", "");
+				SendMessage("ìë§‰","ì™€ì´ë“œëª¨ë“œ","ì¼œê¸°");					
+				SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("recorder"));
 
-				SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/Ä«¼¼Æ®start.wav");			
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","play 0 -0.2 0.2");
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","play on");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì¹´ì„¸íŠ¸start.wav");			
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","play 0 -0.2 0.2");
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","play on");
 
-				SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s81"));
-//				SendMessage("»ç¿îµå","¿¬ÁÖ","loop,²÷¾îÁøº§Æ®¼Ò¸®,data/sound/Å×ÀÌÇÁµ¹¾Æ°¡´Â¼Ò¸®.wav");
+				SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s81"));
+//				SendMessage("ì‚¬ìš´ë“œ","ì—°ì£¼","loop,ëŠì–´ì§„ë²¨íŠ¸ì†Œë¦¬,data/sound/í…Œì´í”„ëŒì•„ê°€ëŠ”ì†Œë¦¬.wav");
 				SetTimer(2,"end");
 			}
 
-			else if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ == 1)        // Á¤¹æÇâÀ¸·Î °É¾úÀ» °æ¿ì
+			else if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ == 1)        // ì •ë°©í–¥ìœ¼ë¡œ ê±¸ì—ˆì„ ê²½ìš°
 			{
-				SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-				SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");				
-				SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("recorder"));
+				SendMessage("ìë§‰", "í™œì„±í™”", "");
+				SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");				
+				SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("recorder"));
 				
-				SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/Ä«¼¼Æ®start.wav");			
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","play 0 -0.2 0.2");
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","play on");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì¹´ì„¸íŠ¸start.wav");			
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","play 0 -0.2 0.2");
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","play on");
 				
 				SetTimer(1,"forword");
 				
 			}
 
-			else if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ == -1)		// ¿ª¹æÇâÀ¸·Î °É¾úÀ» °æ¿ì
+			else if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ == -1)		// ì—­ë°©í–¥ìœ¼ë¡œ ê±¸ì—ˆì„ ê²½ìš°
 			{
-				SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-				SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");						
-				SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("recorder"));
+				SendMessage("ìë§‰", "í™œì„±í™”", "");
+				SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");						
+				SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("recorder"));
 
-				SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/Ä«¼¼Æ®start.wav");			
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","play 0 -0.2 0.2");
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","play on");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì¹´ì„¸íŠ¸start.wav");			
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","play 0 -0.2 0.2");
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","play on");
 
 				SetTimer(1,"backword");				
 			}
 		}
 		else
 		{			
-			SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");			
-			SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-			SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/Ä«¼¼Æ®start.wav");			
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","play 0 -0.2 0.2");
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","play on");
+			SendMessage("ìë§‰", "í™œì„±í™”", "");			
+			SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+			SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì¹´ì„¸íŠ¸start.wav");			
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","play 0 -0.2 0.2");
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","play on");
 
-			SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s82"));
-			if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ != 0)
-				SendMessage("»ç¿îµå","¿¬ÁÖ","loop,Å×ÀÌÇÁÇêµµ´Â¼Ò¸®,data/sound/Å×ÀÌÇÁµ¹¾Æ°¡´Â¼Ò¸®.wav");
+			SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s82"));
+			if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ != 0)
+				SendMessage("ì‚¬ìš´ë“œ","ì—°ì£¼","loop,í…Œì´í”„í—›ë„ëŠ”ì†Œë¦¬,data/sound/í…Œì´í”„ëŒì•„ê°€ëŠ”ì†Œë¦¬.wav");
 			SetTimer(2,"end");
 		}
 	}
@@ -144,17 +144,17 @@ play.click()
 
 forword()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/¹é¿öµåÅ×ÀÌÇÁ.wav");       // ¾Ë¾ÆµéÀ» ¼ö ¾ø´Â ¼Ò¸®
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ë°±ì›Œë“œí…Œì´í”„.wav");       // ì•Œì•„ë“¤ì„ ìˆ˜ ì—†ëŠ” ì†Œë¦¬
 	SetTimer(11,"end");
 }
 
 backword()
 {	
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/¹é¿öµåÅ×ÀÌÇÁ_Á¦´ë·Î.wav");	
-	RunScript("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§.Disable");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","play 0 0 0");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","play off");
-	$¸ÅÅ©·ÎÀü_¹®»óÅÂ = TakeObjValue("½ºÀ§Ä¡_¿ª»ç°ü2", "TurnOnFlag");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ë°±ì›Œë“œí…Œì´í”„_ì œëŒ€ë¡œ.wav");	
+	RunScript("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„.Disable");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","play 0 0 0");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","play off");
+	$ë§¤í¬ë¡œì „_ë¬¸ìƒíƒœ = TakeObjValue("ìŠ¤ìœ„ì¹˜_ì—­ì‚¬ê´€2", "TurnOnFlag");
 	SetTimer(6,"backword2");
 }
 backword2() // emuyia 07.11.21
@@ -165,107 +165,107 @@ backword2() // emuyia 07.11.21
 
 end()
 {
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","play 0 0 0");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","play off");
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/Ä«¼¼Æ®start.wav");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","stop 0 -0.2 0.2");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","stop on");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","play 0 0 0");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","play off");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì¹´ì„¸íŠ¸start.wav");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","stop 0 -0.2 0.2");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","stop on");
 
-	if($½Å°ü_¼¼È¯_Å×ÀÌÇÁÀÖ³ª != 1 && $½Å°ü_¼¼È¯_º§Æ®¹æÇâ != 0)
-		SendMessage("»ç¿îµå","¿¬ÁÖ¸ØÃã","Å×ÀÌÇÁÇêµµ´Â¼Ò¸®");
+	if($ì‹ ê´€_ì„¸í™˜_í…Œì´í”„ìˆë‚˜ != 1 && $ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ != 0)
+		SendMessage("ì‚¬ìš´ë“œ","ì—°ì£¼ë©ˆì¶¤","í…Œì´í”„í—›ë„ëŠ”ì†Œë¦¬");
 
 	SetTimer(1,"close");			
 }
 
 change.pick()
 {
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
-		return "ÀÚµ¿ÈÄÁø";
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
+		return "ìë™í›„ì§„";
 
-	if(GetObjValue("ÇÔº¸±â") == 0 || $G_LightFactor < $standard_light)
-		return "º¸±â";
+	if(GetObjValue("í•¨ë³´ê¸°") == 0 || $G_LightFactor < $standard_light)
+		return "ë³´ê¸°";
 
-	if(GetObjValue("ÇÔº¸±â") <= 2)
-		return "Àâ±â";
+	if(GetObjValue("í•¨ë³´ê¸°") <= 2)
+		return "ì¡ê¸°";
 
-	if($G_UserItem == "°í¹«º§Æ®")
-		return "i°í¹«º§Æ®";
+	if($G_UserItem == "ê³ ë¬´ë²¨íŠ¸")
+		return "iê³ ë¬´ë²¨íŠ¸";
 	
-	if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ == 0)
-		return "º¸±â";
+	if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ == 0)
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 change.click()
 {
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
 	{
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "Á¶ÀÛºÒ°¡.wav");
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s12"));
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì¡°ì‘ë¶ˆê°€.wav");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s12"));
 		return;
 	}
 
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if($½Å°ü_¼¼È¯_À½¾Ç¼±»ı´ÔÀÌº¥Æ® == TRUE)
+	if($ì‹ ê´€_ì„¸í™˜_ìŒì•…ì„ ìƒë‹˜ì´ë²¤íŠ¸ == TRUE)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s79"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s79"));
 		return;
 	}
 
-	if(GetObjValue("ÇÔº¸±â") == 0)
+	if(GetObjValue("í•¨ë³´ê¸°") == 0)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s80"));
-		SetObjValue("ÇÔº¸±â",1);
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s80"));
+		SetObjValue("í•¨ë³´ê¸°",1);
 		return;
 	}	
 
-	if(GetObjValue("ÇÔº¸±â") == 1)
+	if(GetObjValue("í•¨ë³´ê¸°") == 1)
 	{
-		SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "cover 1 1 0");
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s83"));
-		SetObjValue("ÇÔº¸±â",2);
+		SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "cover 1 1 0");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s83"));
+		SetObjValue("í•¨ë³´ê¸°",2);
 		return;
 	}
 
-	if($b_²÷¾îÁøº§Æ® == 0)
+	if($b_ëŠì–´ì§„ë²¨íŠ¸ == 0)
 	{
-		SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band01 1 1 0");
-		$b_²÷¾îÁøº§Æ® = 1;		
-		SetObjValue("ÇÔº¸±â",3);
-		SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","Ä³½¬ÃÊ±âÈ­","");
-		SendMessage("ÀÚ¸·","¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s84"));	
+		SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band01 1 1 0");
+		$b_ëŠì–´ì§„ë²¨íŠ¸ = 1;		
+		SetObjValue("í•¨ë³´ê¸°",3);
+		SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ìºì‰¬ì´ˆê¸°í™”","");
+		SendMessage("ìë§‰","ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s84"));	
 		return;
 	}
 
-	if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ != 0 || $G_UserItem == "°í¹«º§Æ®")
+	if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ != 0 || $G_UserItem == "ê³ ë¬´ë²¨íŠ¸")
 	{
-		SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-		SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
+		SendMessage("ìë§‰", "í™œì„±í™”", "");
+		SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
 		SetTimer(0.5, "changevelt");
 		return;
 	}
 
-	SendMessage("ÀÚ¸·","¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s84"));	
+	SendMessage("ìë§‰","ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s84"));	
 }
 
 
 changevelt()
 {	
-	if($½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª == 0)
+	if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ == 0)
 	{		
-		SendMessage("ÀÚ¸·", "½ÇÇàÇÔ¼ö", "o_¾îÇĞ½Ç³ìÀ½±â.changevelt3");			
-		SendMessage("ÀÚ¸·", "¼±ÅÃ", GetString("s229"));
+		SendMessage("ìë§‰", "ì‹¤í–‰í•¨ìˆ˜", "o_ì–´í•™ì‹¤ë…¹ìŒê¸°.changevelt3");			
+		SendMessage("ìë§‰", "ì„ íƒ", GetString("s229"));
 	}
-	else if($½Å°ü_¼¼È¯_º§Æ®¹æÇâ != 0)
+	else if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ != 0)
 	{
-		SendMessage("ÀÚ¸·", "½ÇÇàÇÔ¼ö", "o_¾îÇĞ½Ç³ìÀ½±â.changevelt3");			
-		SendMessage("ÀÚ¸·", "¼±ÅÃ", GetString("s230"));
+		SendMessage("ìë§‰", "ì‹¤í–‰í•¨ìˆ˜", "o_ì–´í•™ì‹¤ë…¹ìŒê¸°.changevelt3");			
+		SendMessage("ìë§‰", "ì„ íƒ", GetString("s230"));
 	}
 }
 
@@ -274,55 +274,55 @@ changevelt3()
 	switch($G_UserSelect)
 	{
 		case 0:
-			$½Å°ü_¼¼È¯_º§Æ®¹æÇâ = 1;
+			$ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ = 1;
 			
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band_twist 1 1 0");
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band 1 0 1");
-			if($½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª == 0)
-				SendMessage("À¯Àú", "Æó±â", "@°í¹«º§Æ®");
-			$½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª = 2;
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band_twist 1 1 0");
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band 1 0 1");
+			if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ == 0)
+				SendMessage("ìœ ì €", "íê¸°", "@ê³ ë¬´ë²¨íŠ¸");
+			$ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ = 2;
 			break;
 
 		case 1:
-			$½Å°ü_¼¼È¯_º§Æ®¹æÇâ = -1;
+			$ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ = -1;
 			
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band 1 1 0");
-			SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band_twist 1 0 1");
-			if($½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª == 0)
-				SendMessage("À¯Àú", "Æó±â", "@°í¹«º§Æ®");
-			$½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª = 2;
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band 1 1 0");
+			SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band_twist 1 0 1");
+			if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ == 0)
+				SendMessage("ìœ ì €", "íê¸°", "@ê³ ë¬´ë²¨íŠ¸");
+			$ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ = 2;
 			break;
 
 		case 2:
-			if($½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª == 2)
+			if($ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ == 2)
 			{
-				SendMessage("À¯Àú", "È¹µæ", "@°í¹«º§Æ®"); 
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band 0 0 0");
-				SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â", "ÆäÀÌµå", "band_twist 0 0 0");
-				$½Å°ü_¼¼È¯_º§Æ®¹æÇâ = 0;
-				$½Å°ü_¼¼È¯_º§Æ®ÀÖ³ª = 0;
+				SendMessage("ìœ ì €", "íšë“", "@ê³ ë¬´ë²¨íŠ¸"); 
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band 0 0 0");
+				SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°", "í˜ì´ë“œ", "band_twist 0 0 0");
+				$ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ë°©í–¥ = 0;
+				$ì‹ ê´€_ì„¸í™˜_ë²¨íŠ¸ìˆë‚˜ = 0;
 			}
 			break;
 	}		
 
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
 }
 
 close()
 {
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","º»ÀÌµ¿","stop 0 0 0");
-	SendMessage("½Å°ü¾îÇĞ½Ç³ìÀ½±â","¹ß±¤","stop off");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë³¸ì´ë™","stop 0 0 0");
+	SendMessage("ì‹ ê´€ì–´í•™ì‹¤ë…¹ìŒê¸°","ë°œê´‘","stop off");
 
-	if($½Å°ü_¼¼È¯_Å×ÀÌÇÁÀÖ³ª == 1)			
-		SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");	
+	if($ì‹ ê´€_ì„¸í™˜_í…Œì´í”„ìˆë‚˜ == 1)			
+		SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");	
 
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");	
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");	
 }
 
 close2()
 {
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
 }
 

@@ -7,16 +7,16 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000					o_°ø»óÀÚ.scp
+//  (C) Sonnori 2000					o_ê³µìƒì.scp
 //
-//	æğúìman: agneau			last EventMode: 2001.04.20
+//	ç†±è¡€man: agneau			last EventMode: 2001.04.20
 //  --------------------------------------------------
 
 Init()
 {		
-	if($b_°ø»óÀÚ·£´ı == 0)
+	if($b_ê³µìƒìëœë¤ == 0)
 	{
-		$b_°ø»óÀÚ·£´ı = 1;
+		$b_ê³µìƒìëœë¤ = 1;
 /*
 		for($i = 1; $i < 13; $i++)		
 			SetValue("$box" + $i,0);		
@@ -53,15 +53,15 @@ Init()
 
 	}
 
-//	SendMessage("±³½Ç»óÀÚ_" + GetObjValue("class"), "ÆäÀÌµå", "Recursive 0 0 0");
+//	SendMessage("êµì‹¤ìƒì_" + GetObjValue("class"), "í˜ì´ë“œ", "Recursive 0 0 0");
 
 //	for($i = 1; $i < 5; $i++)
-//		SendMessage("box" + GetObjValue("class") + "_" + $i, "ÆäÀÌµå", "Recursive 0 0 0");		
+//		SendMessage("box" + GetObjValue("class") + "_" + $i, "í˜ì´ë“œ", "Recursive 0 0 0");		
 
-	SendMessage("±³½Ç»óÀÚ_" + GetObjValue("class"), "²ô±â", "");
+	SendMessage("êµì‹¤ìƒì_" + GetObjValue("class"), "ë„ê¸°", "");
 
 	for($i = 1; $i < 5; $i++)
-		SendMessage("box" + GetObjValue("class") + "_" + $i, "²ô±â", "");		
+		SendMessage("box" + GetObjValue("class") + "_" + $i, "ë„ê¸°", "");		
 
 	for($n = 1 * 5; $n < 5 * 5 ; $n++)
 	{
@@ -72,10 +72,10 @@ Init()
 		{
 			if ($j == 0)
 			{
-//				SendMessage("", "ÆäÀÌµå", "Recursive 0 1 1");
-				SendMessage("", "ÄÑ±â", "");
-				SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "info " + $G_File);
-				SendMessage("", "ÇÈ°Å¸®¼³Á¤", "200 300");			
+//				SendMessage("", "í˜ì´ë“œ", "Recursive 0 1 1");
+				SendMessage("", "ì¼œê¸°", "");
+				SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "info " + $G_File);
+				SendMessage("", "í”½ê±°ë¦¬ì„¤ì •", "200 300");			
 			}
 		
 			if ($j > 0)
@@ -85,8 +85,8 @@ Init()
 				{
 					SetValue("$Mission2_" + GetValue("$ball_name" + $j) +"max", GetValue("$Mission2_" + GetValue("$ball_name" + $j) + "max") + 1);
 					SetObjValue("total_ball", GetObjValue("total_ball") + 1);
-//					SendMessage("box" + GetObjValue("class") + "_" + $j, "ÆäÀÌµå", "Recursive 0 1 1");		
-					SendMessage("box" + GetObjValue("class") + "_" + $j, "ÄÑ±â", "");		
+//					SendMessage("box" + GetObjValue("class") + "_" + $j, "í˜ì´ë“œ", "Recursive 0 1 1");		
+					SendMessage("box" + GetObjValue("class") + "_" + $j, "ì¼œê¸°", "");		
 				}				
 			}				
 		}
@@ -138,20 +138,20 @@ Init_12()
 
 pick()
 {
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 
 click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
 	if(GetObjValue("total_ball") == 0)		
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s28"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s28"));
 		return;
 	}		
 	
@@ -159,30 +159,30 @@ click()
 		SetValue("$Text" + $i, GetObjValue("fade" + $i) == 1 ? GetValue("$ball_name" + $i) : "");	
 
 	if(GetObjValue("fade1") == 1 && GetObjValue("total_ball") >= 2) 
-		$Text1 = "¾ß±¸°ø°ú ";			
+		$Text1 = "ì•¼êµ¬ê³µê³¼ ";			
 
 	if(GetObjValue("fade2") == 1)
 	{				
 		if(GetObjValue("total_ball") >= 3) 
 		{
-			if(GetObjValue("fade1") == 1) $Text2 = "Ãà±¸°ø, ";
-			else $Text2 = "Ãà±¸°ø°ú ";
+			if(GetObjValue("fade1") == 1) $Text2 = "ì¶•êµ¬ê³µ, ";
+			else $Text2 = "ì¶•êµ¬ê³µê³¼ ";
 		}
 		else if(GetObjValue("total_ball") == 2) 
 		{
-			if(GetObjValue("fade1") == 1) $Text2 = "Ãà±¸°ø";
-			else $Text2 = "Ãà±¸°ø°ú ";			
+			if(GetObjValue("fade1") == 1) $Text2 = "ì¶•êµ¬ê³µ";
+			else $Text2 = "ì¶•êµ¬ê³µê³¼ ";			
 		}
 	}
 
 	if(GetObjValue("fade3") == 1 && GetObjValue("fade4") == 1)	
 	{
-		if(GetObjValue("total_ball") == 2) $Text3 = "¹è±¸°ø°ú ";
-		else $Text3 = "¹è±¸°ø, ";		
+		if(GetObjValue("total_ball") == 2) $Text3 = "ë°°êµ¬ê³µê³¼ ";
+		else $Text3 = "ë°°êµ¬ê³µ, ";		
 	}
 
 	if(GetLang() == "eng")
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", $Text1 + $Text2 + $Text3 + $Text4 + "ÀÌ ÀÖ´Ù.");	// s_recheck
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", $Text1 + $Text2 + $Text3 + $Text4 + "ì´ ìˆë‹¤.");	// s_recheck
 	else
-		RunScript("", "english_conv.o_°ø»óÀÚ");
+		RunScript("", "english_conv.o_ê³µìƒì");
 }

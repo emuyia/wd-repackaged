@@ -7,22 +7,22 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000				e_¹èÀüÆÇ.scp
+//  (C) Sonnori 2000				e_ë°°ì „íŒ.scp
 //
-//	æğúìman: matzzang		last EventMode: 2000.07.22
+//	ç†±è¡€man: matzzang		last EventMode: 2000.07.22
 //  --------------------------------------------------
 
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "handle " + $G_File);
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "switchA " + $G_File + ".SwitchA");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "switchB " + $G_File + ".SwitchB");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "switchC " + $G_File + ".SwitchC");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "switchD " + $G_File + ".SwitchD");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "handle " + $G_File);
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "switchA " + $G_File + ".SwitchA");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "switchB " + $G_File + ".SwitchB");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "switchC " + $G_File + ".SwitchC");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "switchD " + $G_File + ".SwitchD");
 
-	if($b_¹èÀüÆÇ·£´ı == 0)
+	if($b_ë°°ì „íŒëœë¤ == 0)
 	{
-		$b_¹èÀüÆÇ·£´ı = 1;
+		$b_ë°°ì „íŒëœë¤ = 1;
 
 		for($num_rand = FALSE; $num_rand == FALSE;)
 		{
@@ -40,7 +40,7 @@ Init()
 		}		
 	}
 
-	switch($°ÔÀÓ¸ğµå)
+	switch($ê²Œì„ëª¨ë“œ)
 	{		
 		case 0:
 			SetObjValue("click_limit", 10);
@@ -83,15 +83,15 @@ Init()
 
 	if($Mission1 == ON)
 	{		
-		SendMessage("", "¹ß±¤»ö", "lamp01 0 255 0");
-		SendMessage("", "¹ß±¤»ö", "lamp02 0 255 0");
-		SendMessage("", "¹ß±¤»ö", "lamp03 0 255 0");
-		SendMessage("", "¹ß±¤»ö", "lamp04 0 255 0");	
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp01 0 255 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp02 0 255 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp03 0 255 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp04 0 255 0");	
 
-		SendMessage("", "¹ß±¤", "lamp01 on");
-		SendMessage("", "¹ß±¤", "lamp02 on");
-		SendMessage("", "¹ß±¤", "lamp03 on");
-		SendMessage("", "¹ß±¤", "lamp04 on");
+		SendMessage("", "ë°œê´‘", "lamp01 on");
+		SendMessage("", "ë°œê´‘", "lamp02 on");
+		SendMessage("", "ë°œê´‘", "lamp03 on");
+		SendMessage("", "ë°œê´‘", "lamp04 on");
 		
 		$switch_solve = 0;
 
@@ -100,67 +100,67 @@ Init()
 			if(GetObjValue("Steel" + $i) == 1 && $i != 3)								
 			{
 				$switch_solve++;
-				SendMessage("", "º»È¸Àü", "switch0" + $i + " 70 0");
+				SendMessage("", "ë³¸íšŒì „", "switch0" + $i + " 70 0");
 			}
 		}
 
 		if((GetObjValue("Steel3") + $switch_solve) % 2 == 1)
-			SendMessage("", "º»È¸Àü", "switch03 70 0");
+			SendMessage("", "ë³¸íšŒì „", "switch03 70 0");
 	}
 	else
 	{
-		SendMessage("", "¹ß±¤»ö", "lamp01 255 0 0");
-		SendMessage("", "¹ß±¤»ö", "lamp02 255 0 0");
-		SendMessage("", "¹ß±¤»ö", "lamp03 255 0 0");
-		SendMessage("", "¹ß±¤»ö", "lamp04 255 0 0");				
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp01 255 0 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp02 255 0 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp03 255 0 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", "lamp04 255 0 0");				
 
-		SendMessage("", "¹ß±¤", "lamp01 off");
-		SendMessage("", "¹ß±¤", "lamp02 off");
-		SendMessage("", "¹ß±¤", "lamp03 off");
-		SendMessage("", "¹ß±¤", "lamp04 off");
+		SendMessage("", "ë°œê´‘", "lamp01 off");
+		SendMessage("", "ë°œê´‘", "lamp02 off");
+		SendMessage("", "ë°œê´‘", "lamp03 off");
+		SendMessage("", "ë°œê´‘", "lamp04 off");
 	}	
 }
 
 pick()
 {
-	if(GetObjValue("MotionName") == "¿­±â" || GetObjValue("MotionName") == "´İ±â")
+	if(GetObjValue("MotionName") == "ì—´ê¸°" || GetObjValue("MotionName") == "ë‹«ê¸°")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if(GetObjValue("Step") == 0 || $G_LightFactor <= $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";	
+	return "ì¡ê¸°";	
 }
 
 click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
 	if(GetObjValue("Step") == 0)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s11"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s11"));
 		SetObjValue("Step", 1);
 	}
 	else
 	{
-		if($b_¹èÀüÆÇ¿­±â == 0)
-			$b_¹èÀüÆÇ¿­±â = 1;
+		if($b_ë°°ì „íŒì—´ê¸° == 0)
+			$b_ë°°ì „íŒì—´ê¸° = 1;
 
 		if(GetObjValue("OpenFlag") == CLOSE)
 		{
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¿­±â");			
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì—´ê¸°");			
 			SetObjValue("OpenFlag", OPEN);			
 		}
 		else
 		{
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "´İ±â");			
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë‹«ê¸°");			
 			SetObjValue("OpenFlag", CLOSE);			
 		}
 	}
@@ -170,10 +170,10 @@ SwitchA.pick()
 {
 	if($Mission1 == OFF)
 	{
-		if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
-			return "º¸±â";
+		if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
+			return "ë³´ê¸°";
 
-		return "Àâ±â";
+		return "ì¡ê¸°";
 	}
 
 	return "";	
@@ -181,9 +181,9 @@ SwitchA.pick()
 
 SwitchA.click()
 {
-	if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
+	if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
@@ -193,9 +193,9 @@ SwitchA.click()
 		SetObjValue("Switch1", GetObjValue("Switch1") == ON ? OFF : ON);
 		SetObjValue("Steel1", !GetObjValue("Steel1"));
 		SetObjValue("Steel3", !GetObjValue("Steel3"));
-//		SendMessage("µµ³­¹æÁö±â", "TurnGlow", (GetObjValue("Steel1") == ON ? "on" : "off") + " 0");
-//		SendMessage("È­Àç°æº¸±â", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("¹èÀüÆÇ") + " ¹èÀüÆÇ½ºÀ§Ä¡,data/sound/º®½ºÀ§Ä¡OFF.wav");
+//		SendMessage("ë„ë‚œë°©ì§€ê¸°", "TurnGlow", (GetObjValue("Steel1") == ON ? "on" : "off") + " 0");
+//		SendMessage("í™”ì¬ê²½ë³´ê¸°", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë°°ì „íŒ") + " ë°°ì „íŒìŠ¤ìœ„ì¹˜,data/sound/ë²½ìŠ¤ìœ„ì¹˜OFF.wav");
 		EventMode();
 	}
 }
@@ -204,10 +204,10 @@ SwitchB.pick()
 {
 	if($Mission1 == OFF)
 	{
-		if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
-			return "º¸±â";
+		if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
+			return "ë³´ê¸°";
 
-		return "Àâ±â";
+		return "ì¡ê¸°";
 	}
 
 	return "";	
@@ -215,9 +215,9 @@ SwitchB.pick()
 
 SwitchB.click()
 {
-	if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
+	if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
@@ -227,10 +227,10 @@ SwitchB.click()
 		SetObjValue("Switch2", GetObjValue("Switch2") == ON ? OFF : ON);
 		SetObjValue("Steel2", !GetObjValue("Steel2"));
 		SetObjValue("Steel3", !GetObjValue("Steel3"));
-//		SendMessage("ÀüÀÚ±İ°í", "TurnGlow", (GetObjValue("Steel2") == ON ? "on" : "off") + " 0");
-//		SendMessage("ÀüÀÚ±İ°í", "TurnGlow", (GetObjValue("Steel2") == ON ? "on" : "off") + " 1");
-//		SendMessage("È­Àç°æº¸±â", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("¹èÀüÆÇ") + " ¹èÀüÆÇ½ºÀ§Ä¡,data/sound/º®½ºÀ§Ä¡OFF.wav");
+//		SendMessage("ì „ìê¸ˆê³ ", "TurnGlow", (GetObjValue("Steel2") == ON ? "on" : "off") + " 0");
+//		SendMessage("ì „ìê¸ˆê³ ", "TurnGlow", (GetObjValue("Steel2") == ON ? "on" : "off") + " 1");
+//		SendMessage("í™”ì¬ê²½ë³´ê¸°", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë°°ì „íŒ") + " ë°°ì „íŒìŠ¤ìœ„ì¹˜,data/sound/ë²½ìŠ¤ìœ„ì¹˜OFF.wav");
 		EventMode();
 	}
 }
@@ -239,10 +239,10 @@ SwitchC.pick()
 {
 	if($Mission1 == OFF)
 	{
-		if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
-			return "º¸±â";
+		if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
+			return "ë³´ê¸°";
 
-		return "Àâ±â";
+		return "ì¡ê¸°";
 	}
 
 	return "";	
@@ -250,9 +250,9 @@ SwitchC.pick()
 
 SwitchC.click()
 {
-	if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
+	if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
@@ -261,8 +261,8 @@ SwitchC.click()
 	{
 		SetObjValue("Switch3", GetObjValue("Switch3") == ON ? OFF : ON);
 		SetObjValue("Steel3", !GetObjValue("Steel3"));
-//		SendMessage("È­Àç°æº¸±â", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("¹èÀüÆÇ") + " ¹èÀüÆÇ½ºÀ§Ä¡,data/sound/º®½ºÀ§Ä¡OFF.wav");
+//		SendMessage("í™”ì¬ê²½ë³´ê¸°", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë°°ì „íŒ") + " ë°°ì „íŒìŠ¤ìœ„ì¹˜,data/sound/ë²½ìŠ¤ìœ„ì¹˜OFF.wav");
 		EventMode();
 	}
 }
@@ -271,10 +271,10 @@ SwitchD.pick()
 {
 	if($Mission1 == OFF)
 	{
-		if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
-			return "º¸±â";
+		if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
+			return "ë³´ê¸°";
 
-		return "Àâ±â";
+		return "ì¡ê¸°";
 	}
 
 	return "";	
@@ -282,9 +282,9 @@ SwitchD.pick()
 
 SwitchD.click()
 {
-	if(TakeObjValue("½ºÀ§Ä¡_±â°è½Ç½À½Ç", "»óÅÂ") == OFF)	
+	if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ê¸°ê³„ì‹¤ìŠµì‹¤", "ìƒíƒœ") == OFF)	
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
@@ -294,10 +294,10 @@ SwitchD.click()
 		SetObjValue("Switch4", GetObjValue("Switch4") == ON ? OFF : ON);
 		SetObjValue("Steel4", !GetObjValue("Steel4"));
 		SetObjValue("Steel3", !GetObjValue("Steel3"));
-//		SendMessage("ÃøÁ¤±â", "TurnGlow", (GetObjValue("Steel4") == ON ? "on" : "off") + " 0");
-//		SendMessage("ÃøÁ¤±â", "TurnGlow", (GetObjValue("Steel4") == ON ? "on" : "off") + " 1");
-//		SendMessage("È­Àç°æº¸±â", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("¹èÀüÆÇ") + " ¹èÀüÆÇ½ºÀ§Ä¡,data/sound/º®½ºÀ§Ä¡OFF.wav");
+//		SendMessage("ì¸¡ì •ê¸°", "TurnGlow", (GetObjValue("Steel4") == ON ? "on" : "off") + " 0");
+//		SendMessage("ì¸¡ì •ê¸°", "TurnGlow", (GetObjValue("Steel4") == ON ? "on" : "off") + " 1");
+//		SendMessage("í™”ì¬ê²½ë³´ê¸°", "TurnGlow", (GetObjValue("Steel3") == ON ? "on" : "off") + " 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë°°ì „íŒ") + " ë°°ì „íŒìŠ¤ìœ„ì¹˜,data/sound/ë²½ìŠ¤ìœ„ì¹˜OFF.wav");
 		EventMode();
 	}
 }
@@ -311,9 +311,9 @@ EventMode()
 	for($i = 1; $i <= 4; $i++)
 	{
 		if(GetObjValue("Switch" + $i) == ON)		
-			SendMessage("¹èÀüÆÇ", "º»È¸Àü", "switch0" + $i + " 0 0");		
+			SendMessage("ë°°ì „íŒ", "ë³¸íšŒì „", "switch0" + $i + " 0 0");		
 		else		
-			SendMessage("¹èÀüÆÇ", "º»È¸Àü", "switch0" + $i + " 70 0");		
+			SendMessage("ë°°ì „íŒ", "ë³¸íšŒì „", "switch0" + $i + " 70 0");		
 	}
 
 	$count = 0;
@@ -327,30 +327,30 @@ EventMode()
 	
 	if(GetObjValue("Steel1") == ON)
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp01 255 0 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "on 0");
-		SendMessage("µµ³­¹æÁö±â", "¹ß±¤", "thief_lamp on");
-		SendMessage("µµ³­¹æÁö±â", "TurnGlow", "on 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("µµ³­¹æÁö±â") + " loop,µµ³­¹æÁö±â_·çÇÁ,data/sound/event/µµ³­¹æÁö±â_·çÇÁ.wav");
-		SendMessage("»ç¿îµå", "SetVolume", "µµ³­¹æÁö±â_·çÇÁ " + $AlarmVolume); // em
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp01 255 0 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "on 0");
+		SendMessage("ë„ë‚œë°©ì§€ê¸°", "ë°œê´‘", "thief_lamp on");
+		SendMessage("ë„ë‚œë°©ì§€ê¸°", "TurnGlow", "on 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë„ë‚œë°©ì§€ê¸°") + " loop,ë„ë‚œë°©ì§€ê¸°_ë£¨í”„,data/sound/event/ë„ë‚œë°©ì§€ê¸°_ë£¨í”„.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ë„ë‚œë°©ì§€ê¸°_ë£¨í”„ " + $AlarmVolume); // em
 		if($Play1 == FALSE)		
 			SetObjValue("Play1", TRUE);		
 	}
 	else
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp01 0 255 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "off 0");
-		SendMessage("µµ³­¹æÁö±â", "¹ß±¤", "thief_lamp off");
-		SendMessage("µµ³­¹æÁö±â", "TurnGlow", "off 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ¸ØÃã", "µµ³­¹æÁö±â_·çÇÁ");
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp01 0 255 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "off 0");
+		SendMessage("ë„ë‚œë°©ì§€ê¸°", "ë°œê´‘", "thief_lamp off");
+		SendMessage("ë„ë‚œë°©ì§€ê¸°", "TurnGlow", "off 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼ë©ˆì¶¤", "ë„ë‚œë°©ì§€ê¸°_ë£¨í”„");
 		
 	 	if($Play1 == TRUE) 
 		{
 			// em
 			if ($AlarmVolume == "1")
-				SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("µµ³­¹æÁö±â") + " data/sound/event/µµ³­¹æÁö±â_³¡.wav");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë„ë‚œë°©ì§€ê¸°") + " data/sound/event/ë„ë‚œë°©ì§€ê¸°_ë.wav");
 			else
-				SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("µµ³­¹æÁö±â") + " data/sound/event/µµ³­¹æÁö±â_³¡_quiet.wav");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë„ë‚œë°©ì§€ê¸°") + " data/sound/event/ë„ë‚œë°©ì§€ê¸°_ë_quiet.wav");
 			//
 
 			SetObjValue("Play1", FALSE);
@@ -360,54 +360,54 @@ EventMode()
 
 	if(GetObjValue("Steel2") == ON)
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp02 255 0 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "on 1");
-		SendMessage("ÀüÀÚ±İ°í", "¹ß±¤", "safe-lamp01 on");
-		SendMessage("ÀüÀÚ±İ°í", "¹ß±¤", "safe-lamp02 on");
-		SendMessage("ÀüÀÚ±İ°í", "TurnGlow", "on 0");
-		SendMessage("ÀüÀÚ±İ°í", "TurnGlow", "on 1");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("ÀüÀÚ±İ°í") + " loop,ÀüÀÚ±İ°í_·çÇÁ,data/sound/event/ÀüÀÚ±İ°í_·çÇÁ.wav");
-		SendMessage("»ç¿îµå", "SetVolume", "ÀüÀÚ±İ°í_·çÇÁ " + $AlarmVolume); // em
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp02 255 0 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "on 1");
+		SendMessage("ì „ìê¸ˆê³ ", "ë°œê´‘", "safe-lamp01 on");
+		SendMessage("ì „ìê¸ˆê³ ", "ë°œê´‘", "safe-lamp02 on");
+		SendMessage("ì „ìê¸ˆê³ ", "TurnGlow", "on 0");
+		SendMessage("ì „ìê¸ˆê³ ", "TurnGlow", "on 1");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ì „ìê¸ˆê³ ") + " loop,ì „ìê¸ˆê³ _ë£¨í”„,data/sound/event/ì „ìê¸ˆê³ _ë£¨í”„.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ì „ìê¸ˆê³ _ë£¨í”„ " + $AlarmVolume); // em
 	}
 	else
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp02 0 255 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "off 1");
-		SendMessage("ÀüÀÚ±İ°í", "¹ß±¤", "safe-lamp01 off");
-		SendMessage("ÀüÀÚ±İ°í", "¹ß±¤", "safe-lamp02 off");
-		SendMessage("ÀüÀÚ±İ°í", "TurnGlow", "on 0");
-		SendMessage("ÀüÀÚ±İ°í", "TurnGlow", "off 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ¸ØÃã", "ÀüÀÚ±İ°í_·çÇÁ");
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp02 0 255 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "off 1");
+		SendMessage("ì „ìê¸ˆê³ ", "ë°œê´‘", "safe-lamp01 off");
+		SendMessage("ì „ìê¸ˆê³ ", "ë°œê´‘", "safe-lamp02 off");
+		SendMessage("ì „ìê¸ˆê³ ", "TurnGlow", "on 0");
+		SendMessage("ì „ìê¸ˆê³ ", "TurnGlow", "off 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼ë©ˆì¶¤", "ì „ìê¸ˆê³ _ë£¨í”„");
 		$count++;
 	}
 
 	if(GetObjValue("Steel3") == ON)
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp03 255 0 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "on 2");
-		SendMessage("È­Àç°æº¸±â", "¹ß±¤", "fire_lamp on");
-		SendMessage("È­Àç°æº¸±â", "TurnGlow", "on 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("È­Àç°æº¸±â") + " loop,È­Àç°æº¸±â_·çÇÁ,data/sound/event/È­Àç°æº¸±â_·çÇÁ.wav");
-		SendMessage("»ç¿îµå", "SetVolume", "È­Àç°æº¸±â_·çÇÁ " + $AlarmVolume); // em
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp03 255 0 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "on 2");
+		SendMessage("í™”ì¬ê²½ë³´ê¸°", "ë°œê´‘", "fire_lamp on");
+		SendMessage("í™”ì¬ê²½ë³´ê¸°", "TurnGlow", "on 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("í™”ì¬ê²½ë³´ê¸°") + " loop,í™”ì¬ê²½ë³´ê¸°_ë£¨í”„,data/sound/event/í™”ì¬ê²½ë³´ê¸°_ë£¨í”„.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "í™”ì¬ê²½ë³´ê¸°_ë£¨í”„ " + $AlarmVolume); // em
 
 		if($Play3 == FALSE)		
 			SetObjValue("Play3", TRUE);		
 	}
 	else
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp03 0 255 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "off 2");
-		SendMessage("È­Àç°æº¸±â", "¹ß±¤", "fire_lamp off");
-		SendMessage("È­Àç°æº¸±â", "TurnGlow", "off 0");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ¸ØÃã", "È­Àç°æº¸±â_·çÇÁ");
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp03 0 255 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "off 2");
+		SendMessage("í™”ì¬ê²½ë³´ê¸°", "ë°œê´‘", "fire_lamp off");
+		SendMessage("í™”ì¬ê²½ë³´ê¸°", "TurnGlow", "off 0");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼ë©ˆì¶¤", "í™”ì¬ê²½ë³´ê¸°_ë£¨í”„");
 		
 	 	if($Play3 == TRUE)
 		{
 			// em
 			if ($AlarmVolume == "1")
-				SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("µµ³­¹æÁö±â") + " data/sound/event/È­Àç°æº¸±â_³¡.wav");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë„ë‚œë°©ì§€ê¸°") + " data/sound/event/í™”ì¬ê²½ë³´ê¸°_ë.wav");
 			else
-				SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("µµ³­¹æÁö±â") + " data/sound/event/È­Àç°æº¸±â_³¡_quiet.wav");
+				SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë„ë‚œë°©ì§€ê¸°") + " data/sound/event/í™”ì¬ê²½ë³´ê¸°_ë_quiet.wav");
 			//
 			
 			SetObjValue("Play3", FALSE);
@@ -417,45 +417,45 @@ EventMode()
 
 	if(GetObjValue("Steel4") == ON)
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp04 255 0 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "on 3");
-		SendMessage("ÃøÁ¤±â", "¹ß±¤", "lamp05 on");
-		SendMessage("ÃøÁ¤±â", "¹ß±¤", "lamp06 on");
-		SendMessage("ÃøÁ¤±â", "TurnGlow", "on 0");
-		SendMessage("ÃøÁ¤±â", "TurnGlow", "on 1");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d",GetObjPos("ÃøÁ¤±â") +  " loop,ÃøÁ¤±â_·çÇÁ,data/sound/event/ÃøÁ¤±â_·çÇÁ.wav");
-		SendMessage("»ç¿îµå", "SetVolume", "ÃøÁ¤±â_·çÇÁ " + $AlarmVolume); // em
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp04 255 0 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "on 3");
+		SendMessage("ì¸¡ì •ê¸°", "ë°œê´‘", "lamp05 on");
+		SendMessage("ì¸¡ì •ê¸°", "ë°œê´‘", "lamp06 on");
+		SendMessage("ì¸¡ì •ê¸°", "TurnGlow", "on 0");
+		SendMessage("ì¸¡ì •ê¸°", "TurnGlow", "on 1");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d",GetObjPos("ì¸¡ì •ê¸°") +  " loop,ì¸¡ì •ê¸°_ë£¨í”„,data/sound/event/ì¸¡ì •ê¸°_ë£¨í”„.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ì¸¡ì •ê¸°_ë£¨í”„ " + $AlarmVolume); // em
 	}
 	else
 	{
-		SendMessage("¹èÀüÆÇ", "¹ß±¤»ö", "lamp04 0 255 0");
-		SendMessage("¹èÀüÆÇ", "TurnGlow", "off 3");
-		SendMessage("ÃøÁ¤±â", "¹ß±¤", "lamp05 off");
-		SendMessage("ÃøÁ¤±â", "¹ß±¤", "lamp06 off");
-		SendMessage("ÃøÁ¤±â", "TurnGlow", "off 0");
-		SendMessage("ÃøÁ¤±â", "TurnGlow", "off 1");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ¸ØÃã", "ÃøÁ¤±â_·çÇÁ");
+		SendMessage("ë°°ì „íŒ", "ë°œê´‘ìƒ‰", "lamp04 0 255 0");
+		SendMessage("ë°°ì „íŒ", "TurnGlow", "off 3");
+		SendMessage("ì¸¡ì •ê¸°", "ë°œê´‘", "lamp05 off");
+		SendMessage("ì¸¡ì •ê¸°", "ë°œê´‘", "lamp06 off");
+		SendMessage("ì¸¡ì •ê¸°", "TurnGlow", "off 0");
+		SendMessage("ì¸¡ì •ê¸°", "TurnGlow", "off 1");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼ë©ˆì¶¤", "ì¸¡ì •ê¸°_ë£¨í”„");
 		$count++;
 	}	
 
 	if(($click_count == GetObjValue("click_limit")) || ($count == 4 && $Mission1 == OFF))
 	{				
 		$click_count = 0;
-		SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-		SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
+		SendMessage("ìë§‰", "í™œì„±í™”", "");
+		SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
 		SetTimer(1,"Reset");	
 		return;
 	}	
 
 	if(GetObjValue("Alram") == -1)
 	{
-		RunScript("", "e_¹èÀüÆÇ.Alram");
+		RunScript("", "e_ë°°ì „íŒ.Alram");
 		
 		// em
 		if ($AlarmVolume == "1")
-			SendMessage("»ç¿îµå", "¿¬ÁÖ3d", "-1338.91 71.7727 -724.893 loop,°¡½º³ª¿À´Â¼Ò¸®,data/sound/°¡½º³ª¿À´Â¼Ò¸®·çÇÁ.wav");
+			SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", "-1338.91 71.7727 -724.893 loop,ê°€ìŠ¤ë‚˜ì˜¤ëŠ”ì†Œë¦¬,data/sound/ê°€ìŠ¤ë‚˜ì˜¤ëŠ”ì†Œë¦¬ë£¨í”„.wav");
 		else
-			SendMessage("»ç¿îµå", "¿¬ÁÖ3d", "-1338.91 71.7727 -724.893 loop,°¡½º³ª¿À´Â¼Ò¸®,data/sound/°¡½º³ª¿À´Â¼Ò¸®·çÇÁ_quiet.wav");
+			SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", "-1338.91 71.7727 -724.893 loop,ê°€ìŠ¤ë‚˜ì˜¤ëŠ”ì†Œë¦¬,data/sound/ê°€ìŠ¤ë‚˜ì˜¤ëŠ”ì†Œë¦¬ë£¨í”„_quiet.wav");
 		//
 		
 		SetObjValue("Alram", 0);
@@ -466,15 +466,15 @@ Alram()
 {
 	if($Mission1 == ON)
 	{
-		SendMessage("¹è°æ", "²ô±â", "fri");
+		SendMessage("ë°°ê²½", "ë„ê¸°", "fri");
 		return;
 	}
 	
 	SetObjValue("Alram", GetObjValue("Alram") == ON ? OFF : ON);
-	SendMessage("¹è°æ", GetObjValue("Alram") == ON ? "ÄÑ±â" : "²ô±â", "fri");
+	SendMessage("ë°°ê²½", GetObjValue("Alram") == ON ? "ì¼œê¸°" : "ë„ê¸°", "fri");
 
 	if($Mission1 == OFF)	
-		 SendMessage("Å¸ÀÌ¸Ó", "½ºÅ©¸³Æ®¼³Á¤", "1 0 1 e_¹èÀüÆÇ.Alram");	
+		 SendMessage("íƒ€ì´ë¨¸", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "1 0 1 e_ë°°ì „íŒ.Alram");	
 }
 
 volumeup()
@@ -482,11 +482,11 @@ volumeup()
 	if($Mission1 == ON)
 		return;
 
-	if($numA == 1) SendMessage("»ç¿îµå", "SetVolume", "µµ³­¹æÁö±â_·çÇÁ 1");
-	if($numB == 1) SendMessage("»ç¿îµå", "SetVolume", "ÀüÀÚ±İ°í_·çÇÁ 1");
-	if($numC == 1) SendMessage("»ç¿îµå", "SetVolume", "È­Àç°æº¸±â_·çÇÁ 1");
-	if($numD == 1) SendMessage("»ç¿îµå", "SetVolume", "ÃøÁ¤±â_·çÇÁ 1");	
-	SendMessage("¿Àµğ¿À", "SetVolume", "0");
+	if($numA == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ë„ë‚œë°©ì§€ê¸°_ë£¨í”„ 1");
+	if($numB == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ì „ìê¸ˆê³ _ë£¨í”„ 1");
+	if($numC == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "í™”ì¬ê²½ë³´ê¸°_ë£¨í”„ 1");
+	if($numD == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ì¸¡ì •ê¸°_ë£¨í”„ 1");	
+	SendMessage("ì˜¤ë””ì˜¤", "SetVolume", "0");
 }
 
 volumedown()
@@ -494,11 +494,11 @@ volumedown()
 	if($Mission1 == ON)
 		return;
 
-	if($numA == 1) SendMessage("»ç¿îµå", "SetVolume", "µµ³­¹æÁö±â_·çÇÁ 0.8");
-	if($numB == 1) SendMessage("»ç¿îµå", "SetVolume", "ÀüÀÚ±İ°í_·çÇÁ 0.8");
-	if($numC == 1) SendMessage("»ç¿îµå", "SetVolume", "È­Àç°æº¸±â_·çÇÁ 0.8");
-	if($numD == 1) SendMessage("»ç¿îµå", "SetVolume", "ÃøÁ¤±â_·çÇÁ 0.8");	
-}	SendMessage("¿Àµğ¿À", "SetVolume", "1");
+	if($numA == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ë„ë‚œë°©ì§€ê¸°_ë£¨í”„ 0.8");
+	if($numB == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ì „ìê¸ˆê³ _ë£¨í”„ 0.8");
+	if($numC == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "í™”ì¬ê²½ë³´ê¸°_ë£¨í”„ 0.8");
+	if($numD == 1) SendMessage("ì‚¬ìš´ë“œ", "SetVolume", "ì¸¡ì •ê¸°_ë£¨í”„ 0.8");	
+}	SendMessage("ì˜¤ë””ì˜¤", "SetVolume", "1");
 
 Reset()
 {
@@ -512,32 +512,32 @@ Reset()
 
 Camera1()
 {
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("cµµ³­°æº¸±â"));
-	SendMessage("Ä«¸Ş¶ó", "fov", "-40");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("cë„ë‚œê²½ë³´ê¸°"));
+	SendMessage("ì¹´ë©”ë¼", "fov", "-40");
 }
 
 Camera2()
 {
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("cÀüÀÚ±İ°í"));
-	SendMessage("Ä«¸Ş¶ó", "fov", "-40");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("cì „ìê¸ˆê³ "));
+	SendMessage("ì¹´ë©”ë¼", "fov", "-40");
 }
 
 Camera3()
 {
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("cÈ­Àç°æº¸±â"));
-	SendMessage("Ä«¸Ş¶ó", "fov", "-40");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("cí™”ì¬ê²½ë³´ê¸°"));
+	SendMessage("ì¹´ë©”ë¼", "fov", "-40");
 }
 
 Camera4()
 {
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("cÃøÁ¤±â"));
-	SendMessage("Ä«¸Ş¶ó", "fov", "-40");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("cì¸¡ì •ê¸°"));
+	SendMessage("ì¹´ë©”ë¼", "fov", "-40");
 }
 
 Camera5()
 {
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-	SendMessage("Ä«¸Ş¶ó", "fov", "-75");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+	SendMessage("ì¹´ë©”ë¼", "fov", "-75");
 }
 
 Camera6()
@@ -546,18 +546,18 @@ Camera6()
 	{
 		$Mission1 = ON;
 
-		SendMessage("¿Àµğ¿À", "¿¬ÁÖ", "data/sound/bgm/¹Ì±Ã/¹Ì±Ã02.adp");
-		SendMessage("@³ªÄ§¹İ", "¹ğ¹ğµ¹±â±×¸¸", "");
+		SendMessage("ì˜¤ë””ì˜¤", "ì—°ì£¼", "data/sound/bgm/ë¯¸ê¶/ë¯¸ê¶02.adp");
+		SendMessage("@ë‚˜ì¹¨ë°˜", "ë±…ë±…ëŒê¸°ê·¸ë§Œ", "");
 			
-		SendMessage("Å¸ÀÌ¸Ó", "½ºÅ©¸³Æ®¼³Á¤", "3 0 1 e_ÀüÀÚ±İ°í.BeginEvent *obj ÀüÀÚ±İ°í");
-		SendMessage("Å¸ÀÌ¸Ó", "½ºÅ©¸³Æ®¼³Á¤", "1 0 1 o_±İÀÇºÎÀû.Kill±İÀÇºÎÀû");
+		SendMessage("íƒ€ì´ë¨¸", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "3 0 1 e_ì „ìê¸ˆê³ .BeginEvent *obj ì „ìê¸ˆê³ ");
+		SendMessage("íƒ€ì´ë¨¸", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "1 0 1 o_ê¸ˆì˜ë¶€ì .Killê¸ˆì˜ë¶€ì ");
 		
-		SendMessage("À¯Àú", "ÃÄ´Ùº¸±â", "ÀüÀÚ±İ°í");
-		SendMessage("¹è°æ", "²ô±â", "fri");				
+		SendMessage("ìœ ì €", "ì³ë‹¤ë³´ê¸°", "ì „ìê¸ˆê³ ");
+		SendMessage("ë°°ê²½", "ë„ê¸°", "fri");				
 		return;
 	}
 
-	RunScript("¹èÀüÆÇ", "e_¹èÀüÆÇ.reInit");	
+	RunScript("ë°°ì „íŒ", "e_ë°°ì „íŒ.reInit");	
 	SetTimer(0.5,"EventMode");
 	SetTimer(1,"end");
 }
@@ -576,31 +576,31 @@ reInit()
 
 end()
 {
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
 }
 
 
 on_event()
 {
 	for($i = 1; $i < 38; $i++)
-		SendMessage("±İÀÇÁø_" + $i, "ÄÑ±â", "");
+		SendMessage("ê¸ˆì˜ì§„_" + $i, "ì¼œê¸°", "");
 
 	for($i = 0; $i < 4; $i++)
-		SendMessage("¹è°æ", "ÅØ½ºÃ³±³Ã¼", "steel_0" + $i + " iron_0" + $i + ".bmp");	
+		SendMessage("ë°°ê²½", "í…ìŠ¤ì²˜êµì²´", "steel_0" + $i + " iron_0" + $i + ".bmp");	
 }
 
 before_event()
 {
 	for($i = 1; $i < 38; $i++)
-		SendMessage("±İÀÇÁø_" + $i, "²ô±â", "");
+		SendMessage("ê¸ˆì˜ì§„_" + $i, "ë„ê¸°", "");
 }
 
 after_event()
 {
 	for($i = 1; $i < 38; $i++)
-		DeleteObject("±İÀÇÁø_" + $i);		
+		DeleteObject("ê¸ˆì˜ì§„_" + $i);		
 
 	for($i = 0; $i < 4; $i++)
-		SendMessage("¹è°æ", "ÅØ½ºÃ³±³Ã¼", "iron_0" + $i + ".bmp steel_0" + $i);	
+		SendMessage("ë°°ê²½", "í…ìŠ¤ì²˜êµì²´", "iron_0" + $i + ".bmp steel_0" + $i);	
 }

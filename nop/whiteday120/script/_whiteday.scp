@@ -9,10 +9,10 @@
 //
 //  (C) Sonnori 2000					_whiteday.scp
 //
-//	æğúìman: matzzang		last update: 2000.20.19
+//	ç†±è¡€man: matzzang		last update: 2000.20.19
 //  --------------------------------------------------
 
-/*	½ºÅ×ÀÌÁöÀÇ º¯È¯ ¹æ¹ı
+/*	ìŠ¤í…Œì´ì§€ì˜ ë³€í™˜ ë°©ë²•
 
 		Visual C++ -> Project -> Settings -> Debug Tab ->
 		Program arguments -> ... *stage = main1 ...
@@ -21,7 +21,7 @@
 ScriptMain()
 {	
 	_PlaySound(_GetSoundName());
-	_PlaySound("¾ÆÀÌ" + "ÅÛ" + "È¹µæ");
+	_PlaySound("ì•„ì´" + "í…œ" + "íšë“");
 
 	LoadMainObject();
 	LoadScriptFile();
@@ -30,20 +30,20 @@ ScriptMain()
 LoadMainObject()
 {
 	if (Version() != "E3demo_2001")
-		LoadObject("WObjConsole", "ÄÜ¼Ö", "");
+		LoadObject("WObjConsole", "ì½˜ì†”", "");
 
-	LoadObject("WObjCamera", "Ä«¸Ş¶ó", "");
-	LoadObject("WObjSoundManager", "»ç¿îµå", "");
-	LoadObject("WObjScriptTimer", "Å¸ÀÌ¸Ó", "");
-	LoadObject("WTune", "¿Àµğ¿À", "");
-	LoadObject("WObjCaption", "ÀÚ¸·", "*font " + $G_MiscFolder + $G_CaptionFnt);
-	LoadObject("WObjMacroTracker", "¸ÅÅ©·Î", "");
+	LoadObject("WObjCamera", "ì¹´ë©”ë¼", "");
+	LoadObject("WObjSoundManager", "ì‚¬ìš´ë“œ", "");
+	LoadObject("WObjScriptTimer", "íƒ€ì´ë¨¸", "");
+	LoadObject("WTune", "ì˜¤ë””ì˜¤", "");
+	LoadObject("WObjCaption", "ìë§‰", "*font " + $G_MiscFolder + $G_CaptionFnt);
+	LoadObject("WObjMacroTracker", "ë§¤í¬ë¡œ", "");
 
-	LoadObject("WObjNMenu", "»õ·Î¿î¸Ş´º", "");
+	LoadObject("WObjNMenu", "ìƒˆë¡œìš´ë©”ë‰´", "");
 	LoadObject("WObjWallPaper", "black", "*image data/misc/image/title/black.jpg");	
 	LoadObject("WObjWallPaper", "white", "*image data/misc/image/title/white.jpg");	
-	SendMessage("black", "ÄÑ±â", "");
-	SendMessage("white", "ÄÑ±â", "");
+	SendMessage("black", "ì¼œê¸°", "");
+	SendMessage("white", "ì¼œê¸°", "");
 }
 
 LoadScriptFile()
@@ -56,148 +56,144 @@ LoadScriptFile()
 
 WangED()
 {
-	SendMessage("¸ÅÅ©·Î", "Play", "a.cut00");
+	SendMessage("ë§¤í¬ë¡œ", "Play", "a.cut00");
 }
 
 _Display_Loading_panel()
 {
-	if($°ÔÀÓÃ³À½½ÃÀÛ == TRUE && $ÇöÀç½ºÅ×ÀÌÁö == "º»°ü1")
+	if($ê²Œì„ì²˜ìŒì‹œì‘ == TRUE && $í˜„ì¬ìŠ¤í…Œì´ì§€ == "ë³¸ê´€1")
 	{
-		if (GetLang() == "eng") {
-			LoadObject("WObjWallPaper", "·ÎµùÆÇ³Ú", "*image data/misc/image/·Îµù½Ãµµ¿ò¸».jpg");
-		} else {
-			LoadObject("WObjWallPaper", "·ÎµùÆÇ³Ú", "*image data/misc/image/·Îµù½Ãµµ¿ò¸»_en.jpg");
-		}			
-		SendMessage("·ÎµùÆÇ³Ú", "ÄÑ±â", "");		
-		SendMessage("·ÎµùÆÇ³Ú", "°ªÁöÁ¤", "¾ËÆÄ 1");		
+		LoadObject("WObjWallPaper", "ë¡œë”©íŒë„¬", "*image data/misc/image/ë¡œë”©ì‹œë„ì›€ë§.jpg");				
+		SendMessage("ë¡œë”©íŒë„¬", "ì¼œê¸°", "");		
+		SendMessage("ë¡œë”©íŒë„¬", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");		
 		SetTimer(3, "_whiteday._Destroy_Loading_panel");
 		return;
 	}
-	else if($ÇöÀç½ºÅ×ÀÌÁö == "atype" || $ÇöÀç½ºÅ×ÀÌÁö == "staffroll" || $ÇöÀç½ºÅ×ÀÌÁö == "devil" || $ÇöÀç½ºÅ×ÀÌÁö == "goodbye" )
+	else if($í˜„ì¬ìŠ¤í…Œì´ì§€ == "atype" || $í˜„ì¬ìŠ¤í…Œì´ì§€ == "staffroll" || $í˜„ì¬ìŠ¤í…Œì´ì§€ == "devil" || $í˜„ì¬ìŠ¤í…Œì´ì§€ == "goodbye" )
 	{
-		if($¼º¾Æ¿£µùÆäÀÌÆÛ == 1)
+		if($ì„±ì•„ì—”ë”©í˜ì´í¼ == 1)
 		{
-			LoadObject("WObjWallPaper", "·ÎµùÆÇ³Ú", "*image data/misc/image/title/·Îµù_¼º¾Æ.jpg");
+			LoadObject("WObjWallPaper", "ë¡œë”©íŒë„¬", "*image data/misc/image/title/ë¡œë”©_ì„±ì•„.jpg");
 		}
 		else
-			LoadObject("WObjWallPaper", "·ÎµùÆÇ³Ú", "*image data/misc/image/title/labymark.jpg");
+			LoadObject("WObjWallPaper", "ë¡œë”©íŒë„¬", "*image data/misc/image/title/labymark.jpg");
 	}
 	else
-		LoadObject("WObjWallPaper", "·ÎµùÆÇ³Ú", "*image data/misc/image/·Îµù.jpg");
-	SendMessage("·ÎµùÆÇ³Ú", "ÄÑ±â", "");
-	SendMessage("·ÎµùÆÇ³Ú", "°ªÁöÁ¤", "¾ËÆÄ 1");
+		LoadObject("WObjWallPaper", "ë¡œë”©íŒë„¬", "*image data/misc/image/ë¡œë”©.jpg");
+	SendMessage("ë¡œë”©íŒë„¬", "ì¼œê¸°", "");
+	SendMessage("ë¡œë”©íŒë„¬", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
 	SetTimer(0.1, "_whiteday._FadeOut_Loading_panel");
 }
 
 _FadeOut_Loading_panel()
 {
-	SendMessage("·ÎµùÆÇ³Ú", "°ªÁöÁ¤", "µ¨Å¸ -0.5");
+	SendMessage("ë¡œë”©íŒë„¬", "ê°’ì§€ì •", "ë¸íƒ€ -0.5");
 	SetTimer(0.6, "_whiteday._Destroy_Loading_panel");
 }
 
 _Destroy_Loading_panel()
 {
-	DeleteObject("·ÎµùÆÇ³Ú");
+	DeleteObject("ë¡œë”©íŒë„¬");
 }
 
 _Intro_Sound_1()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "intro01.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "intro01.wav");
 }
 
 _Intro_Sound_2()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("¹®_°ÔÀÓ½ÃÀÛ") + " intro02.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("ë¬¸_ê²Œì„ì‹œì‘") + " intro02.wav");
 }
 
 FadeIn()
 {
-	SendMessage("black", "°ªÁöÁ¤", "¾ËÆÄ 1");
-	SendMessage("black", "°ªÁöÁ¤", "µ¨Å¸ -1");
+	SendMessage("black", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
+	SendMessage("black", "ê°’ì§€ì •", "ë¸íƒ€ -1");
 }
 
 QFadeIn()
 {
-	SendMessage("black", "°ªÁöÁ¤", "¾ËÆÄ -1");
-	SendMessage("black", "°ªÁöÁ¤", "µ¨Å¸ -1");
+	SendMessage("black", "ê°’ì§€ì •", "ì•ŒíŒŒ -1");
+	SendMessage("black", "ê°’ì§€ì •", "ë¸íƒ€ -1");
 }
 
 FadeOut()
 {
-	SendMessage("black", "°ªÁöÁ¤", "¾ËÆÄ 0");
-	SendMessage("black", "°ªÁöÁ¤", "µ¨Å¸ 1");
+	SendMessage("black", "ê°’ì§€ì •", "ì•ŒíŒŒ 0");
+	SendMessage("black", "ê°’ì§€ì •", "ë¸íƒ€ 1");
 }
 
 QFadeOut()
 {
-	SendMessage("black","°ªÁöÁ¤","¾ËÆÄ 0");
-	SendMessage("black","°ªÁöÁ¤","µ¨Å¸ 0.1");
+	SendMessage("black","ê°’ì§€ì •","ì•ŒíŒŒ 0");
+	SendMessage("black","ê°’ì§€ì •","ë¸íƒ€ 0.1");
 }
 
 
 WhiteIn()
 {
-	SendMessage("white", "°ªÁöÁ¤", "¾ËÆÄ 1");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ -1");
+	SendMessage("white", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ -1");
 }
 
 WhiteOut()
 {
-	SendMessage("white", "°ªÁöÁ¤", "¾ËÆÄ 0");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ 1");
+	SendMessage("white", "ê°’ì§€ì •", "ì•ŒíŒŒ 0");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ 1");
 }
 
 SWhiteIn()
 {
-	SendMessage("white", "°ªÁöÁ¤", "¾ËÆÄ 1");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ -0.5");
+	SendMessage("white", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ -0.5");
 }
 
 SWhiteOut()
 {
-	SendMessage("white", "°ªÁöÁ¤", "¾ËÆÄ 0");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ 0.5");
+	SendMessage("white", "ê°’ì§€ì •", "ì•ŒíŒŒ 0");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ 0.5");
 }
 
 
 FlashBack()
 {
-	SendMessage("white", "°ªÁöÁ¤"," ¾ËÆÄ 0");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ 0.3");
+	SendMessage("white", "ê°’ì§€ì •"," ì•ŒíŒŒ 0");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ 0.3");
 	SetTimer( 0.3 , "_whiteday.FlashBack2");
 }
 
 FlashBack2()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ","macro/ÇÃ·¡½¬.wav");
-	SendMessage("white", "°ªÁöÁ¤"," ¾ËÆÄ 1");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ -0.3");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼","macro/í”Œë˜ì‰¬.wav");
+	SendMessage("white", "ê°’ì§€ì •"," ì•ŒíŒŒ 1");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ -0.3");
 }
 
 WhiteZoom()
 {
-	SendMessage("white", "°ªÁöÁ¤"," ¾ËÆÄ 0");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ 0.2");
+	SendMessage("white", "ê°’ì§€ì •"," ì•ŒíŒŒ 0");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ 0.2");
 	SetTimer( 0.2 , "_whiteday.WhiteZoom2");
 }
 
 WhiteZoom2()
 {
-	SendMessage("white", "°ªÁöÁ¤"," ¾ËÆÄ 1");
-	SendMessage("white", "°ªÁöÁ¤", "µ¨Å¸ -0.2");
+	SendMessage("white", "ê°’ì§€ì •"," ì•ŒíŒŒ 1");
+	SendMessage("white", "ê°’ì§€ì •", "ë¸íƒ€ -0.2");
 }
 
 LoadMainGameObject()
 {
-	LoadObject("WObjPlayer", "À¯Àú", "*ai ¿ÀºêÁ§Æ®_À¯Àú._À¯Àú *gravity");	
+	LoadObject("WObjPlayer", "ìœ ì €", "*ai ì˜¤ë¸Œì íŠ¸_ìœ ì €._ìœ ì € *gravity");	
 }
 
 DestroyMainObject()
 {
-	DeleteObject("À¯Àú");
-	DeleteObject("Ä«¸Ş¶ó");
-	LoadObject("WObjCamera", "Ä«¸Ş¶ó", "");
-//	SendMessage("Ä«¸Ş¶ó", "²ô±â");
+	DeleteObject("ìœ ì €");
+	DeleteObject("ì¹´ë©”ë¼");
+	LoadObject("WObjCamera", "ì¹´ë©”ë¼", "");
+//	SendMessage("ì¹´ë©”ë¼", "ë„ê¸°");
 }
 
 StartBanner()
@@ -207,59 +203,59 @@ StartBanner()
 	else if (GetRegistry("Option\LowPolygon") == "0") 
 		$NPC_poly = 1;
 
-	switch($ÇöÀç½ºÅ×ÀÌÁö)
+	switch($í˜„ì¬ìŠ¤í…Œì´ì§€)
 	{
-		case "º»°ü1" :
-			$ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë = GetString("area1");
-			$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS1");
+		case "ë³¸ê´€1" :
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© = GetString("area1");
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS1");
 
-			$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_main1.bmp";
+			$ìë§‰ì´ë¯¸ì§€ = "chap_g_main1.bmp";
 			$stage = 0;			
 			break;
 
-		case "º»°ü2" :
-			$ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë = GetString("area2");
+		case "ë³¸ê´€2" :
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© = GetString("area2");
 
-			if ($ÁøÇà·çÆ® == 0)
+			if ($ì§„í–‰ë£¨íŠ¸ == 0)
 			{
-				$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS2");
-				$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_main2_a.bmp";
+				$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS2");
+				$ìë§‰ì´ë¯¸ì§€ = "chap_g_main2_a.bmp";
 			}	else
 			{
-				$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS3");
-				$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_main2_b.bmp";
+				$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS3");
+				$ìë§‰ì´ë¯¸ì§€ = "chap_g_main2_b.bmp";
 			}
 			$stage = 1;
 			break;
 
-		case "½Å°ü" :
-			$ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë = GetString("area3");
+		case "ì‹ ê´€" :
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© = GetString("area3");
 
-			if ($ÁøÇà·çÆ® == 0)
+			if ($ì§„í–‰ë£¨íŠ¸ == 0)
 			{
-				$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS4");
-				$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_new_a.bmp";
+				$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS4");
+				$ìë§‰ì´ë¯¸ì§€ = "chap_g_new_a.bmp";
 			}	else
 			{
-				$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS5");
-				$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_new_b.bmp";
+				$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS5");
+				$ìë§‰ì´ë¯¸ì§€ = "chap_g_new_b.bmp";
 			}
 			$stage = 2;
 			break;
 
-		case "°­´ç";
-			$ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë = GetString("area4");
-			$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS6");
+		case "ê°•ë‹¹";
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© = GetString("area4");
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS6");
 
-			$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_gym.bmp";
+			$ìë§‰ì´ë¯¸ì§€ = "chap_g_gym.bmp";
 			$stage = 3;
 			break;
 
-		case "¹Ì±Ã" :
-			$ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë = GetString("area5");
-			$ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ = GetString("areaS7");
+		case "ë¯¸ê¶" :
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© = GetString("area5");
+			$í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© = GetString("areaS7");
 
-			$ÀÚ¸·ÀÌ¹ÌÁö = "chap_g_last.bmp";
+			$ìë§‰ì´ë¯¸ì§€ = "chap_g_last.bmp";
 			$stage = 4;
 			break;
 
@@ -271,23 +267,23 @@ StartBanner()
 			break;
 	}
 
-	if ($ÇöÀç½ºÅ×ÀÌÁö != "" )
+	if ($í˜„ì¬ìŠ¤í…Œì´ì§€ != "" )
 	{
-		if ($ÇöÀç½ºÅ×ÀÌÁö != "¹Ì±Ã" && $ÇöÀç½ºÅ×ÀÌÁö != "°­´ç" && $ÇöÀç½ºÅ×ÀÌÁö != "devil" && $ÇöÀç½ºÅ×ÀÌÁö != "goodbye")
+		if ($í˜„ì¬ìŠ¤í…Œì´ì§€ != "ë¯¸ê¶" && $í˜„ì¬ìŠ¤í…Œì´ì§€ != "ê°•ë‹¹" && $í˜„ì¬ìŠ¤í…Œì´ì§€ != "devil" && $í˜„ì¬ìŠ¤í…Œì´ì§€ != "goodbye")
 		{
-			SetTimer(0, "_whiteday._°Ç¹°ÁøÀÔ");
+			SetTimer(0, "_whiteday._ê±´ë¬¼ì§„ì…");
 		}
 
-		if($ÇöÀç½ºÅ×ÀÌÁö == "°­´ç" || $ÇöÀç½ºÅ×ÀÌÁö == "¹Ì±Ã")
+		if($í˜„ì¬ìŠ¤í…Œì´ì§€ == "ê°•ë‹¹" || $í˜„ì¬ìŠ¤í…Œì´ì§€ == "ë¯¸ê¶")
 		{
-			if($°ÔÀÓ¸ğµå != 2 && $°ÔÀÓ¸ğµå != 3)
-				SetTimer(0, "o_³«¼­Àå.autosave");
+			if($ê²Œì„ëª¨ë“œ != 2 && $ê²Œì„ëª¨ë“œ != 3)
+				SetTimer(0, "o_ë‚™ì„œì¥.autosave");
 			else
 			{
-				if($ÇöÀç½ºÅ×ÀÌÁö == "¹Ì±Ã")
+				if($í˜„ì¬ìŠ¤í…Œì´ì§€ == "ë¯¸ê¶")
 					SetTimer(0.1,"_last._lastmacro");
 				else
-					SetTimer(0, "_whiteday._°Ç¹°ÁøÀÔ");
+					SetTimer(0, "_whiteday._ê±´ë¬¼ì§„ì…");
 			}
 		}
 
@@ -298,37 +294,37 @@ StartBanner()
 
 ResetMainGameObject()
 {
-	SendMessage("Å¸ÀÌ¸Ó", "¾À»èÁ¦", "");
-	SendMessage("main", "¾À»èÁ¦", "");
-	SendMessage("»ç¿îµå", "»ç¿îµå¿ÏÀüÃÊ±âÈ­", "");
-	SendMessage("¿Àµğ¿À", "¿¬ÁÖ¸ØÃã");
-	SendMessage("Ä«¸Ş¶ó", "ÃÊ±âÈ­", "");
+	SendMessage("íƒ€ì´ë¨¸", "ì”¬ì‚­ì œ", "");
+	SendMessage("main", "ì”¬ì‚­ì œ", "");
+	SendMessage("ì‚¬ìš´ë“œ", "ì‚¬ìš´ë“œì™„ì „ì´ˆê¸°í™”", "");
+	SendMessage("ì˜¤ë””ì˜¤", "ì—°ì£¼ë©ˆì¶¤");
+	SendMessage("ì¹´ë©”ë¼", "ì´ˆê¸°í™”", "");
 
-	SendMessage("main", "¸®½ºÆ®ÃÊ±âÈ­", "");		// ±³½ÇÀÌ»ó»óÈ² ¸®½ºÆ® ÃÊ±âÈ­
-	SendMessage("main", "¸®½ºÆ®ÃÊ±âÈ­", "1");		// ¼öÀ§¼øÂûÄÚ½º ¸®½ºÆ® ÃÊ±âÈ­
+	SendMessage("main", "ë¦¬ìŠ¤íŠ¸ì´ˆê¸°í™”", "");		// êµì‹¤ì´ìƒìƒí™© ë¦¬ìŠ¤íŠ¸ ì´ˆê¸°í™”
+	SendMessage("main", "ë¦¬ìŠ¤íŠ¸ì´ˆê¸°í™”", "1");		// ìˆ˜ìœ„ìˆœì°°ì½”ìŠ¤ ë¦¬ìŠ¤íŠ¸ ì´ˆê¸°í™”
 }
 
 DestroyStage()
 {
-	switch($ÇöÀç½ºÅ×ÀÌÁö)
+	switch($í˜„ì¬ìŠ¤í…Œì´ì§€)
 	{
-		case "º»°ü1":
+		case "ë³¸ê´€1":
 			RunScript("", "_main1.Destroy");
 			break;
 
-		case "º»°ü2":
+		case "ë³¸ê´€2":
 			RunScript("", "_main2.Destroy");
 			break;
 
-		case "½Å°ü":
+		case "ì‹ ê´€":
 			RunScript("", "_new.Destroy");
 			break;
 
-		case "°­´ç":
+		case "ê°•ë‹¹":
 			RunScript("", "_gym.Destroy");
 			break;
 
-		case "¹Ì±Ã":
+		case "ë¯¸ê¶":
 			RunScript("", "_last.Destroy");
 			break;
 
@@ -337,110 +333,110 @@ DestroyStage()
 			break;
 	}
 
-	SendMessage("À¯Àú", "¾ÆÀÌÅÛÀåºñÃë¼Ò", "");
-	SendMessage("»ç¿îµå", "»ç¿îµå¿ÏÀüÃÊ±âÈ­", "");
-	SendMessage("»ç¿îµå", "µµÃ»ÃÊ±âÈ­", "");
-	SendMessage("main", "VISÃÊ±âÈ­", "");
+	SendMessage("ìœ ì €", "ì•„ì´í…œì¥ë¹„ì·¨ì†Œ", "");
+	SendMessage("ì‚¬ìš´ë“œ", "ì‚¬ìš´ë“œì™„ì „ì´ˆê¸°í™”", "");
+	SendMessage("ì‚¬ìš´ë“œ", "ë„ì²­ì´ˆê¸°í™”", "");
+	SendMessage("main", "VISì´ˆê¸°í™”", "");
 }
 
 ContinueGame()
 {
-	if (IsObject("Á¤Âû¿ë¼öÀ§"))	
-		RunScript("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§._¼öÀ§·»ÅÏÀåÂø");
+	if (IsObject("ì •ì°°ìš©ìˆ˜ìœ„"))	
+		RunScript("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„._ìˆ˜ìœ„ë Œí„´ì¥ì°©");
 
-	if (IsObject("¸ÅÅ©·Î¿ëÀÌ¼öÀ§"))	
-		RunScript("¸ÅÅ©·Î¿ëÀÌ¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§._¼öÀ§·»ÅÏÀåÂø");
+	if (IsObject("ë§¤í¬ë¡œìš©ì´ìˆ˜ìœ„"))	
+		RunScript("ë§¤í¬ë¡œìš©ì´ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„._ìˆ˜ìœ„ë Œí„´ì¥ì°©");
 
-	if (IsObject("¸ÅÅ©·Î¿ë¼Õ¼öÀ§"))	
-		RunScript("¸ÅÅ©·Î¿ë¼Õ¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§._¼öÀ§·»ÅÏÀåÂø");
+	if (IsObject("ë§¤í¬ë¡œìš©ì†ìˆ˜ìœ„"))	
+		RunScript("ë§¤í¬ë¡œìš©ì†ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„._ìˆ˜ìœ„ë Œí„´ì¥ì°©");
 
-	switch($ÇöÀç½ºÅ×ÀÌÁö)
+	switch($í˜„ì¬ìŠ¤í…Œì´ì§€)
 	{
-		case "º»°ü1":
-//			±İ ÀÌº¥Æ®½Ã ½ºÀ§Ä¡ ÄÑ°í ²ô±â
-//			SendMessage("ÀÛ¾÷¿ë»ç´Ù¸®", "ÁÁÀºÀ§Ä¡", GetObjPos("ÀÛ¾÷¿ë»ç´Ù¸®"));
-			SendMessage("main", "¿Õ¶ßÆÄÀÏÀĞ±â", "#data/main1.wep");
+		case "ë³¸ê´€1":
+//			ê¸ˆ ì´ë²¤íŠ¸ì‹œ ìŠ¤ìœ„ì¹˜ ì¼œê³  ë„ê¸°
+//			SendMessage("ì‘ì—…ìš©ì‚¬ë‹¤ë¦¬", "ì¢‹ì€ìœ„ì¹˜", GetObjPos("ì‘ì—…ìš©ì‚¬ë‹¤ë¦¬"));
+			SendMessage("main", "ì™•ëœ¨íŒŒì¼ì½ê¸°", "#data/main1.wep");
 
-			if ($Mission1 == OFF && $º»°ü1_¼¼È¯_±â°è½Ç¾Õ´ëÈ­ == TRUE)
+			if ($Mission1 == OFF && $ë³¸ê´€1_ì„¸í™˜_ê¸°ê³„ì‹¤ì•ëŒ€í™” == TRUE)
 			{
-				ChangeObjValue("¹èÀüÆÇ", "Alram", -1);
-				RunScript("¹èÀüÆÇ", "e_¹èÀüÆÇ.EventMode");
+				ChangeObjValue("ë°°ì „íŒ", "Alram", -1);
+				RunScript("ë°°ì „íŒ", "e_ë°°ì „íŒ.EventMode");
 			}			
 
-			if($º»°ü1_¼¼È¯_ÇĞÀûºÎ½ÇÀÌº¥Æ® == TRUE && $½Å°ü_¼¼È¯_Àº¹ÌÀÌº¥Æ® == 0)
+			if($ë³¸ê´€1_ì„¸í™˜_í•™ì ë¶€ì‹¤ì´ë²¤íŠ¸ == TRUE && $ì‹ ê´€_ì„¸í™˜_ì€ë¯¸ì´ë²¤íŠ¸ == 0)
 			{
-				if($AI_Á¤Âû¿ë¼öÀ§ == ON)
-					$AI_º»°ü1_Active = 2;
+				if($AI_ì •ì°°ìš©ìˆ˜ìœ„ == ON)
+					$AI_ë³¸ê´€1_Active = 2;
 
-				RunScript("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§.save_setting");
-				if($AI_º»°ü1_Active == 2)
-					SetTimer(0, "Ä³¸¯ÅÍ_¼öÀ§._¸®¼Â *obj Á¤Âû¿ë¼öÀ§");
-				else if($AI_º»°ü1_Active == 1)
+				RunScript("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„.save_setting");
+				if($AI_ë³¸ê´€1_Active == 2)
+					SetTimer(0, "ìºë¦­í„°_ìˆ˜ìœ„._ë¦¬ì…‹ *obj ì •ì°°ìš©ìˆ˜ìœ„");
+				else if($AI_ë³¸ê´€1_Active == 1)
 				{
-					$AI_¼öÀ§¿¹¾àµîÀå = TRUE;				
-					SetTimer(60, "Ä³¸¯ÅÍ_¼öÀ§._¿¹¾àµîÀå *obj Á¤Âû¿ë¼öÀ§");
+					$AI_ìˆ˜ìœ„ì˜ˆì•½ë“±ì¥ = TRUE;				
+					SetTimer(60, "ìºë¦­í„°_ìˆ˜ìœ„._ì˜ˆì•½ë“±ì¥ *obj ì •ì°°ìš©ìˆ˜ìœ„");
 				}									
 			}
 			break;
 
-		case "º»°ü2":
-			SendMessage("main", "¿Õ¶ßÆÄÀÏÀĞ±â", "#data/main2.wep");
+		case "ë³¸ê´€2":
+			SendMessage("main", "ì™•ëœ¨íŒŒì¼ì½ê¸°", "#data/main2.wep");
 
-			if($½Å°ü_¼¼È¯_Àº¹ÌÀÌº¥Æ® == 0)
+			if($ì‹ ê´€_ì„¸í™˜_ì€ë¯¸ì´ë²¤íŠ¸ == 0)
 			{
-				if($AI_Á¤Âû¿ë¼öÀ§ == ON)
-					$AI_º»°ü2_Active = 2;
+				if($AI_ì •ì°°ìš©ìˆ˜ìœ„ == ON)
+					$AI_ë³¸ê´€2_Active = 2;
 
-				RunScript("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§.save_setting");
-				if($AI_º»°ü2_Active == 2)
-					SetTimer(0, "Ä³¸¯ÅÍ_¼öÀ§._¸®¼Â *obj Á¤Âû¿ë¼öÀ§");
-				else if($AI_º»°ü2_Active == 1)
+				RunScript("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„.save_setting");
+				if($AI_ë³¸ê´€2_Active == 2)
+					SetTimer(0, "ìºë¦­í„°_ìˆ˜ìœ„._ë¦¬ì…‹ *obj ì •ì°°ìš©ìˆ˜ìœ„");
+				else if($AI_ë³¸ê´€2_Active == 1)
 				{
-					$AI_¼öÀ§¿¹¾àµîÀå = TRUE;				
-					SetTimer(60, "Ä³¸¯ÅÍ_¼öÀ§._¿¹¾àµîÀå *obj Á¤Âû¿ë¼öÀ§");
+					$AI_ìˆ˜ìœ„ì˜ˆì•½ë“±ì¥ = TRUE;				
+					SetTimer(60, "ìºë¦­í„°_ìˆ˜ìœ„._ì˜ˆì•½ë“±ì¥ *obj ì •ì°°ìš©ìˆ˜ìœ„");
 				}									
 			}
 			break;
 
-		case "½Å°ü":
-			SendMessage("main", "¿Õ¶ßÆÄÀÏÀĞ±â", "#data/new.wep");
+		case "ì‹ ê´€":
+			SendMessage("main", "ì™•ëœ¨íŒŒì¼ì½ê¸°", "#data/new.wep");
 
-			if($½Å°ü_¼¼È¯_Àº¹ÌÀÌº¥Æ® == 0 && $¹®_K2 == UNLOCK)
+			if($ì‹ ê´€_ì„¸í™˜_ì€ë¯¸ì´ë²¤íŠ¸ == 0 && $ë¬¸_K2 == UNLOCK)
 			{
-				if($AI_Á¤Âû¿ë¼öÀ§ == ON)
-					$AI_½Å°ü_Active = 2;
+				if($AI_ì •ì°°ìš©ìˆ˜ìœ„ == ON)
+					$AI_ì‹ ê´€_Active = 2;
 
-				RunScript("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§.save_setting");
-				if($AI_½Å°ü_Active == 2)
-					SetTimer(0, "Ä³¸¯ÅÍ_¼öÀ§._¸®¼Â *obj Á¤Âû¿ë¼öÀ§");
+				RunScript("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„.save_setting");
+				if($AI_ì‹ ê´€_Active == 2)
+					SetTimer(0, "ìºë¦­í„°_ìˆ˜ìœ„._ë¦¬ì…‹ *obj ì •ì°°ìš©ìˆ˜ìœ„");
 			}
 
-			SendMessage("¸ÅÅ©·Î¿ëÀÌ¼öÀ§", "À§Ä¡", "0 0 0");
-			SendMessage("¸ÅÅ©·Î¿ë¼Õ¼öÀ§", "À§Ä¡", "0 0 0");	
+			SendMessage("ë§¤í¬ë¡œìš©ì´ìˆ˜ìœ„", "ìœ„ì¹˜", "0 0 0");
+			SendMessage("ë§¤í¬ë¡œìš©ì†ìˆ˜ìœ„", "ìœ„ì¹˜", "0 0 0");	
 			
-			$½Å°ü_¼¼È¯_ºÒÄÑÁú±³½Ç¼ö = 0;
-			$½Å°ü_¼¼È¯_ºÒ¾ÈÄÑÁú±³½Ç¼ö = 0;
+			$ì‹ ê´€_ì„¸í™˜_ë¶ˆì¼œì§ˆêµì‹¤ìˆ˜ = 0;
+			$ì‹ ê´€_ì„¸í™˜_ë¶ˆì•ˆì¼œì§ˆêµì‹¤ìˆ˜ = 0;
 			
 			for($i = 1; $i < 13; $i++)
 			{
-				if(TakeObjValue("½ºÀ§Ä¡_3ÇĞ³â" + $i + "¹İ", "TurnOnFlag") == ON)
+				if(TakeObjValue("ìŠ¤ìœ„ì¹˜_3í•™ë…„" + $i + "ë°˜", "TurnOnFlag") == ON)
 				{
-					if(TakeObjValue("½ºÀ§Ä¡_3ÇĞ³â" + $i + "¹İ", "event") == 1)
-						$½Å°ü_¼¼È¯_ºÒÄÑÁú±³½Ç¼ö++;						
+					if(TakeObjValue("ìŠ¤ìœ„ì¹˜_3í•™ë…„" + $i + "ë°˜", "event") == 1)
+						$ì‹ ê´€_ì„¸í™˜_ë¶ˆì¼œì§ˆêµì‹¤ìˆ˜++;						
 					else
-						$½Å°ü_¼¼È¯_ºÒ¾ÈÄÑÁú±³½Ç¼ö++;
+						$ì‹ ê´€_ì„¸í™˜_ë¶ˆì•ˆì¼œì§ˆêµì‹¤ìˆ˜++;
 				}				
 			}
 			break;
 
-		case "°­´ç":
-			SendMessage("main", "¿Õ¶ßÆÄÀÏÀĞ±â", "#data/gym.wep");
-			SendMessage("À¯Àú", "À§Ä¡", "" + FindPoint("½ÃÀÛÀ§Ä¡"));
+		case "ê°•ë‹¹":
+			SendMessage("main", "ì™•ëœ¨íŒŒì¼ì½ê¸°", "#data/gym.wep");
+			SendMessage("ìœ ì €", "ìœ„ì¹˜", "" + FindPoint("ì‹œì‘ìœ„ì¹˜"));
 			break;
 
-		case "¹Ì±Ã":
-			SendMessage("¹è°æ", "bspmode", "4");
-			SetTimer(0, "_last._·ÎµùÈÄ½ÃÀÛ");
+		case "ë¯¸ê¶":
+			SendMessage("ë°°ê²½", "bspmode", "4");
+			SetTimer(0, "_last._ë¡œë”©í›„ì‹œì‘");
 			break;
 
 		case "devil":
@@ -448,91 +444,91 @@ ContinueGame()
 	}
 }
 
-//	¼¼ ÀÌ ºê
+//	ì„¸ ì´ ë¸Œ
 //  Save
 
 _ShowResult()
 {
-	switch($ÇöÀç½ºÅ×ÀÌÁö) {
-		case "º»°ü1":
+	switch($í˜„ì¬ìŠ¤í…Œì´ì§€) {
+		case "ë³¸ê´€1":
 			$currentAreaString = GetString("area01"); // Main Building 1
 			break;
-		case "º»°ü2":
+		case "ë³¸ê´€2":
 			$currentAreaString = GetString("area02"); // Main Building 2
 			break;
-		case "½Å°ü":
+		case "ì‹ ê´€":
 			$currentAreaString = GetString("area3"); // New Building
 			break;
-		case "°­´ç":
+		case "ê°•ë‹¹":
 			$currentAreaString = GetString("area4"); // Auditorium
 			break;
-		case "¹Ì±Ã":
+		case "ë¯¸ê¶":
 			$currentAreaString = GetString("area5"); // The Labyrinth
 			break;
 		default:
-			$currentAreaString = $ÇöÀç½ºÅ×ÀÌÁö; // anything else
+			$currentAreaString = $í˜„ì¬ìŠ¤í…Œì´ì§€; // anything else
 			break;
 	}
-	SendMessage("ÀÚ¸·","¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s3") + "\n\1" + $currentAreaString + " / " + $ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ + "\0");
+	SendMessage("ìë§‰","ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s3") + "\n\1" + $currentAreaString + " / " + $í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª© + "\0");
 }
 
 _SaveScene()
 {	
-	switch($ÇöÀç½ºÅ×ÀÌÁö) {
-		case "º»°ü1":
+	switch($í˜„ì¬ìŠ¤í…Œì´ì§€) {
+		case "ë³¸ê´€1":
 			$saveAreaString = GetString("areaShort1"); // Main Building 1
 			break;
-		case "º»°ü2":
+		case "ë³¸ê´€2":
 			$saveAreaString = GetString("areaShort2"); // Main Building 2
 			break;
-		case "½Å°ü":
+		case "ì‹ ê´€":
 			$saveAreaString = GetString("areaShort3"); // New Building
 			break;
-		case "°­´ç":
+		case "ê°•ë‹¹":
 			$saveAreaString = GetString("areaShort4"); // Auditorium
 			break;
-		case "¹Ì±Ã":
+		case "ë¯¸ê¶":
 			$saveAreaString = GetString("areaShort5"); // The Labyrinth
 			break;
 		default:
-			$saveAreaString = $ÇöÀç½ºÅ×ÀÌÁö; // anything else
+			$saveAreaString = $í˜„ì¬ìŠ¤í…Œì´ì§€; // anything else
 			break;
 	}
 	
 	$saveVersion = 1.03;
 
-	if ($¿ÀÅä¼¼ÀÌºêÁøÀÔ == 0)
+	if ($ì˜¤í† ì„¸ì´ë¸Œì§„ì… == 0)
 	{
 		if ($quick_save == 0)
 		{
-			SendMessage("À¯Àú", "Æó±â", "»çÀÎÆæ");
-			SendMessage("»õ·Î¿î¸Ş´º", "²ô±â", "");
+			SendMessage("ìœ ì €", "íê¸°", "ì‚¬ì¸íœ");
+			SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ë„ê¸°", "");
 			SetTimer(0.1, "_whiteday._ShowResult");
-			$¼¼ÀÌºêÈ½¼ö++;
+			$ì„¸ì´ë¸ŒíšŸìˆ˜++;
 		}	else
 			$quick_save = 0;
 
-		$title = $¼º + " " + $ÀÌ¸§ + " / " + $saveAreaString + " " + ConvTime(GetTime("ÇÃ·¹ÀÌ½Ã°£"), "ÇÃ·¹ÀÌ½Ã°£") + " / " + $ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ;
+		$title = $ì„± + " " + $ì´ë¦„ + " / " + $saveAreaString + " " + ConvTime(GetTime("í”Œë ˆì´ì‹œê°„"), "í”Œë ˆì´ì‹œê°„") + " / " + $í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª©;
 		SendMessage("main", "savescene", $slot + " " + $title);
-//			SendMessage("ÀÚ¸·","¹®ÀÚÃâ·ÂÈÄ´ë±â","¼¼ÀÌºêÇß½À´Ï´Ù.\n\1" + $title + "\0");
+//			SendMessage("ìë§‰","ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°","ì„¸ì´ë¸Œí–ˆìŠµë‹ˆë‹¤.\n\1" + $title + "\0");
 	}
 	else
 	{
-		SendMessage("»õ·Î¿î¸Ş´º", "²ô±â", "");
-		$title = $¼º + " " + $ÀÌ¸§ + " / " + $saveAreaString + " " + ConvTime(GetTime("ÇÃ·¹ÀÌ½Ã°£"), "ÇÃ·¹ÀÌ½Ã°£") + " / " + $ÇöÀç½ºÅ×ÀÌÁöÁ¦¸ñ;
+		SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ë„ê¸°", "");
+		$title = $ì„± + " " + $ì´ë¦„ + " / " + $saveAreaString + " " + ConvTime(GetTime("í”Œë ˆì´ì‹œê°„"), "í”Œë ˆì´ì‹œê°„") + " / " + $í˜„ì¬ìŠ¤í…Œì´ì§€ì œëª©;
 		
-		if($¿ÀÅä¼¼ÀÌºêÁøÀÔ == 1)
+		if($ì˜¤í† ì„¸ì´ë¸Œì§„ì… == 1)
 			SendMessage("main", "savescene", $slot + " " + $title);
 
 		SetTimer(0, "_whiteday.FadeIn");
 		
-		if($ÇöÀç½ºÅ×ÀÌÁö == "¹Ì±Ã")
+		if($í˜„ì¬ìŠ¤í…Œì´ì§€ == "ë¯¸ê¶")
 			SetTimer(0.1,"_last._lastmacro");
-		else if($ÇöÀç½ºÅ×ÀÌÁö == "°­´ç")
-			SetTimer(0.1, "_whiteday._°Ç¹°ÁøÀÔ");
+		else if($í˜„ì¬ìŠ¤í…Œì´ì§€ == "ê°•ë‹¹")
+			SetTimer(0.1, "_whiteday._ê±´ë¬¼ì§„ì…");
 			
 
-		$¿ÀÅä¼¼ÀÌºêÁøÀÔ = 0;
+		$ì˜¤í† ì„¸ì´ë¸Œì§„ì… = 0;
 	}
 }
 
@@ -546,20 +542,20 @@ _QuickSave()
 {
 	$slot = 0;
 	$quick_save = 1;
-	$¿ÀÅä¼¼ÀÌºêÁøÀÔ = 0;	
+	$ì˜¤í† ì„¸ì´ë¸Œì§„ì… = 0;	
 	
 	_SaveScene();
 	TextOut(GetString("QuickSave"));
 }
 
-//	·Î µå
+//	ë¡œ ë“œ
 //  Load
 
 _LoadScene()
 {
-//	SendMessage("»ç¿îµå", "»ç¿îµå¿ÏÀüÃÊ±âÈ­");
-//	SendMessage("¿Àµğ¿À", "¿¬ÁÖ¸ØÃã");
-	$ÇöÀç½ºÅ×ÀÌÁö = "·Îµù¿ä";
+//	SendMessage("ì‚¬ìš´ë“œ", "ì‚¬ìš´ë“œì™„ì „ì´ˆê¸°í™”");
+//	SendMessage("ì˜¤ë””ì˜¤", "ì—°ì£¼ë©ˆì¶¤");
+	$í˜„ì¬ìŠ¤í…Œì´ì§€ = "ë¡œë”©ìš”";
 	SendMessage("main", "LOADSCENE", $slot);
 	RunScript("", "_whiteday.StartBanner");
 }
@@ -570,170 +566,170 @@ _QuickLoad()
 	_SaveScene();
 }
 
-//	¸Å Å© ·Î
+//	ë§¤ í¬ ë¡œ
 //  Macro
 
-_¸ÅÅ©·Î½ÃÀÛ()
+_ë§¤í¬ë¡œì‹œì‘()
 {
-	$AI_¼öÀ§¿¹¾àµîÀå = FALSE;
-	$AI_¼öÀ§_Active = 0;
-	RunScript("À¯Àú", "¿ÀºêÁ§Æ®_À¯Àú._À¯Àú._ÀÎº¥Åä¸®²ô±â");
-	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-	SendMessage("Çãµå", "²ô±â", ""); 
-	SendMessage("ÀÚ¸·", "È°¼ºÈ­", ""); 
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â"); 
-	SendMessage("ÀÚ¸·", "½ÇÇàÇÔ¼ö", "");
-	RunScript("¼Ò¿µ", "Ä³¸¯ÅÍ_¼Ò¿µ._¼Ò¿µ.Disable");
-	RunScript("¼º¾Æ", "Ä³¸¯ÅÍ_¼º¾Æ._¼º¾Æ.Disable");
-	RunScript("ÁöÇö", "Ä³¸¯ÅÍ_ÁöÇö._ÁöÇö.Disable");	
-	$AI_º¹µµ°Å¹Ì = OFF;
-	$AI_±³½Ç°Å¹Ì = OFF;
-	$AI_ÃµÁ¤±Í½Å = OFF;		
-	$¸ÅÅ©·Î°¡µ¿Áß = 1;		
+	$AI_ìˆ˜ìœ„ì˜ˆì•½ë“±ì¥ = FALSE;
+	$AI_ìˆ˜ìœ„_Active = 0;
+	RunScript("ìœ ì €", "ì˜¤ë¸Œì íŠ¸_ìœ ì €._ìœ ì €._ì¸ë²¤í† ë¦¬ë„ê¸°");
+	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+	SendMessage("í—ˆë“œ", "ë„ê¸°", ""); 
+	SendMessage("ìë§‰", "í™œì„±í™”", ""); 
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°"); 
+	SendMessage("ìë§‰", "ì‹¤í–‰í•¨ìˆ˜", "");
+	RunScript("ì†Œì˜", "ìºë¦­í„°_ì†Œì˜._ì†Œì˜.Disable");
+	RunScript("ì„±ì•„", "ìºë¦­í„°_ì„±ì•„._ì„±ì•„.Disable");
+	RunScript("ì§€í˜„", "ìºë¦­í„°_ì§€í˜„._ì§€í˜„.Disable");	
+	$AI_ë³µë„ê±°ë¯¸ = OFF;
+	$AI_êµì‹¤ê±°ë¯¸ = OFF;
+	$AI_ì²œì •ê·€ì‹  = OFF;		
+	$ë§¤í¬ë¡œê°€ë™ì¤‘ = 1;		
 	$NPC = "";
-	SendMessage("À¯Àú", "À§Ä¡", "0 0 0");
-	RunScript("", "¿ÀºêÁ§Æ®_ÀÛ¾÷¿ë»ç´Ù¸®.start_ladder");
+	SendMessage("ìœ ì €", "ìœ„ì¹˜", "0 0 0");
+	RunScript("", "ì˜¤ë¸Œì íŠ¸_ì‘ì—…ìš©ì‚¬ë‹¤ë¦¬.start_ladder");
 }
 
-_¸ÅÅ©·Î³¡()
+_ë§¤í¬ë¡œë()
 {
-	SendMessage("À¯Àú","°°Àº°÷º¸±â","Èñ¹Î");	
-	SendMessage("Çãµå", "ÄÑ±â", ""); 
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå" ,"²ô±â"); 
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", ""); 
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", ""); 
-	SendMessage("Ä«¸Ş¶ó", "fov", "-" + $FOV);
-	$char_pos = GetObjPos("Èñ¹Î");
-	SendMessage("Èñ¹Î", "¾Ö´Ï¸ŞÀÌ¼Ç", "Á¤Áö");	
-	SendMessage("Èñ¹Î", "À§Ä¡", "0 0 0");	
-	SendMessage("À¯Àú", "À§Ä¡@", "" + $char_pos);	
-	$¸ÅÅ©·Î°¡µ¿Áß = 0;
-	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");
-	RunScript("", "¿ÀºêÁ§Æ®_ÀÛ¾÷¿ë»ç´Ù¸®.end_ladder");
+	SendMessage("ìœ ì €","ê°™ì€ê³³ë³´ê¸°","í¬ë¯¼");	
+	SendMessage("í—ˆë“œ", "ì¼œê¸°", ""); 
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ" ,"ë„ê¸°"); 
+	SendMessage("ìë§‰", "ë¹„í™œì„±", ""); 
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", ""); 
+	SendMessage("ì¹´ë©”ë¼", "fov", "-" + $FOV);
+	$char_pos = GetObjPos("í¬ë¯¼");
+	SendMessage("í¬ë¯¼", "ì• ë‹ˆë©”ì´ì…˜", "ì •ì§€");	
+	SendMessage("í¬ë¯¼", "ìœ„ì¹˜", "0 0 0");	
+	SendMessage("ìœ ì €", "ìœ„ì¹˜@", "" + $char_pos);	
+	$ë§¤í¬ë¡œê°€ë™ì¤‘ = 0;
+	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");
+	RunScript("", "ì˜¤ë¸Œì íŠ¸_ì‘ì—…ìš©ì‚¬ë‹¤ë¦¬.end_ladder");
 }
 
-//	°Ç ¹° ÀÚ ¸· Ç¥ ½Ã
+//	ê±´ ë¬¼ ì ë§‰ í‘œ ì‹œ
 //  Building banners
 
-_°Ç¹°ÁøÀÔ()
+_ê±´ë¬¼ì§„ì…()
 {
-	SendMessage("Çãµå", "²ô±â", "ÇÁ·Î¼¼½º");	
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
+	SendMessage("í—ˆë“œ", "ë„ê¸°", "í”„ë¡œì„¸ìŠ¤");	
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+	SendMessage("ìë§‰", "í™œì„±í™”", "");
 
-	if($°ÔÀÓÃ³À½½ÃÀÛ == TRUE && $ÇöÀç½ºÅ×ÀÌÁö == "º»°ü1") // if first time
+	if($ê²Œì„ì²˜ìŒì‹œì‘ == TRUE && $í˜„ì¬ìŠ¤í…Œì´ì§€ == "ë³¸ê´€1") // if first time
 	{
-		$°ÔÀÓÃ³À½½ÃÀÛ = FALSE;
+		$ê²Œì„ì²˜ìŒì‹œì‘ = FALSE;
 		SetTimer(0.1, "FadeOut");
 		SetTimer(0.1, "_Intro_Sound_1");
 		SetTimer(12, "FadeIn");
 		SetTimer(12, "_Intro_Sound_2");
-		SetTimer(12, "_whiteday._°Ç¹°ÀÚ¸·");
+		SetTimer(12, "_whiteday._ê±´ë¬¼ìë§‰");
 
 	}
 	else // subsequent times
 	{
-		if ($ÇöÀç½ºÅ×ÀÌÁö != "¹Ì±Ã") {
+		if ($í˜„ì¬ìŠ¤í…Œì´ì§€ != "ë¯¸ê¶") {
 			if (GetLang() == "eng") {
-				SendMessage("ÀÚ¸·", "XÆÄÀÏÀÚ¸·", "9," + $ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë + "\n" + ConvTime(GetTime()) + "\n\<img src=" + $ÀÚ¸·ÀÌ¹ÌÁö + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
+				SendMessage("ìë§‰", "XíŒŒì¼ìë§‰", "9," + $í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© + "\n" + ConvTime(GetTime()) + "\n\<img src=" + $ìë§‰ì´ë¯¸ì§€ + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
 			} else {
 				RunScript("", "english_conv.LocalBanner"); // english
 			}
 		}
-		SetTimer(4, "_whiteday._°Ç¹°ÁøÀÔ³¡");
+		SetTimer(4, "_whiteday._ê±´ë¬¼ì§„ì…ë");
 	}
 
-//	SendMessage("ÀÚ¸·", "XÆÄÀÏÀÚ¸·", "10," + "¿¬µÎ°íµîÇĞ±³ ´ë°­´ç\n" + ConvTime(GetTime()) + "\n\<img src=chap_g_gym.bmp size=512 64 rect=0 0 512 64 scale=0.75 offset=-5 -30>");
+//	SendMessage("ìë§‰", "XíŒŒì¼ìë§‰", "10," + "ì—°ë‘ê³ ë“±í•™êµ ëŒ€ê°•ë‹¹\n" + ConvTime(GetTime()) + "\n\<img src=chap_g_gym.bmp size=512 64 rect=0 0 512 64 scale=0.75 offset=-5 -30>");
 }
 
-_°Ç¹°ÀÚ¸·() // first banner
+_ê±´ë¬¼ìë§‰() // first banner
 {
 	if (GetLang() == "eng") {
-		SendMessage("ÀÚ¸·", "XÆÄÀÏÀÚ¸·", "9," + $ÇöÀç½ºÅ×ÀÌÁöÀÚ¸·¿ë + "\n" + ConvTime(GetTime()) + "\n\<img src=" + $ÀÚ¸·ÀÌ¹ÌÁö + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
+		SendMessage("ìë§‰", "XíŒŒì¼ìë§‰", "9," + $í˜„ì¬ìŠ¤í…Œì´ì§€ìë§‰ìš© + "\n" + ConvTime(GetTime()) + "\n\<img src=" + $ìë§‰ì´ë¯¸ì§€ + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -19>");
 	} else {
 		RunScript("", "english_conv.LocalBannerFirst"); // english
 	}
-	SetTimer(4, "_whiteday._°Ç¹°ÁøÀÔ³¡");
+	SetTimer(4, "_whiteday._ê±´ë¬¼ì§„ì…ë");
 }
 
-_°Ç¹°ÁøÀÔ³¡()
+_ê±´ë¬¼ì§„ì…ë()
 {
-	if ($¸ÅÅ©·Î°¡µ¿Áß)
+	if ($ë§¤í¬ë¡œê°€ë™ì¤‘)
 		return;
 
-	SendMessage("Çãµå", "ÄÑ±â", "ÇÁ·Î¼¼½º");
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-	SendMessage("À¯Àú","Á×À½","off");
+	SendMessage("í—ˆë“œ", "ì¼œê¸°", "í”„ë¡œì„¸ìŠ¤");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+	SendMessage("ìœ ì €","ì£½ìŒ","off");
 }
 
-_¿£µùXÆÄÀÏÀÚ¸·()
+_ì—”ë”©XíŒŒì¼ìë§‰()
 {
-	SendMessage("ÀÚ¸·", "XÆÄÀÏÀÚ¸·", "9," + GetString("LastBanner") + "\n\<img src=" + $ÀÚ¸·ÀÌ¹ÌÁö + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -30>");
+	SendMessage("ìë§‰", "XíŒŒì¼ìë§‰", "9," + GetString("LastBanner") + "\n\<img src=" + $ìë§‰ì´ë¯¸ì§€ + " size=512 64 rect=0 0 512 64 scale=0.5 offset=-5 -30>");
 }
 
-_Áø¿£µù¸¶Å©()
+_ì§„ì—”ë”©ë§ˆí¬()
 {
-	LoadObject("WObjWallPaper", "mark", "*image ¼Õ³ë¸®·Î°íÅ«°Å.jpg");	
-	SendMessage("mark", "ÄÑ±â", "");
-	SendMessage("mark", "°ªÁöÁ¤", "¾ËÆÄ 0");
-	SendMessage("mark", "°ªÁöÁ¤", "µ¨Å¸ 0.1");
-	SetTimer(5,"_whiteday._Áø¿£µù¸¶Å©2");
+	LoadObject("WObjWallPaper", "mark", "*image ì†ë…¸ë¦¬ë¡œê³ í°ê±°.jpg");	
+	SendMessage("mark", "ì¼œê¸°", "");
+	SendMessage("mark", "ê°’ì§€ì •", "ì•ŒíŒŒ 0");
+	SendMessage("mark", "ê°’ì§€ì •", "ë¸íƒ€ 0.1");
+	SetTimer(5,"_whiteday._ì§„ì—”ë”©ë§ˆí¬2");
 }
 
-_Áø¿£µù¸¶Å©2()
+_ì§„ì—”ë”©ë§ˆí¬2()
 {
-	SendMessage("mark", "°ªÁöÁ¤", "¾ËÆÄ 1");
-	SendMessage("mark", "°ªÁöÁ¤", "µ¨Å¸ -2");
-	SetTimer(2,"_whiteday._Áø¿£µù¸¶Å©3");
+	SendMessage("mark", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
+	SendMessage("mark", "ê°’ì§€ì •", "ë¸íƒ€ -2");
+	SetTimer(2,"_whiteday._ì§„ì—”ë”©ë§ˆí¬3");
 }
 
-_Áø¿£µù¸¶Å©3()
+_ì§„ì—”ë”©ë§ˆí¬3()
 {
 	DeleteObject("mark");
 }
 
 
-//Àº¹ÌÈ¸»ó¾À¿¡¼­¸¸ ¾²ÀÔ´Ï´Ù.dummy13 
+//ì€ë¯¸íšŒìƒì”¬ì—ì„œë§Œ ì“°ì…ë‹ˆë‹¤.dummy13 
 _siren() 
 {
-	if($ÇöÀç½ºÅ×ÀÌÁö != "½Å°ü")
+	if($í˜„ì¬ìŠ¤í…Œì´ì§€ != "ì‹ ê´€")
 		return;
-	SendMessage("sc22_red1", "ÄÑ±â", "");
+	SendMessage("sc22_red1", "ì¼œê¸°", "");
 	SetTimer(0.3,"_siren2");
 }
 _siren2()
 {
-	SendMessage("sc22_red", "ÄÑ±â", "");
+	SendMessage("sc22_red", "ì¼œê¸°", "");
 	SetTimer(0.1,"_siren3");
 }
 _siren3()
 {
-	SendMessage("sc22_red", "²ô±â", "");
+	SendMessage("sc22_red", "ë„ê¸°", "");
 	SetTimer(0.2,"_siren4");
 }
 _siren4()
 {
-	SendMessage("sc22_blue1", "ÄÑ±â", "");
+	SendMessage("sc22_blue1", "ì¼œê¸°", "");
 	SetTimer(0.1,"_siren5");
 }
 _siren5()
 {
-	SendMessage("sc22_red1", "²ô±â", "");
+	SendMessage("sc22_red1", "ë„ê¸°", "");
 	SetTimer(0.2,"_siren6");
 }
 _siren6()
 {
-	SendMessage("sc22_blue", "ÄÑ±â", "");
+	SendMessage("sc22_blue", "ì¼œê¸°", "");
 	SetTimer(0.1,"_siren7");
 }
 _siren7()
 {
-	SendMessage("sc22_blue", "²ô±â", "");
+	SendMessage("sc22_blue", "ë„ê¸°", "");
 	SetTimer(0.3,"_siren8");	
 }
 _siren8()
 {
-	SendMessage("sc22_blue1", "²ô±â", "");	
+	SendMessage("sc22_blue1", "ë„ê¸°", "");	
 }
 //

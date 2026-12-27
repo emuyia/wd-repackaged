@@ -5,190 +5,190 @@ basedir = d:\whiteday
 #_001
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	TextOut("ÀÓ½Ã¿ë º¸ÀÏ·¯ ¶³¸®±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire1"));
-01:00	SendMessage("Ä«¸Ş¶ó", "Ä«¸Ş¶óÀÌµ¿", FindCamera("gym_fire2") + " 3");
-05:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-05:00	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-05:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	TextOut("ì„ì‹œìš© ë³´ì¼ëŸ¬ ë–¨ë¦¬ê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire1"));
+01:00	SendMessage("ì¹´ë©”ë¼", "ì¹´ë©”ë¼ì´ë™", FindCamera("gym_fire2") + " 3");
+05:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+05:00	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+05:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
 }
 
 #_002
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	RunScript("Àº¹Ì","_gym._Àº¹Ì.Disable");
-00:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire3"));
-00:00	SendMessage("³²ÀÚ»ş¿ö½Ç¹®", "ÆäÀÌµå", "Recursive 1 1 0");
-00:00	SendMessage("³²ÀÚ»ş¿ö½Ç¹®", "²ô±â", "");
-00:00	LoadObject("WObjFragments", "", "*area " + FindPoint("À¯¸®ÆÄÆí5") + " " + FindPoint("À¯¸®ÆÄÆí6") + " *fragnum 300 *defvec 0 0 -100 *defamin -100 -200 -100 *defamax 0 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 2 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -180 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_¿ª»ç°üÆÄÆí01.pet");
-00:10	SendMessage("»ç¿îµå", "¿¬ÁÖ", "À¯¸®±úÁü.wav");
-00:10	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß03.wav");
-00:20	SendMessage("ÆÄÆ¼2" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb " + FindPoint("À¯¸®ÆÄÆí5") + " " + FindPoint("À¯¸®ÆÄÆí6") + " *target_pos delta_aabb 0 0 -70 0 0 -80 " + GetWDBParticle("particle.wdb", "»ş¿ö½Ç¹®ÆøÆÄ", "ÆÄÆ¼Å¬³»¿ë") );
-02:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire4"));
-02:30	SendMessage("³²ÀÚÅ»ÀÇ½Ç¹®", "¾Ö´Ï¸ŞÀÌ¼Ç", "ºÎ¼­Áö±â");
-02:50	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß01.wav");
-02:50	SendMessage("ÆÄÆ¼1" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb 66.3 47.4 -1413.8 66.9 -21.2 -1447.6 *target_pos delta_aabb 50 0 0 60 0 0 " + GetWDBParticle("particle.wdb", "»ş¿ö½Ç¹®ÆøÆÄ2", "ÆÄÆ¼Å¬³»¿ë") );
-03:00	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌ»ó", "*area " + GetEventAABB("ºÒ¼­³²ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 5.0f *num 60 *direction 1 *col 2");
-03:10	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌÇÏ", "*area " + GetEventAABB("ºÒ¼­³²ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 60 *direction 1 *col 2");
-03:20	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌÁÂ", "*area " + GetEventAABB("ºÒ¼­³²ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 2 *progresstime 5.0f *num 60 *direction 1 *col 2");
-03:30	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌ¿ì", "*area " + GetEventAABB("ºÒ¼­³²ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 3 *progresstime 5.0f *num 60 *direction 1 *col 2");
-03:30	SendMessage("»ç¿îµå", "¿¬ÁÖ", "ºÙ¾î¶óºÒ.wav");
-08:00	RunScript("","e_È­ÀÇÁø._¿ÀºêÁ§Æ®±³È¯");
-08:10	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌÇÏ_1", "*area " + GetEventAABB("ºÒ³²¼­Ãæµ¹") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 1 *direction 1 *col 2");
-08:30	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-08:30	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-08:30	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-08:30	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");	
-08:30	SetTimer(0,"_gym._Àº¹Ì.Ã·ºÎÅÍ *obj Àº¹Ì");
+00:00	RunScript("ì€ë¯¸","_gym._ì€ë¯¸.Disable");
+00:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire3"));
+00:00	SendMessage("ë‚¨ììƒ¤ì›Œì‹¤ë¬¸", "í˜ì´ë“œ", "Recursive 1 1 0");
+00:00	SendMessage("ë‚¨ììƒ¤ì›Œì‹¤ë¬¸", "ë„ê¸°", "");
+00:00	LoadObject("WObjFragments", "", "*area " + FindPoint("ìœ ë¦¬íŒŒí¸5") + " " + FindPoint("ìœ ë¦¬íŒŒí¸6") + " *fragnum 300 *defvec 0 0 -100 *defamin -100 -200 -100 *defamax 0 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 2 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -180 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_ì—­ì‚¬ê´€íŒŒí¸01.pet");
+00:10	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ìœ ë¦¬ê¹¨ì§.wav");
+00:10	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ03.wav");
+00:20	SendMessage("íŒŒí‹°2" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb " + FindPoint("ìœ ë¦¬íŒŒí¸5") + " " + FindPoint("ìœ ë¦¬íŒŒí¸6") + " *target_pos delta_aabb 0 0 -70 0 0 -80 " + GetWDBParticle("particle.wdb", "ìƒ¤ì›Œì‹¤ë¬¸í­íŒŒ", "íŒŒí‹°í´ë‚´ìš©") );
+02:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire4"));
+02:30	SendMessage("ë‚¨ìíƒˆì˜ì‹¤ë¬¸", "ì• ë‹ˆë©”ì´ì…˜", "ë¶€ì„œì§€ê¸°");
+02:50	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ01.wav");
+02:50	SendMessage("íŒŒí‹°1" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb 66.3 47.4 -1413.8 66.9 -21.2 -1447.6 *target_pos delta_aabb 50 0 0 60 0 0 " + GetWDBParticle("particle.wdb", "ìƒ¤ì›Œì‹¤ë¬¸í­íŒŒ2", "íŒŒí‹°í´ë‚´ìš©") );
+03:00	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´ìƒ", "*area " + GetEventAABB("ë¶ˆì„œë‚¨ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 5.0f *num 60 *direction 1 *col 2");
+03:10	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´í•˜", "*area " + GetEventAABB("ë¶ˆì„œë‚¨ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 60 *direction 1 *col 2");
+03:20	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´ì¢Œ", "*area " + GetEventAABB("ë¶ˆì„œë‚¨ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 2 *progresstime 5.0f *num 60 *direction 1 *col 2");
+03:30	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´ìš°", "*area " + GetEventAABB("ë¶ˆì„œë‚¨ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 3 *progresstime 5.0f *num 60 *direction 1 *col 2");
+03:30	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ë¶™ì–´ë¼ë¶ˆ.wav");
+08:00	RunScript("","e_í™”ì˜ì§„._ì˜¤ë¸Œì íŠ¸êµí™˜");
+08:10	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´í•˜_1", "*area " + GetEventAABB("ë¶ˆë‚¨ì„œì¶©ëŒ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 1 *direction 1 *col 2");
+08:30	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+08:30	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+08:30	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+08:30	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");	
+08:30	SetTimer(0,"_gym._ì€ë¯¸.ì²¨ë¶€í„° *obj ì€ë¯¸");
 }
 
 
 #_003
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	RunScript("Àº¹Ì","_gym._Àº¹Ì.Disable");
-00:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire5"));
-00:00	SendMessage("±úÁö´ÂÃ¢1", "ÆäÀÌµå", "Recursive 1 1 0");
-00:00	LoadObject("WObjFragments", "", "*area " + FindPoint("À¯¸®ÆÄÆí1") + " " + FindPoint("À¯¸®ÆÄÆí2") + " *fragnum 300 *defvec 0 0 -300 *defamin -100 -200 -100 *defamax 0 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 2 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_¿ª»ç°üÆÄÆí01.pet");
-00:00	LoadObject("WObjFragments", "", "*area " + FindPoint("À¯¸®ÆÄÆí1") + " " + FindPoint("À¯¸®ÆÄÆí2") + " *fragnum 300 *defvec 0 0 -100 *defamin -100 -200 -100 *defamax 100 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 3 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_¿ª»ç°üÆÄÆí01.pet");
-00:20	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß03.wav");
-00:20	SendMessage("»ç¿îµå", "¿¬ÁÖ", "À¯¸®±úÁü.wav");
-00:20	SendMessage("ÆÄÆ¼1" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb 680 51 -594 945 8 -594 *target_pos delta_aabb 0 0 -200 0 0 -210 " + GetWDBParticle("particle.wdb", "Ã¢¹®ÆøÆÄ", "ÆÄÆ¼Å¬³»¿ë") );
-01:00	LoadObject("WObjFirePlane", "ºÒÃ¢¹®2", "*area " + GetEventAABB("ºÒÃ¢¹®2") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 0.1f *num 100 ");
-02:00	SendMessage("±úÁö´ÂÃ¢2", "ÆäÀÌµå", "Recursive 1 1 0");
-02:00	LoadObject("WObjFragments", "", "*area " + FindPoint("À¯¸®ÆÄÆí3") + " " + FindPoint("À¯¸®ÆÄÆí4") + " *fragnum 300 *defvec 0 0 -300 *defamin -100 -200 -100 *defamax 0 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 2 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_¿ª»ç°üÆÄÆí01.pet");
-02:00	LoadObject("WObjFragments", "", "*area " + FindPoint("À¯¸®ÆÄÆí3") + " " + FindPoint("À¯¸®ÆÄÆí4") + " *fragnum 300 *defvec 0 0 -100 *defamin -100 -200 -100 *defamax 100 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 3 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_¿ª»ç°üÆÄÆí01.pet");
-02:20	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß04.wav");
-02:20	SendMessage("»ç¿îµå", "¿¬ÁÖ", "À¯¸®±úÁü.wav");
-02:20	SendMessage("ÆÄÆ¼2" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb " + FindPoint("À¯¸®ÆÄÆí3") + " " + FindPoint("À¯¸®ÆÄÆí4") + "  *target_pos delta_aabb 0 0 -200 0 0 -210 " + GetWDBParticle("particle.wdb", "Ã¢¹®ÆøÆÄ2", "ÆÄÆ¼Å¬³»¿ë") );
-03:00	LoadObject("WObjFirePlane", "ºÒÃ¢¹®1", "*area " + GetEventAABB("ºÒÃ¢¹®1") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 0.1f *num 100 ");
-04:30	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-04:30	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-04:30	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-04:30	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");
-04:30	SetTimer(0,"_gym._Àº¹Ì.Ã·ºÎÅÍ *obj Àº¹Ì");
+00:00	RunScript("ì€ë¯¸","_gym._ì€ë¯¸.Disable");
+00:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire5"));
+00:00	SendMessage("ê¹¨ì§€ëŠ”ì°½1", "í˜ì´ë“œ", "Recursive 1 1 0");
+00:00	LoadObject("WObjFragments", "", "*area " + FindPoint("ìœ ë¦¬íŒŒí¸1") + " " + FindPoint("ìœ ë¦¬íŒŒí¸2") + " *fragnum 300 *defvec 0 0 -300 *defamin -100 -200 -100 *defamax 0 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 2 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_ì—­ì‚¬ê´€íŒŒí¸01.pet");
+00:00	LoadObject("WObjFragments", "", "*area " + FindPoint("ìœ ë¦¬íŒŒí¸1") + " " + FindPoint("ìœ ë¦¬íŒŒí¸2") + " *fragnum 300 *defvec 0 0 -100 *defamin -100 -200 -100 *defamax 100 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 3 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_ì—­ì‚¬ê´€íŒŒí¸01.pet");
+00:20	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ03.wav");
+00:20	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ìœ ë¦¬ê¹¨ì§.wav");
+00:20	SendMessage("íŒŒí‹°1" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb 680 51 -594 945 8 -594 *target_pos delta_aabb 0 0 -200 0 0 -210 " + GetWDBParticle("particle.wdb", "ì°½ë¬¸í­íŒŒ", "íŒŒí‹°í´ë‚´ìš©") );
+01:00	LoadObject("WObjFirePlane", "ë¶ˆì°½ë¬¸2", "*area " + GetEventAABB("ë¶ˆì°½ë¬¸2") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 0.1f *num 100 ");
+02:00	SendMessage("ê¹¨ì§€ëŠ”ì°½2", "í˜ì´ë“œ", "Recursive 1 1 0");
+02:00	LoadObject("WObjFragments", "", "*area " + FindPoint("ìœ ë¦¬íŒŒí¸3") + " " + FindPoint("ìœ ë¦¬íŒŒí¸4") + " *fragnum 300 *defvec 0 0 -300 *defamin -100 -200 -100 *defamax 0 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 2 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_ì—­ì‚¬ê´€íŒŒí¸01.pet");
+02:00	LoadObject("WObjFragments", "", "*area " + FindPoint("ìœ ë¦¬íŒŒí¸3") + " " + FindPoint("ìœ ë¦¬íŒŒí¸4") + " *fragnum 300 *defvec 0 0 -100 *defamin -100 -200 -100 *defamax 100 100 50 *gennum 50 *gencount 1 *genfreq 5 *lifetime 3 *fadetime 0.5 *timedelta 1 *genscale 1 *genscaledelta 2 *rotangle 0 1 0.2 *rotangledelta 0.5 2 0 *gravec 0 -280 0 *fr 1 *elastic 0.4 *bcol 1 *pet0 data/puppet/effect/p_ì—­ì‚¬ê´€íŒŒí¸01.pet");
+02:20	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ04.wav");
+02:20	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ìœ ë¦¬ê¹¨ì§.wav");
+02:20	SendMessage("íŒŒí‹°2" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb " + FindPoint("ìœ ë¦¬íŒŒí¸3") + " " + FindPoint("ìœ ë¦¬íŒŒí¸4") + "  *target_pos delta_aabb 0 0 -200 0 0 -210 " + GetWDBParticle("particle.wdb", "ì°½ë¬¸í­íŒŒ2", "íŒŒí‹°í´ë‚´ìš©") );
+03:00	LoadObject("WObjFirePlane", "ë¶ˆì°½ë¬¸1", "*area " + GetEventAABB("ë¶ˆì°½ë¬¸1") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 0.1f *num 100 ");
+04:30	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+04:30	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+04:30	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+04:30	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");
+04:30	SetTimer(0,"_gym._ì€ë¯¸.ì²¨ë¶€í„° *obj ì€ë¯¸");
 }
 
 
 #_004
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	RunScript("Àº¹Ì","_gym._Àº¹Ì.Disable");
-00:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire6"));
-00:30	SendMessage("¹®P", "¾Ö´Ï¸ŞÀÌ¼Ç", "ºÎ¼­Áö±â");
-00:40	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß04.wav");
-00:40	SendMessage("ÆÄÆ¼1" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb 186.3 47.4 -1205.3 186.3 -23.0 -1272.9 *target_pos delta_aabb 100 0 0 110 0 0 " + GetWDBParticle("particle.wdb", "¹®P", "ÆÄÆ¼Å¬³»¿ë"));
-04:30	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-04:30	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-04:30	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-04:30	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");	
-04:30	SetTimer(0,"_gym._Àº¹Ì.Ã·ºÎÅÍ *obj Àº¹Ì");
+00:00	RunScript("ì€ë¯¸","_gym._ì€ë¯¸.Disable");
+00:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire6"));
+00:30	SendMessage("ë¬¸P", "ì• ë‹ˆë©”ì´ì…˜", "ë¶€ì„œì§€ê¸°");
+00:40	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ04.wav");
+00:40	SendMessage("íŒŒí‹°1" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb 186.3 47.4 -1205.3 186.3 -23.0 -1272.9 *target_pos delta_aabb 100 0 0 110 0 0 " + GetWDBParticle("particle.wdb", "ë¬¸P", "íŒŒí‹°í´ë‚´ìš©"));
+04:30	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+04:30	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+04:30	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+04:30	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");	
+04:30	SetTimer(0,"_gym._ì€ë¯¸.ì²¨ë¶€í„° *obj ì€ë¯¸");
 }
 
 
 #_005
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	RunScript("Àº¹Ì","_gym._Àº¹Ì.Disable");
-00:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire7"));
-00:30	SendMessage("³²ÀÚÈ­Àå½Ç¹®", "¾Ö´Ï¸ŞÀÌ¼Ç", "ºÎ¼­Áö±â2");
-00:50	SendMessage("ÆÄÆ¼1" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb 1121.4 47.1 -866.0 1124.5 -21.5 -900 *target_pos delta_aabb -100 0 0 -110 0 0 " + GetWDBParticle("particle.wdb", "³²ÀÚÈ­Àå½Ç¹®", "ÆÄÆ¼Å¬³»¿ë") );
-00:50	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß04.wav");
-01:00	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌ»ó1", "*area " + GetEventAABB("ºÒºÏµ¿ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 5.0f *num 60 *direction 0 *col 2");
-01:10	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌÇÏ1", "*area " + GetEventAABB("ºÒºÏµ¿ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 60 *direction 0 *col 2");
-01:20	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌÁÂ1", "*area " + GetEventAABB("ºÒºÏµ¿ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 2 *progresstime 5.0f *num 60 *direction 0 *col 2");
-01:30	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌ¿ì1", "*area " + GetEventAABB("ºÒºÏµ¿ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 3 *progresstime 5.0f *num 60 *direction 0 *col 2");
-01:30	SendMessage("»ç¿îµå", "¿¬ÁÖ", "ºÙ¾î¶óºÒ.wav");
-02:30	SendMessage("¿©ÀÚÈ­Àå½Ç¹®", "¾Ö´Ï¸ŞÀÌ¼Ç", "ºÎ¼­Áö±â2");
-02:50	SendMessage("ÆÄÆ¼2" , "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb 1121.4 47.1 -937.0 1124.5 -21.5 -973 *target_pos delta_aabb -100 0 0 -110 0 0 " + GetWDBParticle("particle.wdb", "¿©ÀÚÈ­Àå½Ç¹®", "ÆÄÆ¼Å¬³»¿ë") );
-02:50	SendMessage("»ç¿îµå", "¿¬ÁÖ", "Æø¹ß03.wav");
-08:10	LoadObject("WObjFirePlane", "°­´çºÒ³îÀÌÇÏ1_1", "*area " + GetEventAABB("ºÒºÏµ¿ÂÊ") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 1 *direction 0 *col 2");
-08:30	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-08:30	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-08:30	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-08:30	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");
-08:30	SetTimer(0,"_gym._Àº¹Ì.Ã·ºÎÅÍ *obj Àº¹Ì");
+00:00	RunScript("ì€ë¯¸","_gym._ì€ë¯¸.Disable");
+00:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire7"));
+00:30	SendMessage("ë‚¨ìí™”ì¥ì‹¤ë¬¸", "ì• ë‹ˆë©”ì´ì…˜", "ë¶€ì„œì§€ê¸°2");
+00:50	SendMessage("íŒŒí‹°1" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb 1121.4 47.1 -866.0 1124.5 -21.5 -900 *target_pos delta_aabb -100 0 0 -110 0 0 " + GetWDBParticle("particle.wdb", "ë‚¨ìí™”ì¥ì‹¤ë¬¸", "íŒŒí‹°í´ë‚´ìš©") );
+00:50	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ04.wav");
+01:00	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´ìƒ1", "*area " + GetEventAABB("ë¶ˆë¶ë™ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 5.0f *num 60 *direction 0 *col 2");
+01:10	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´í•˜1", "*area " + GetEventAABB("ë¶ˆë¶ë™ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 60 *direction 0 *col 2");
+01:20	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´ì¢Œ1", "*area " + GetEventAABB("ë¶ˆë¶ë™ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 2 *progresstime 5.0f *num 60 *direction 0 *col 2");
+01:30	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´ìš°1", "*area " + GetEventAABB("ë¶ˆë¶ë™ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 3 *progresstime 5.0f *num 60 *direction 0 *col 2");
+01:30	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ë¶™ì–´ë¼ë¶ˆ.wav");
+02:30	SendMessage("ì—¬ìí™”ì¥ì‹¤ë¬¸", "ì• ë‹ˆë©”ì´ì…˜", "ë¶€ì„œì§€ê¸°2");
+02:50	SendMessage("íŒŒí‹°2" , "íŒŒí‹°í´ìƒì„±", "*start_pos aabb 1121.4 47.1 -937.0 1124.5 -21.5 -973 *target_pos delta_aabb -100 0 0 -110 0 0 " + GetWDBParticle("particle.wdb", "ì—¬ìí™”ì¥ì‹¤ë¬¸", "íŒŒí‹°í´ë‚´ìš©") );
+02:50	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "í­ë°œ03.wav");
+08:10	LoadObject("WObjFirePlane", "ê°•ë‹¹ë¶ˆë†€ì´í•˜1_1", "*area " + GetEventAABB("ë¶ˆë¶ë™ìª½") + " *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 1 *progresstime 5.0f *num 1 *direction 0 *col 2");
+08:30	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+08:30	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+08:30	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+08:30	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");
+08:30	SetTimer(0,"_gym._ì€ë¯¸.ì²¨ë¶€í„° *obj ì€ë¯¸");
 }
 
 
 #_006
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	RunScript("Àº¹Ì","_gym._Àº¹Ì.Disable");
-00:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_fire8"));
-01:00	RunScript("","e_È­ÀÇÁø._½ºÇÁ¸µÅ¬·¯Æ²±â");
-04:30	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-04:30	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-04:30	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-04:30	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");
-04:30	SetTimer(0,"_gym._Àº¹Ì.Ã·ºÎÅÍ *obj Àº¹Ì");
+00:00	RunScript("ì€ë¯¸","_gym._ì€ë¯¸.Disable");
+00:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_fire8"));
+01:00	RunScript("","e_í™”ì˜ì§„._ìŠ¤í”„ë§í´ëŸ¬í‹€ê¸°");
+04:30	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+04:30	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+04:30	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+04:30	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");
+04:30	SetTimer(0,"_gym._ì€ë¯¸.ì²¨ë¶€í„° *obj ì€ë¯¸");
 }
 
 #_007
 "tracklist"
 {
-ÀÚ¸·	"TYPE WObjCaption"
+ìë§‰	"TYPE WObjCaption"
 }
 
-"ÀÚ¸·"
+"ìë§‰"
 {
-00:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-00:00	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-00:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-00:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_show1"));
-01:00	SendMessage("Ä«¸Ş¶ó", "Ä«¸Ş¶óÀÌµ¿", FindCamera("gym_show2") + " 13");
-14:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("gym_show3"));
-15:00	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/¿­¼è·ÎÀÚ¹°¼è¿­±â.wav");
-16:00	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-16:00	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-16:00	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-16:00	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");	
+00:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+00:00	SendMessage("ìë§‰", "í™œì„±í™”", "");
+00:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+00:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_show1"));
+01:00	SendMessage("ì¹´ë©”ë¼", "ì¹´ë©”ë¼ì´ë™", FindCamera("gym_show2") + " 13");
+14:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("gym_show3"));
+15:00	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì—´ì‡ ë¡œìë¬¼ì‡ ì—´ê¸°.wav");
+16:00	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+16:00	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+16:00	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+16:00	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");	
 }
 
