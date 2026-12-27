@@ -1,0 +1,4 @@
+# Commits for git blame to skip
+
+# store NOP text as UTF-8 (encoding change only, no text changes)
+27ce3ef5a336db7b9b96e7503be15b87789a9c40
