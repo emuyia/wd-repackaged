@@ -63,11 +63,7 @@ _Display_Loading_panel()
 {
 	if($게임처음시작 == TRUE && $현재스테이지 == "본관1")
 	{
-		if (GetLang() == "eng") {
-			LoadObject("WObjWallPaper", "로딩판넬", "*image data/misc/image/로딩시도움말.jpg");
-		} else {
-			LoadObject("WObjWallPaper", "로딩판넬", "*image data/misc/image/로딩시도움말_en.jpg");
-		}			
+		LoadObject("WObjWallPaper", "로딩판넬", "*image data/misc/image/로딩시도움말.jpg");				
 		SendMessage("로딩판넬", "켜기", "");		
 		SendMessage("로딩판넬", "값지정", "알파 1");		
 		SetTimer(3, "_whiteday._Destroy_Loading_panel");
