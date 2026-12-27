@@ -7,76 +7,76 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000					e_2d±Í½Å.scp
+//  (C) Sonnori 2000					e_2dê·€ì‹ .scp
 //
-//	æğúìman: akekakek		last update: 2001.06.18
+//	ç†±è¡€man: akekakek		last update: 2001.06.18
 //  --------------------------------------------------
 
 Init()
 {
-	SetObjName("Á¾ÀÌ±Í½Å");
-	SendMessage("Á¾ÀÌ±Í½Å", "ÆäÀÌµå", "Recursive 0 1 0");
+	SetObjName("ì¢…ì´ê·€ì‹ ");
+	SendMessage("ì¢…ì´ê·€ì‹ ", "í˜ì´ë“œ", "Recursive 0 1 0");
 }
 
-_º»°ü±Í½Å()
+_ë³¸ê´€ê·€ì‹ ()
 {
 	if (GetRegistry("Option\NoFloatingHead") == "True")
 		return;
 	
-	LoadObject("WObjGhost", "¸Ó¸®±Í½Å", "*imgname data/misc/Image/2d±Í½Å/}ghost_head.bmp *pos " + FindPoint("¸Ó¸®±Í½Å") + " *size 35 70");
-	SendMessage("¸Ó¸®±Í½Å", "ÆäÀÌµå", "on");
+	LoadObject("WObjGhost", "ë¨¸ë¦¬ê·€ì‹ ", "*imgname data/misc/Image/2dê·€ì‹ /}ghost_head.bmp *pos " + FindPoint("ë¨¸ë¦¬ê·€ì‹ ") + " *size 35 70");
+	SendMessage("ë¨¸ë¦¬ê·€ì‹ ", "í˜ì´ë“œ", "on");
 }
 
 
-_1ºĞÈÄ¿¡¸Ó¸®±Í½Å»ì¾Æ¶ó()
+_1ë¶„í›„ì—ë¨¸ë¦¬ê·€ì‹ ì‚´ì•„ë¼()
 {
-	SetTimer(90,"e_2d±Í½Å._´Ù½Ã»ì¾Æ¶ó¸Ó¸®±Í½Å");
+	SetTimer(90,"e_2dê·€ì‹ ._ë‹¤ì‹œì‚´ì•„ë¼ë¨¸ë¦¬ê·€ì‹ ");
 }
 
-_´Ù½Ã»ì¾Æ¶ó¸Ó¸®±Í½Å()
+_ë‹¤ì‹œì‚´ì•„ë¼ë¨¸ë¦¬ê·€ì‹ ()
 {
 	if (GetRegistry("Option\NoFloatingHead") == "True")
 		return;
 	
-	SendMessage("¸Ó¸®±Í½Å","ÄÑ±â","");
-	SendMessage("¸Ó¸®±Í½Å", "ÆäÀÌµå", "off" );
-	SendMessage("¸Ó¸®±Í½Å","ÀÌµ¿", "on 10");
+	SendMessage("ë¨¸ë¦¬ê·€ì‹ ","ì¼œê¸°","");
+	SendMessage("ë¨¸ë¦¬ê·€ì‹ ", "í˜ì´ë“œ", "off" );
+	SendMessage("ë¨¸ë¦¬ê·€ì‹ ","ì´ë™", "on 10");
 }
 
-_º»°ü±Í½Å³¯·Á()
+_ë³¸ê´€ê·€ì‹ ë‚ ë ¤()
 {
-	DeleteObject("¸Ó¸®±Í½Å");
-//	DeleteObject("Ä¥ÆÇ±Í½Å");
+	DeleteObject("ë¨¸ë¦¬ê·€ì‹ ");
+//	DeleteObject("ì¹ íŒê·€ì‹ ");
 }
 
-_Ä¥ÆÇ±Í½Å()
-{
-	DeleteObject("");
-//	SendMessage("Ä¥ÆÇ±Í½Å", "À§Ä¡", "" + GetGhostPos("Ä¥ÆÇ±Í½Å1"));
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/ºĞÇÊ±Í½Å.wav");
-}
-
-_Ä¥ÆÇ±Í½Å2()
+_ì¹ íŒê·€ì‹ ()
 {
 	DeleteObject("");
-//	SendMessage("Ä¥ÆÇ±Í½Å", "À§Ä¡", "" + GetGhostPos("Ä¥ÆÇ±Í½Å2"));
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/ºĞÇÊ±Í½Å.wav");
+//	SendMessage("ì¹ íŒê·€ì‹ ", "ìœ„ì¹˜", "" + GetGhostPos("ì¹ íŒê·€ì‹ 1"));
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ë¶„í•„ê·€ì‹ .wav");
 }
 
-_¹ÌÈ¥¸ğ±Í½Å()
-{
-	LoadObject("WObjGhost", "ÇìÇì", "*imgname data/misc/Image/2d±Í½Å/~ghost_koreanclothes.bmp *pos 0 0 0 *size 75 170 *lighting");
-	SendMessage("ÇìÇì", "ÆäÀÌµå", "on");
-}
-
-_Ä¥ÆÇ±Í½Å3()
+_ì¹ íŒê·€ì‹ 2()
 {
 	DeleteObject("");
-	SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("11¹İ±³½ÇÄ¥ÆÇ") + " loop,ÆÇ¼­¼Ò¸®,ºĞÇÊ±Í½Å.wav");
+//	SendMessage("ì¹ íŒê·€ì‹ ", "ìœ„ì¹˜", "" + GetGhostPos("ì¹ íŒê·€ì‹ 2"));
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ë¶„í•„ê·€ì‹ .wav");
+}
+
+_ë¯¸í˜¼ëª¨ê·€ì‹ ()
+{
+	LoadObject("WObjGhost", "í—¤í—¤", "*imgname data/misc/Image/2dê·€ì‹ /~ghost_koreanclothes.bmp *pos 0 0 0 *size 75 170 *lighting");
+	SendMessage("í—¤í—¤", "í˜ì´ë“œ", "on");
+}
+
+_ì¹ íŒê·€ì‹ 3()
+{
+	DeleteObject("");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("11ë°˜êµì‹¤ì¹ íŒ") + " loop,íŒì„œì†Œë¦¬,ë¶„í•„ê·€ì‹ .wav");
 	SetTimer(20, "stop");
 }
 
 stop()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ¸ØÃã", "ÆÇ¼­¼Ò¸®");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼ë©ˆì¶¤", "íŒì„œì†Œë¦¬");
 }

@@ -8,14 +8,5 @@
         "*.scp": "javascript",
         "*.wep": "ini",
         "**/nop/**/*.txt": "ini"
-    },
-    "[javascript]": {
-        "files.encoding": "euckr"
-    },
-    "[ini]": {
-        "files.encoding": "euckr"
-    },
-    "[wdb]": {
-        "files.encoding": "euckr"
     }
 }

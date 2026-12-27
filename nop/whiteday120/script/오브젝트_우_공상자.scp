@@ -7,19 +7,19 @@
 //				
 //						O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000			¿ÀºêÁ§Æ®_¿ì_°ø»óÀÚ.scp
+//  (C) Sonnori 2000			ì˜¤ë¸Œì íŠ¸_ìš°_ê³µìƒì.scp
 //
-//	æğúìman: agneau				last update: 2001.04.20
+//	ç†±è¡€man: agneau				last update: 2001.04.20
 //  --------------------------------------------------
 
 
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "info " + $G_File);	
-	SendMessage("", "ÇÈ°Å¸®¼³Á¤", "200 300");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "info " + $G_File);	
+	SendMessage("", "í”½ê±°ë¦¬ì„¤ì •", "200 300");
 }
 
-Init¾ß±¸°ø()
+Initì•¼êµ¬ê³µ()
 {
 	Init();	
 	SetObjValue("total", $basket1_num);
@@ -30,13 +30,13 @@ Init¾ß±¸°ø()
 		$basket1_num = Random(5) + 1;
 		SetObjValue("total", $basket1_num);		
 
-		$Mission2_¾ß±¸°ømax = $Mission2_¾ß±¸°ømax + GetObjValue("total");
+		$Mission2_ì•¼êµ¬ê³µmax = $Mission2_ì•¼êµ¬ê³µmax + GetObjValue("total");
 	}
 
-	RunScript("", "english_conv.o_¾ß±¸°ø»óÀÚ");
+	RunScript("", "english_conv.o_ì•¼êµ¬ê³µìƒì");
 }
 
-InitÃà±¸°ø()
+Initì¶•êµ¬ê³µ()
 {
 	Init();
 	SetObjValue("total", $basket3_num);
@@ -47,35 +47,35 @@ InitÃà±¸°ø()
 		$basket3_num = Random(5) + 1;
 		SetObjValue("total", $basket3_num);		
 
-		$Mission2_Ãà±¸°ømax = $Mission2_Ãà±¸°ømax + GetObjValue("total");
+		$Mission2_ì¶•êµ¬ê³µmax = $Mission2_ì¶•êµ¬ê³µmax + GetObjValue("total");
 	}
 
-	RunScript("", "english_conv.o_Ãà±¸°ø»óÀÚ");
+	RunScript("", "english_conv.o_ì¶•êµ¬ê³µìƒì");
 }
 
 ReInit()
 {
 	for($i = 5; $i > GetObjValue("total"); $i--)			
 	{
-		if(GetObjName() == "¾ß±¸°ø»óÀÚ")
-			SendMessage("basket1_" + $i, "²ô±â", "");	
+		if(GetObjName() == "ì•¼êµ¬ê³µìƒì")
+			SendMessage("basket1_" + $i, "ë„ê¸°", "");	
 		else
-			SendMessage("basket3_" + $i, "²ô±â", "");	
+			SendMessage("basket3_" + $i, "ë„ê¸°", "");	
 	}
 }
 
 pick()
 {
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 	
 click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));	
 		return;
 	}
 
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("InfoText"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("InfoText"));
 }

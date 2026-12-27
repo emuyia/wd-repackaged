@@ -7,47 +7,47 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000			¿ÀºêÁ§Æ®_±¥Á¾½Ã°è.scp
+//  (C) Sonnori 2000			ì˜¤ë¸Œì íŠ¸_ê´˜ì¢…ì‹œê³„.scp
 //
-//	æğúìman: matzzang		last update: 2000.07.21
+//	ç†±è¡€man: matzzang		last update: 2000.07.21
 //  --------------------------------------------------
 
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "handle " + $G_File);
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyA null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyB null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyC null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyD null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "handle " + $G_File);
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyA null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyB null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyC null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyD null");
 
-	SetObjValue("MotionName", "¼­ÀÖ±â");
+	SetObjValue("MotionName", "ì„œìˆê¸°");
 	SetObjValue("OpenFlag", CLOSE);
 
-	SendMessage("", "¹İÂ¦", "off");
+	SendMessage("", "ë°˜ì§", "off");
 }
 
-InitÆÛÁñ()
+Inití¼ì¦()
 {
 	Init();
-	SendMessage("", "¹İÂ¦", "on");
+	SendMessage("", "ë°˜ì§", "on");
 	
-	if($°ÔÀÓ¸ğµå != 0 && $°ÔÀÓ¸ğµå != 4 && Version() != "Demo")
+	if($ê²Œì„ëª¨ë“œ != 0 && $ê²Œì„ëª¨ë“œ != 4 && Version() != "Demo")
 	{
 		if($special_event3 == TRUE)
-			SendMessage("", "¹İÂ¦", "off");
+			SendMessage("", "ë°˜ì§", "off");
 
-		SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "draw " + $G_File + ".draw");	
+		SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "draw " + $G_File + ".draw");	
 	}
 	else
-		SendMessage("", "¹İÂ¦", "off");
+		SendMessage("", "ë°˜ì§", "off");
 
-	if($b_´ÙÅ©»çÀÌµå½ºÅä¸® == 0 && $°ÔÀÓ¸ğµå != 0 && $°ÔÀÓ¸ğµå != 4 && Version() != "Demo")
-		SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "collection " + $G_File + ".collection");
+	if($b_ë‹¤í¬ì‚¬ì´ë“œìŠ¤í† ë¦¬ == 0 && $ê²Œì„ëª¨ë“œ != 0 && $ê²Œì„ëª¨ë“œ != 4 && Version() != "Demo")
+		SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "collection " + $G_File + ".collection");
 	else
-		SendMessage("", "ÆäÀÌµå", "dk 0 0 0");
+		SendMessage("", "í˜ì´ë“œ", "dk 0 0 0");
 
 	for($i = 1; $i < 13 && Version() != "Demo"; $i++)
-		SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", $i + " " + $G_File + ".no" + $i);
+		SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", $i + " " + $G_File + ".no" + $i);
 
 	SetObjValue("click_count", 0);
 	SetObjValue("click_num1", 0);
@@ -59,13 +59,13 @@ InitÆÛÁñ()
 
 pick()
 {
-	if(GetObjValue("MotionName") == "¿­±â" || GetObjValue("MotionName") == "´İ±â")
+	if(GetObjValue("MotionName") == "ì—´ê¸°" || GetObjValue("MotionName") == "ë‹«ê¸°")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 click()
@@ -75,26 +75,26 @@ click()
 	if($OpenFlag == CLOSE) 
 	{	
 		SetObjValue("OpenFlag", OPEN);
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "!¿­±â");		
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "!ì—´ê¸°");		
 	}
 	else
 	{
 		SetObjValue("OpenFlag", CLOSE);
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "!´İ±â");		
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "!ë‹«ê¸°");		
 	}
 }
 
 no1.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no1.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -105,21 +105,21 @@ no1.click()
 		
 	SetObjValue("click_num2", 1);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no2.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no2.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -130,21 +130,21 @@ no2.click()
 		
 	SetObjValue("click_num2", 2);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no3.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no3.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -155,21 +155,21 @@ no3.click()
 		
 	SetObjValue("click_num2", 3);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no4.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no4.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -180,21 +180,21 @@ no4.click()
 		
 	SetObjValue("click_num2", 4);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no5.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no5.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -205,21 +205,21 @@ no5.click()
 		
 	SetObjValue("click_num2", 5);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no6.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no6.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -230,21 +230,21 @@ no6.click()
 		
 	SetObjValue("click_num2", 6);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no7.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no7.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -255,21 +255,21 @@ no7.click()
 		
 	SetObjValue("click_num2", 7);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no8.click()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no8.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -280,21 +280,21 @@ no8.click()
 		
 	SetObjValue("click_num2", 8);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no9.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no9.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -305,21 +305,21 @@ no9.click()
 		
 	SetObjValue("click_num2", 9);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no10.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no10.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -330,21 +330,21 @@ no10.click()
 		
 	SetObjValue("click_num2", 10);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no11.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no11.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -355,21 +355,21 @@ no11.click()
 		
 	SetObjValue("click_num2", 11);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
 no12.pick()
 {
 	if(GetObjValue("OpenFlag") == OPEN)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
 	return "";	
 }
 
 no12.click()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è_¹øÈ£ÆÇ.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„_ë²ˆí˜¸íŒ.wav");
 
 	if(GetObjValue("click_count") == 0)
 	{
@@ -380,7 +380,7 @@ no12.click()
 		
 	SetObjValue("click_num2", 12);
 	SetObjValue("click_count", 0);
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetObjValue("click_num1") + " " + GetObjValue("click_num2"));
 	check_answer();	
 }
 
@@ -389,20 +389,20 @@ check_answer()
 	if(GetObjValue("click_num1") == 1 && GetObjValue("click_num2") == 3 && $special_event3 == FALSE)
 	{		
 		$special_event3 = TRUE; 		
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¼­¶ø¿­±â");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Ã°è¼­¶ø_¿­¼è.wav");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì„œëì—´ê¸°");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹œê³„ì„œë_ì—´ì‡ .wav");
 		SetObjValue("draw_flag", 1);
 	}
 }
 
 draw.pick()
 {
-	if(GetObjValue("MotionName") == "¼­¶ø¿­±â" || GetObjValue("MotionName") == "¼­¶ø´İ±â")
+	if(GetObjValue("MotionName") == "ì„œëì—´ê¸°" || GetObjValue("MotionName") == "ì„œëë‹«ê¸°")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 draw.click()
@@ -412,12 +412,12 @@ draw.click()
 		switch(GetObjValue("step"))
 		{
 			case 0:
-				SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s134"));
-				SendMessage("", "¹İÂ¦", "off");
+				SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s134"));
+				SendMessage("", "ë°˜ì§", "off");
 				SetObjValue("step", 1);
 				break;
 			case 1:
-				SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s135"));
+				SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s135"));
 				break;			
 		}		
 
@@ -427,12 +427,12 @@ draw.click()
 	switch(GetObjValue("draw_flag"))
 	{
 		case 0:
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¼­¶ø¿­±â");
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì„œëì—´ê¸°");
 			SetObjValue("draw_flag", 1);
 			break;
 
 		case 1:
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¼­¶ø´İ±â");
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì„œëë‹«ê¸°");
 			SetObjValue("draw_flag", 0);
 			break;
 	}
@@ -441,9 +441,9 @@ draw.click()
 collection.pick()
 {
 	if(GetObjValue("collect_step") == 0)
-		return "º¸±â";
+		return "ë³´ê¸°";
 	else if(GetObjValue("collect_step") == 1)
-		return "Àâ±â";
+		return "ì¡ê¸°";
 	else
 		return "";
 }
@@ -454,20 +454,20 @@ collection.click()
 
 	if($Step == 0)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s136"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s136"));
 		SetObjValue("collect_step", 1);				
 	}
 	else if($Step == 1)
 	{	
-		SendMessage("À¯Àú", "È¹µæ", "´ÙÅ©»çÀÌµå");
-		SendMessage("" ,"ÆäÀÌµå", "dk 1 1 0");
+		SendMessage("ìœ ì €", "íšë“", "ë‹¤í¬ì‚¬ì´ë“œ");
+		SendMessage("" ,"í˜ì´ë“œ", "dk 1 1 0");
 		SetObjValue("collect_step", 2);
-		$b_´ÙÅ©»çÀÌµå½ºÅä¸® = 1;		
-		$ÄÃ·º¼Ç¾ÆÀÌÅÛ°¹¼ö++;
+		$b_ë‹¤í¬ì‚¬ì´ë“œìŠ¤í† ë¦¬ = 1;		
+		$ì»¬ë ‰ì…˜ì•„ì´í…œê°¯ìˆ˜++;
 	}
 }
 
 out_of_event()
 {
-	ChangeObjValue("ÆÛÁñ±¥Á¾½Ã°è", "click_count", 0);
+	ChangeObjValue("í¼ì¦ê´˜ì¢…ì‹œê³„", "click_count", 0);
 }

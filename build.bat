@@ -176,15 +176,15 @@ if not exist "%~dp0nop\tools\em_noppack.exe" (
 
 cd "%~dp0nop"
 
-call :CreateAndMoveNOP whiteday119
+call :CreateAndMoveNOP whiteday119 || exit /b 1
 
-call :CreateAndMoveNOP whiteday120
+call :CreateAndMoveNOP whiteday120 || exit /b 1
 
-call :CreateAndMoveNOP whiteday121
+call :CreateAndMoveNOP whiteday121 || exit /b 1
 
-call :CreateAndMoveNOP mod_beanbag101
+call :CreateAndMoveNOP mod_beanbag101 || exit /b 1
 
-call :CreateAndMoveNOP mod_beanbag102
+call :CreateAndMoveNOP mod_beanbag102 || exit /b 1
 
 echo "Moving NOP files to NSIS data folder..."
 cd "%~dp0"
@@ -248,10 +248,19 @@ exit /b 0
 :CreateAndMoveNOP
 echo "%~1.nop..."
 
+:: Text files are UTF-8 in the repo, but the game needs EUC-KR.
+:: This makes a converted copy in nop\_build, which is what gets packed.
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0nop\tools\convert-nop.ps1" -Name "%~1"
+if errorlevel 1 (
+    echo ERROR: Could not convert the text files of %~1 to EUC-KR
+    cd "%SOLUTION_DIR%"
+    goto BuildFailed
+)
+
 :: Build directory list based on what exists
 set "NOP_DIRS="
-if exist "%~1\data" set "NOP_DIRS=%~1\data"
-if exist "%~1\script" set "NOP_DIRS=!NOP_DIRS! %~1\script"
+if exist "_build\%~1\data" set "NOP_DIRS=_build\%~1\data"
+if exist "_build\%~1\script" set "NOP_DIRS=!NOP_DIRS! _build\%~1\script"
 
 if "!NOP_DIRS!"=="" (
     echo ERROR: No data or script directory found for %~1
@@ -281,7 +290,9 @@ if errorlevel 1 (
     goto BuildFailed
 )
 
-goto :eof
+rd /s /q "_build" 2>nul
+
+exit /b 0
 
 :BuildFailed
 echo.

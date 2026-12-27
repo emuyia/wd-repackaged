@@ -9,29 +9,29 @@
 //
 //  (C) Sonnori 2000						menu.scp
 //
-//	æğúìman: matzzang		last update: 2000.07.17
+//	ç†±è¡€man: matzzang		last update: 2000.07.17
 //  --------------------------------------------------
 
-// a_type Àº ¶° ÀÖ´Â »óÅÂ
+// a_type ì€ ë–  ìˆëŠ” ìƒíƒœ
 
 ScriptMain()
 {
 	// Allows language switch
-	if (GetRegistry("Language") == "English") // English, ÇÑ±¹¾î
-		SendMessage("Scripter", "¾ğ¾î¼³Á¤", "kor");
+	if (GetRegistry("Language") == "English") // English, í•œêµ­ì–´
+		SendMessage("Scripter", "ì–¸ì–´ì„¤ì •", "kor");
 	else
-		SendMessage("Scripter", "¾ğ¾î¼³Á¤", "eng");
+		SendMessage("Scripter", "ì–¸ì–´ì„¤ì •", "eng");
 													
 
 	if($menuload == 0)
 	{
 		LoadObject("WObjWallPaper", "logo", "*image data/misc/image/title/wizard.jpg");
-		SendMessage("main", "°ÔÀÓ½ÃÀÛ", "½ÃÀÛ");
-		SendMessage("Å¸ÀÌ¸Ó", "ÄÑ±â", "");
-		SendMessage("Scripter", "ÄÑ±â", "1");
+		SendMessage("main", "ê²Œì„ì‹œì‘", "ì‹œì‘");
+		SendMessage("íƒ€ì´ë¨¸", "ì¼œê¸°", "");
+		SendMessage("Scripter", "ì¼œê¸°", "1");
 		$menuload = 1;
 	}
-	SendMessage("black", "°ªÁöÁ¤", "¾ËÆÄ 1");
+	SendMessage("black", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
 
 	RunScript("","_atype._load");
 
@@ -43,22 +43,22 @@ ScriptMain()
 
 Destroy()
 {
-	SendMessage("Å¸ÀÌ¸Ó", "¾À»èÁ¦", "");
-	SendMessage("main", "¾À»èÁ¦", "");
-	SendMessage("»õ·Î¿î¸Ş´º", "²ô±â", "");
+	SendMessage("íƒ€ì´ë¨¸", "ì”¬ì‚­ì œ", "");
+	SendMessage("main", "ì”¬ì‚­ì œ", "");
+	SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ë„ê¸°", "");
 }
 
 Logo_on()
 {
-	SendMessage("logo", "ÄÑ±â", "");
-	SendMessage("logo", "°ªÁöÁ¤", "¾ËÆÄ 0");
-	SendMessage("logo", "°ªÁöÁ¤", "µ¨Å¸ 1");
+	SendMessage("logo", "ì¼œê¸°", "");
+	SendMessage("logo", "ê°’ì§€ì •", "ì•ŒíŒŒ 0");
+	SendMessage("logo", "ê°’ì§€ì •", "ë¸íƒ€ 1");
 	SetTimer(4, "Logo_off");
 }
 
 Logo_off()
 {
-	SendMessage("logo", "°ªÁöÁ¤", "µ¨Å¸ -1");
+	SendMessage("logo", "ê°’ì§€ì •", "ë¸íƒ€ -1");
 	SetTimer(1.1, "Billboard");
 }
 
@@ -69,7 +69,7 @@ Billboard()
 		case 0 :
 		{
 			DeleteObject("logo");
-			SendMessage("black", "°ªÁöÁ¤", "¾ËÆÄ 1");
+			SendMessage("black", "ê°’ì§€ì •", "ì•ŒíŒŒ 1");
 			LoadObject("WObjWallPaper", "logo", "*image data/misc/image/title/wizard.jpg");
 			Logo_on();
 			break;
@@ -113,8 +113,8 @@ Billboard()
 			SetTimer(1, "Billboard");
 			return;
 //			DeleteObject("logo");
-//			SendMessage("Scripter", "²ô±â", "");
-//			SendMessage("»õ·Î¿î¸Ş´º", "ÄÑ±â", "");
+//			SendMessage("Scripter", "ë„ê¸°", "");
+//			SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ì¼œê¸°", "");
 //			break;
 		}
 		case 6 :
@@ -123,13 +123,13 @@ Billboard()
 	$GameStep ++;
 }
 
-//	°ÔÀÓ ½ÃÀÛ
+//	ê²Œì„ ì‹œì‘
 
 _GameStart()
 {
 	RunScript("", "_atype.Destroy");
 	RunScript("", "_menu.Destroy");
-	SendMessage("main", "°ÔÀÓ½ÃÀÛ", "¸ØÃã");
+	SendMessage("main", "ê²Œì„ì‹œì‘", "ë©ˆì¶¤");
 	ChangeScript("btype");
 }
 
@@ -137,66 +137,66 @@ _GameStart()
 
 Quit()
 {
-	// menu ¿¡¼­ exit ¸¦ ´­·¶À»°æ¿ì ÀÔ´Ï´Ù.
+	// menu ì—ì„œ exit ë¥¼ ëˆŒë €ì„ê²½ìš° ì…ë‹ˆë‹¤.
 	SendMessage("main", "exit", "");
 }
 
 LoadkeyLoad()
 {
-	// pause ¿¡¼­ loadkeyset ¸¦ ´­·¶À»°æ¿ì ÀÔ´Ï´Ù.
-//	LoadObject("WObjNMenu", "»õ·Î¿î¸Ş´º", "");
-	SendMessage("»õ·Î¿î¸Ş´º", "ÄÑ±â", "Å°¼Â");
-//	TextOut("Å°¼ÂÀ» ºÒ·¶´Ù");
+	// pause ì—ì„œ loadkeyset ë¥¼ ëˆŒë €ì„ê²½ìš° ì…ë‹ˆë‹¤.
+//	LoadObject("WObjNMenu", "ìƒˆë¡œìš´ë©”ë‰´", "");
+	SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ì¼œê¸°", "í‚¤ì…‹");
+//	TextOut("í‚¤ì…‹ì„ ë¶ˆë €ë‹¤");
 }
 
 MenuTurnOn()
 {
-//	// pause ¿¡¼­ °ÔÀÓÁß´ÜÀ» ´­·¶À»°æ¿ì
+//	// pause ì—ì„œ ê²Œì„ì¤‘ë‹¨ì„ ëˆŒë €ì„ê²½ìš°
 //	RunScript("", "_whiteday.DestroyStage");
 //	RunScript("", "_whiteday.DestroyMainObject");
 //	RunScript("", "_whiteday.FadeOut");
-////	SendMessage("main", "°ÔÀÓ½ÃÀÛ", "¸ØÃã");
+////	SendMessage("main", "ê²Œì„ì‹œì‘", "ë©ˆì¶¤");
 ////	ChangeScript("menu");
-//	SendMessage("Scripter", "ÄÑ±â", "1");
+//	SendMessage("Scripter", "ì¼œê¸°", "1");
 //	$GameStep = 0;
 //	SetTimer(0, "_menu.Billboard");
 
-	RunScript("","¿ÀºêÁ§Æ®_À¯Àú._À¯Àú.gameover");
+	RunScript("","ì˜¤ë¸Œì íŠ¸_ìœ ì €._ìœ ì €.gameover");
 }
 
 back()
 {
-	// menu mainpage¿¡¼­ back ¸¦ ´­·¶À»°æ¿ì
-	SendMessage("¿Àµğ¿À", "¿¬ÁÖ¸ØÃã", "");
+	// menu mainpageì—ì„œ back ë¥¼ ëˆŒë €ì„ê²½ìš°
+	SendMessage("ì˜¤ë””ì˜¤", "ì—°ì£¼ë©ˆì¶¤", "");
 	RunScript("", "_whiteday.FadeOut");
-	SendMessage("»õ·Î¿î¸Ş´º", "²ô±â", "");
+	SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ë„ê¸°", "");
 	LoadObject("WObjWallPaper", "logo", "*image data/misc/image/title/wizard.jpg");
-	SendMessage("Scripter", "ÄÑ±â", "1");
+	SendMessage("Scripter", "ì¼œê¸°", "1");
 	$GameStep = 0;
 	SetTimer(0, "_menu.Billboard");
 }
 
 Escape()
 {
-	// ¿ÀÇÁ´×a ¿¡¼­ ¾Æ¹«Å°³ª ´­·¶À»°æ¿ì.
+	// ì˜¤í”„ë‹a ì—ì„œ ì•„ë¬´í‚¤ë‚˜ ëˆŒë €ì„ê²½ìš°.
 	
 	DeleteObject("logo");
 //	if($GameStep == 6)
 //	{
-		SendMessage("¸ÅÅ©·Î", "²ô±â", "");
-		SendMessage( "staffboard", "²ô±â", "");
+		SendMessage("ë§¤í¬ë¡œ", "ë„ê¸°", "");
+		SendMessage( "staffboard", "ë„ê¸°", "");
 //		DeleteObject("staffboard");
 //	}
 
-	SendMessage("¿Àµğ¿À", "¿¬ÁÖ¸ØÃã", "");
+	SendMessage("ì˜¤ë””ì˜¤", "ì—°ì£¼ë©ˆì¶¤", "");
 
 	RunScript("", "_whiteday.FadeIn");
 	$GameStep = 6;
 
-	if (IsObject("·ÎµùÆÇ³Ú") != 0)
-		DeleteObject("·ÎµùÆÇ³Ú");
+	if (IsObject("ë¡œë”©íŒë„¬") != 0)
+		DeleteObject("ë¡œë”©íŒë„¬");
 
-	SendMessage("Scripter", "²ô±â", "");
-	SendMessage("»õ·Î¿î¸Ş´º", "ÄÑ±â", "");
+	SendMessage("Scripter", "ë„ê¸°", "");
+	SendMessage("ìƒˆë¡œìš´ë©”ë‰´", "ì¼œê¸°", "");
 	
 }

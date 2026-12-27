@@ -1,9 +1,9 @@
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "item " + $G_File);
-	SetObjValue("ÇÑ¹øº¸±â", 0);	
-	SendMessage("", "ÇÈ°Å¸®¼³Á¤", "200 300");
-	SendMessage("", "¹İÂ¦", "on");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "item " + $G_File);
+	SetObjValue("í•œë²ˆë³´ê¸°", 0);	
+	SendMessage("", "í”½ê±°ë¦¬ì„¤ì •", "200 300");
+	SendMessage("", "ë°˜ì§", "on");
 }
 
 Check()
@@ -12,68 +12,68 @@ Check()
 		DeleteObject("");
 }
 
-Initº»°ü1()
+Initë³¸ê´€1()
 {
 	Init();
-	SetObjValue("itemName", "º»°ü1Áöµµ");
+	SetObjValue("itemName", "ë³¸ê´€1ì§€ë„");
 	Check();
 }
 
-Initº»°ü2()
+Initë³¸ê´€2()
 {
 	Init();
-	SetObjValue("itemName", "º»°ü2Áöµµ");
+	SetObjValue("itemName", "ë³¸ê´€2ì§€ë„");
 	Check();
 }
 
-Init½Å°ü()
+Initì‹ ê´€()
 {
 	Init();
-	SetObjValue("itemName", "½Å°üÁöµµ");
+	SetObjValue("itemName", "ì‹ ê´€ì§€ë„");
 	Check();
 }
 
-Init°­´ç()
+Initê°•ë‹¹()
 {
 	Init();
-	SetObjValue("itemName", "°­´çÁöµµ");
+	SetObjValue("itemName", "ê°•ë‹¹ì§€ë„");
 	Check();
 }
 
 pick()
 {
-	if(GetObjValue("ÇÑ¹øº¸±â") == 0 || $G_LightFactor <= $standard_light)
-		return "º¸±â";
-	return "Àâ±â";
+	if(GetObjValue("í•œë²ˆë³´ê¸°") == 0 || $G_LightFactor <= $standard_light)
+		return "ë³´ê¸°";
+	return "ì¡ê¸°";
 }
 
 click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("ÇÑ¹øº¸±â") == 0)
+	if(GetObjValue("í•œë²ˆë³´ê¸°") == 0)
 	{
-		// º»°ü1±¸¿ª, º»°ü2±¸¿ª, ½Å°ü , °­´ç
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s179"));
-		SetObjValue("ÇÑ¹øº¸±â", 1);
+		// ë³¸ê´€1êµ¬ì—­, ë³¸ê´€2êµ¬ì—­, ì‹ ê´€ , ê°•ë‹¹
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s179"));
+		SetObjValue("í•œë²ˆë³´ê¸°", 1);
 		return;
 	}
 	
-	if(GetObjValue("ÇÑ¹øº¸±â") == 1)
+	if(GetObjValue("í•œë²ˆë³´ê¸°") == 1)
 	{
 		SetTimer(1,"_delete");
-		SetObjValue("ÇÑ¹øº¸±â", 2);
+		SetObjValue("í•œë²ˆë³´ê¸°", 2);
 		
-		RunScript("", "english_conv._Áöµµ");
+		RunScript("", "english_conv._ì§€ë„");
 		
-		SendMessage("À¯Àú", "È¹µæ", "" + GetObjValue("itemName"));
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/¾ÆÀÌÅÛÈ¹µæ.wav");
+		SendMessage("ìœ ì €", "íšë“", "" + GetObjValue("itemName"));
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì•„ì´í…œíšë“.wav");
 		SetValue("$b_" + GetObjValue("itemName"), 1);
-		SendMessage("", "ÆäÀÌµå", " Recursive 1 1 0");
+		SendMessage("", "í˜ì´ë“œ", " Recursive 1 1 0");
 		
 	}
 }

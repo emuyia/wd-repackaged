@@ -7,35 +7,35 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000					o_´ã¹è.scp
+//  (C) Sonnori 2000					o_ë‹´ë°°.scp
 //
-//	æğúìman: agneau			last update: 2001.08.25
+//	ç†±è¡€man: agneau			last update: 2001.08.25
 //  --------------------------------------------------
 
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "pack " + $G_File);
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "pack " + $G_File);
 }
 
-Initº»°ü1_³²ÀÚ1F()
+Initë³¸ê´€1_ë‚¨ì1F()
 {
 	Init();	
-	SendMessage("", "ÇÈ°Å¸®¼³Á¤", "30 100");
+	SendMessage("", "í”½ê±°ë¦¬ì„¤ì •", "30 100");
 	SetObjValue("info", GetString("s1005"));
 }
 
-Initº»°ü1_6¹İ±³½Ç()
+Initë³¸ê´€1_6ë°˜êµì‹¤()
 {
 	Init();
-	SetObjValue("info", "¼Ò¿µÀÇ Ã¤Ãë°¡ ´À²¸Áø´Ù.|È¤½Ã ¼Ò¿µÀÌ°¡?");
+	SetObjValue("info", "ì†Œì˜ì˜ ì±„ì·¨ê°€ ëŠê»´ì§„ë‹¤.|í˜¹ì‹œ ì†Œì˜ì´ê°€?");
 }
 
 pick()
 {
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 
 click()
 {
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", "" + GetObjValue("info"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", "" + GetObjValue("info"));
 }

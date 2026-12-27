@@ -41,6 +41,14 @@ if (-not (Test-Path $originalPath)) {
 # Determine text or binary
 $ext = [System.IO.Path]::GetExtension($absPath.Path).ToLower()
 if ($textExtensions -contains $ext) {
+    # The originals are EUC-KR but the repo is UTF-8, so compare with a converted copy
+    $compareDir = Join-Path $env:TEMP "wdr_compare"
+    [void][System.IO.Directory]::CreateDirectory($compareDir)
+    $convertedPath = Join-Path $compareDir ("original_" + (Split-Path $originalPath -Leaf))
+    $originalText = [System.IO.File]::ReadAllText($originalPath, [System.Text.Encoding]::GetEncoding(949))
+    [System.IO.File]::WriteAllText($convertedPath, $originalText, (New-Object System.Text.UTF8Encoding($false)))
+    $originalPath = $convertedPath
+
     # Open VS Code diff
     & $codeCmd --diff $originalPath $absPath.Path
 } else {

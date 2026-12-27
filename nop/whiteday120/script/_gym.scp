@@ -7,17 +7,17 @@
 //
 //  (C) Sonnori 2000						_gym.scp
 //
-//	noæğúìman: noerror		last update: 2000.08.25
+//	noç†±è¡€man: noerror		last update: 2000.08.25
 //  --------------------------------------------------
 
 Create()
 {
 	RunScript("","_testValue.Init");
 
-	$ÇöÀç½ºÅ×ÀÌÁö = "°­´ç";
+	$í˜„ì¬ìŠ¤í…Œì´ì§€ = "ê°•ë‹¹";
 	RunScript("", "_whiteday.StartBanner");
 
-	//	W E P ÀĞ ±â
+	//	W E P ì½ ê¸°
 	LoadWed("data/gym.wep", 1);
 
 	SetTimer(0, "Create_init");
@@ -25,72 +25,72 @@ Create()
 
 Create_init()
 {
-	SendMessage("À¯Àú", "À§Ä¡", "" + FindPoint("½ÃÀÛÀ§Ä¡"));
-//	LoadObject("WObjFirePlane", "ºÒÀÌ¾ß", "*area 315.48 -24.80 -1216.60	825.18 86.07 -1192.42 *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 0.1f *num 50 *col 2 *script _gym.test.fire *list *pick");
-	//	*col (1 Áö³ª°¥¼ö ÀÖÀ½, 2 ¸øÁö³ª°¨)
-//	LoadObject("WObjFire", "ºÒ1", "*pos " + FindPoint("ºÒÀ§Ä¡1") + " *size 200");
-//	LoadObject("WObjFire", "ºÒ2", "*pos " + FindPoint("ºÒÀ§Ä¡2") + " *size 300");
-//	LoadObject("WObjFire", "ºÒ3", "*pos " + FindPoint("ºÒÀ§Ä¡3") + " *size 150");
-//	LoadObject("WObjFire", "ºÒ4", "*pos " + FindPoint("ºÒÀ§Ä¡4") + " *size 203");
-//	LoadObject("WObjFire", "ºÒ5", "*pos " + FindPoint("ºÒÀ§Ä¡5") + " *size 180");
+	SendMessage("ìœ ì €", "ìœ„ì¹˜", "" + FindPoint("ì‹œì‘ìœ„ì¹˜"));
+//	LoadObject("WObjFirePlane", "ë¶ˆì´ì•¼", "*area 315.48 -24.80 -1216.60	825.18 86.07 -1192.42 *sprsizex 32.0f *sprsizey 32.0f *sizex 128.0f *sizey 128.0f *firetype 0 *progresstime 0.1f *num 50 *col 2 *script _gym.test.fire *list *pick");
+	//	*col (1 ì§€ë‚˜ê°ˆìˆ˜ ìˆìŒ, 2 ëª»ì§€ë‚˜ê°)
+//	LoadObject("WObjFire", "ë¶ˆ1", "*pos " + FindPoint("ë¶ˆìœ„ì¹˜1") + " *size 200");
+//	LoadObject("WObjFire", "ë¶ˆ2", "*pos " + FindPoint("ë¶ˆìœ„ì¹˜2") + " *size 300");
+//	LoadObject("WObjFire", "ë¶ˆ3", "*pos " + FindPoint("ë¶ˆìœ„ì¹˜3") + " *size 150");
+//	LoadObject("WObjFire", "ë¶ˆ4", "*pos " + FindPoint("ë¶ˆìœ„ì¹˜4") + " *size 203");
+//	LoadObject("WObjFire", "ë¶ˆ5", "*pos " + FindPoint("ë¶ˆìœ„ì¹˜5") + " *size 180");
 
-//	SendMessage("ºÒ1", "²ô±â");
-//	SendMessage("ºÒ2", "²ô±â");
-//	SendMessage("ºÒ3", "²ô±â");
-//	SendMessage("ºÒ4", "²ô±â");
-//	SendMessage("ºÒ5", "²ô±â");
+//	SendMessage("ë¶ˆ1", "ë„ê¸°");
+//	SendMessage("ë¶ˆ2", "ë„ê¸°");
+//	SendMessage("ë¶ˆ3", "ë„ê¸°");
+//	SendMessage("ë¶ˆ4", "ë„ê¸°");
+//	SendMessage("ë¶ˆ5", "ë„ê¸°");
 
 	$i = 0;
 	for($i = 1; $i <= 20; $i++)
 	{
-		LoadObject("WObjParticle", "ÆÄÆ¼" + $i, "");
+		LoadObject("WObjParticle", "íŒŒí‹°" + $i, "");
 	}
 
 	$i = 0;
 	for($i = 1; $i <= 6; $i++)
 	{
-		LoadObject("WObjParticle", "Áõ±â" + $i, "");
+		LoadObject("WObjParticle", "ì¦ê¸°" + $i, "");
 	}
 
-//	SendMessage("À¯Àú", "È¹µæ", "È­ÀÇÁ¶°¢");
+//	SendMessage("ìœ ì €", "íšë“", "í™”ì˜ì¡°ê°");
 
-//	$ÁøÇà·çÆ® =1;
+//	$ì§„í–‰ë£¨íŠ¸ =1;
 
-//	if($ÁøÇà·çÆ® == 1)
+//	if($ì§„í–‰ë£¨íŠ¸ == 1)
 //	{
-//		SendMessage("¼Ò¿µ", "À§Ä¡", "" + FindPoint("°­´çÈñ·ÎÀÎÀ§Ä¡"));
-//		SendMessage("¼Ò¿µ", "¾Ö´Ï¸ŞÀÌ¼Ç", "¾È¾Ò´Ù³õ±â");
-//		SendMessage("¼Ò¿µ", "Ç¥Á¤¹Ù²ã", "º¸Åëe");
+//		SendMessage("ì†Œì˜", "ìœ„ì¹˜", "" + FindPoint("ê°•ë‹¹í¬ë¡œì¸ìœ„ì¹˜"));
+//		SendMessage("ì†Œì˜", "ì• ë‹ˆë©”ì´ì…˜", "ì•ˆì•˜ë‹¤ë†“ê¸°");
+//		SendMessage("ì†Œì˜", "í‘œì •ë°”ê¿”", "ë³´í†µe");
 //	}
 //	else
 //	{
-//		SendMessage("ÁöÇö", "À§Ä¡", "" + FindPoint("°­´çÈñ·ÎÀÎÀ§Ä¡"));
-//		SendMessage("ÁöÇö", "¾Ö´Ï¸ŞÀÌ¼Ç", "¾È¾Ò´Ù³õ±â");
-//		SendMessage("ÁöÇö", "Ç¥Á¤¹Ù²ã", "º¸Åëe");
+//		SendMessage("ì§€í˜„", "ìœ„ì¹˜", "" + FindPoint("ê°•ë‹¹í¬ë¡œì¸ìœ„ì¹˜"));
+//		SendMessage("ì§€í˜„", "ì• ë‹ˆë©”ì´ì…˜", "ì•ˆì•˜ë‹¤ë†“ê¸°");
+//		SendMessage("ì§€í˜„", "í‘œì •ë°”ê¿”", "ë³´í†µe");
 //	}
 
 	
 	
-	RunScript("³²ÀÚÅ»ÀÇ½ÇÁ¶¸í½ºÀ§Ä¡","¿ÀºêÁ§Æ®_¹öÆ°1½ºÀ§Ä¡._ÄÑ"); 
-	RunScript("°­´ç½ºÀ§Ä¡¿©ÀÚÅ»ÀÇ½Ç","¿ÀºêÁ§Æ®_¹öÆ°1½ºÀ§Ä¡._ÄÑ"); 
-	RunScript("°­´ç_»ş¿ö½Ç³²","¿ÀºêÁ§Æ®_¹öÆ°1½ºÀ§Ä¡._ÄÑ"); 
-	RunScript("°­´ç_Å»ÀÇ½Ç¿©","¿ÀºêÁ§Æ®_¹öÆ°1½ºÀ§Ä¡._ÄÑ"); 
+	RunScript("ë‚¨ìíƒˆì˜ì‹¤ì¡°ëª…ìŠ¤ìœ„ì¹˜","ì˜¤ë¸Œì íŠ¸_ë²„íŠ¼1ìŠ¤ìœ„ì¹˜._ì¼œ"); 
+	RunScript("ê°•ë‹¹ìŠ¤ìœ„ì¹˜ì—¬ìíƒˆì˜ì‹¤","ì˜¤ë¸Œì íŠ¸_ë²„íŠ¼1ìŠ¤ìœ„ì¹˜._ì¼œ"); 
+	RunScript("ê°•ë‹¹_ìƒ¤ì›Œì‹¤ë‚¨","ì˜¤ë¸Œì íŠ¸_ë²„íŠ¼1ìŠ¤ìœ„ì¹˜._ì¼œ"); 
+	RunScript("ê°•ë‹¹_íƒˆì˜ì‹¤ì—¬","ì˜¤ë¸Œì íŠ¸_ë²„íŠ¼1ìŠ¤ìœ„ì¹˜._ì¼œ"); 
 
-	SendMessage("¸ÅÅ©·Î","Play","gym_intro.cut01");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-arm_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-arm-2_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-arm-4_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-arm-6_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-arm-7_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-arm-8_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-body_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-body-0_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","Mi-hand_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","Mi-hand-1_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-hip_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","mi-hip-1_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","Mi-mo_l");
-	SendMessage("Àº¹Ì","ÅØ½ºÃÄº¯°æ","Mi-ta_l");
+	SendMessage("ë§¤í¬ë¡œ","Play","gym_intro.cut01");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-arm_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-arm-2_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-arm-4_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-arm-6_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-arm-7_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-arm-8_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-body_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-body-0_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","Mi-hand_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","Mi-hand-1_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-hip_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","mi-hip-1_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","Mi-mo_l");
+	SendMessage("ì€ë¯¸","í…ìŠ¤ì³ë³€ê²½","Mi-ta_l");
 }
 
 Destroy()
@@ -98,55 +98,55 @@ Destroy()
 	$i = 0;
 	for($i = 1; $i <= 20; $i++)
 	{
-		DeleteObject("ÆÄÆ¼" + $i);
+		DeleteObject("íŒŒí‹°" + $i);
 	}
 
 	$i = 0;
 	for($i = 1; $i <= 6; $i++)
 	{
-		DeleteObject("Áõ±â" + $i);
+		DeleteObject("ì¦ê¸°" + $i);
 	}
 
-	RunScript("","e_È­ÀÇÁø._È­ÀÇÁø²ô±â");
+	RunScript("","e_í™”ì˜ì§„._í™”ì˜ì§„ë„ê¸°");
 
-	if (IsObject("°­´ç°¡½º1") != 0)
+	if (IsObject("ê°•ë‹¹ê°€ìŠ¤1") != 0)
 	{
-		DeleteObject("°­´ç°¡½º1");
-		DeleteObject("°­´ç°¡½º2");
+		DeleteObject("ê°•ë‹¹ê°€ìŠ¤1");
+		DeleteObject("ê°•ë‹¹ê°€ìŠ¤2");
 	}
 
-//	DeleteObject("ºÒ1");
-//	DeleteObject("ºÒ2");
-//	DeleteObject("ºÒ3");
-//	DeleteObject("ºÒ4");
-//	DeleteObject("ºÒ5");
+//	DeleteObject("ë¶ˆ1");
+//	DeleteObject("ë¶ˆ2");
+//	DeleteObject("ë¶ˆ3");
+//	DeleteObject("ë¶ˆ4");
+//	DeleteObject("ë¶ˆ5");
 
-	SendMessage("Ä«¸Ş¶ó", "Æ÷±×", "");
-	SendMessage("main", "±×¸²ÀÚ·»´õ¸µ", "ÄÑ±â");
-	SendMessage("»ç¿îµå","¿¬ÁÖ¸ØÃã","°¡½º_·çÇÁ");
+	SendMessage("ì¹´ë©”ë¼", "í¬ê·¸", "");
+	SendMessage("main", "ê·¸ë¦¼ìë Œë”ë§", "ì¼œê¸°");
+	SendMessage("ì‚¬ìš´ë“œ","ì—°ì£¼ë©ˆì¶¤","ê°€ìŠ¤_ë£¨í”„");
 	RunScript("", "_whiteday.ResetMainGameObject");
 }
 
 Create4Debug()
 {
-	LoadObject("WObjPlayer", "À¯Àú", "*ai ¿ÀºêÁ§Æ®_À¯Àú._À¯Àú *gravity");
+	LoadObject("WObjPlayer", "ìœ ì €", "*ai ì˜¤ë¸Œì íŠ¸_ìœ ì €._ìœ ì € *gravity");
 
-	SendMessage("À¯Àú", "À§Ä¡", "" + FindPoint("custom"));
-	SendMessage("À¯Àú", "À§Ä¡", "" + FindPoint("custom"));
-	SendMessage("À¯Àú", "È¸Àü", "90");
-	SendMessage("À¯Àú", "Ä¸Ãç", "Ä«¸Ş¶ó ¸Ó¸®");
-	SendMessage("À¯Àú", "È¹µæ", "»çÀÎÆæ");
+	SendMessage("ìœ ì €", "ìœ„ì¹˜", "" + FindPoint("custom"));
+	SendMessage("ìœ ì €", "ìœ„ì¹˜", "" + FindPoint("custom"));
+	SendMessage("ìœ ì €", "íšŒì „", "90");
+	SendMessage("ìœ ì €", "ìº¡ì¶°", "ì¹´ë©”ë¼ ë¨¸ë¦¬");
+	SendMessage("ìœ ì €", "íšë“", "ì‚¬ì¸íœ");
 
-//	LoadObject("WObjGas", "±î½º", "*matrix 1 0 0 0 1 0 0 0 1 *pos " + FindPoint("custom") + " *aabb -25 -25 -10 25 25 100 *velocity 3");
+//	LoadObject("WObjGas", "ê¹ŒìŠ¤", "*matrix 1 0 0 0 1 0 0 0 1 *pos " + FindPoint("custom") + " *aabb -25 -25 -10 25 25 100 *velocity 3");
 
-	SendMessage("Å¸ÀÌ¸Ó", "ÄÑ±â", "");
-	SetTimer(0, "_gym._°ÔÀÓ½ÃÀÛ");
-	SendMessage("main", "°ÔÀÓ½ÃÀÛ", "½ÃÀÛ");
+	SendMessage("íƒ€ì´ë¨¸", "ì¼œê¸°", "");
+	SetTimer(0, "_gym._ê²Œì„ì‹œì‘");
+	SendMessage("main", "ê²Œì„ì‹œì‘", "ì‹œì‘");
 
-//	LoadObject("WObjFlash", "¿ä¿äÈÄ¶ó½Ã", "");
-//	SendMessage("¿ä¿äÈÄ¶ó½Ã", "ÄÑ±â", "");
-//	SendMessage("¿ä¿äÈÄ¶ó½Ã", "²ô±â", "ºû»ì");
-//	SendMessage("À¯Àú", "Ä¸Ãç", "¿ä¿äÈÄ¶ó½Ã ¼Õ");
+//	LoadObject("WObjFlash", "ìš”ìš”í›„ë¼ì‹œ", "");
+//	SendMessage("ìš”ìš”í›„ë¼ì‹œ", "ì¼œê¸°", "");
+//	SendMessage("ìš”ìš”í›„ë¼ì‹œ", "ë„ê¸°", "ë¹›ì‚´");
+//	SendMessage("ìœ ì €", "ìº¡ì¶°", "ìš”ìš”í›„ë¼ì‹œ ì†");
 }
 	
 ScriptMain()
@@ -155,229 +155,229 @@ ScriptMain()
 	Create4Debug();
 }
 
-_´õ¹Ì()
+_ë”ë¯¸()
 {
-	// Àı´ëÁö¿ìÁö¸¶½Ã¿À.
-	if($°­´ç¿ÀºêÁ§Æ®±³È¯ == 0)
+	// ì ˆëŒ€ì§€ìš°ì§€ë§ˆì‹œì˜¤.
+	if($ê°•ë‹¹ì˜¤ë¸Œì íŠ¸êµí™˜ == 0)
 		return;
 
 	DeleteObject("");
 }
 
-_°øInit´õ¹Ì()
+_ê³µInitë”ë¯¸()
 {
 }
 
-_¹®´õ¹Ì()
+_ë¬¸ë”ë¯¸()
 {
 }
 
-_°¡½º¼Ò¸®()
+_ê°€ìŠ¤ì†Œë¦¬()
 {
 	DeleteObject("");
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "loop,°¡½º_·çÇÁ,data/sound/event/È­ÀÌº¥Æ®/°¡½º(·çÇÁ).wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "loop,ê°€ìŠ¤_ë£¨í”„,data/sound/event/í™”ì´ë²¤íŠ¸/ê°€ìŠ¤(ë£¨í”„).wav");
 }
 
-_ºÒÅº°ÍInit()
+_ë¶ˆíƒ„ê²ƒInit()
 {
-	SendMessage("","²ô±â","");
+	SendMessage("","ë„ê¸°","");
 }
 
 
-_±Í½Å»ı¼º()
+_ê·€ì‹ ìƒì„±()
 {
-	LoadObject("WGhostArea", "°­´ç¹Ì²Ù¶óÁö", "*area -179.63 -108.94 -2048.21 1366.46 587.23 106.57 *num 600 *w 30 *h 500");
-	SendMessage("°­´ç¹Ì²Ù¶óÁö", "ÆäÀÌµå", "0 1 0.2");
-	SetTimer(6, "_gym._±Í½Å»èÁ¦ÁØºñ");
-	SetTimer(7, "_gym._±Í½Å»èÁ¦");
+	LoadObject("WGhostArea", "ê°•ë‹¹ë¯¸ê¾¸ë¼ì§€", "*area -179.63 -108.94 -2048.21 1366.46 587.23 106.57 *num 600 *w 30 *h 500");
+	SendMessage("ê°•ë‹¹ë¯¸ê¾¸ë¼ì§€", "í˜ì´ë“œ", "0 1 0.2");
+	SetTimer(6, "_gym._ê·€ì‹ ì‚­ì œì¤€ë¹„");
+	SetTimer(7, "_gym._ê·€ì‹ ì‚­ì œ");
 }
 
-_±Í½Å»èÁ¦ÁØºñ()
+_ê·€ì‹ ì‚­ì œì¤€ë¹„()
 {
-	SendMessage("°­´ç¹Ì²Ù¶óÁö", "ÆäÀÌµå", "1 0 1");
+	SendMessage("ê°•ë‹¹ë¯¸ê¾¸ë¼ì§€", "í˜ì´ë“œ", "1 0 1");
 }
 
-_±Í½Å»èÁ¦()
+_ê·€ì‹ ì‚­ì œ()
 {
-	DeleteObject("°­´ç¹Ì²Ù¶óÁö");
+	DeleteObject("ê°•ë‹¹ë¯¸ê¾¸ë¼ì§€");
 }
 
-_°ÔÀÓ½ÃÀÛ()
+_ê²Œì„ì‹œì‘()
 {
-//	$Ã¼À°°ü_¿µÈ£_ºÒÁø¾Ğ = 2;
+//	$ì²´ìœ¡ê´€_ì˜í˜¸_ë¶ˆì§„ì•• = 2;
 
 //	
 
-//	SendMessage("¼º¾Æ", "À§Ä¡", "" + FindPoint("°­´ç¿£µù¼º¾ÆÀ§Ä¡"));
+//	SendMessage("ì„±ì•„", "ìœ„ì¹˜", "" + FindPoint("ê°•ë‹¹ì—”ë”©ì„±ì•„ìœ„ì¹˜"));
 
-	SendMessage("¹è°æ", "SKYBOX·Îµù", "default");
-	$ÀÌº¥Æ®Áö¿ª¶óÀÎ¾È±×¸² = 0;
-//	SendMessage("À¯Àú", "À§Ä¡", "" + FindPoint("½ÃÀÛÀ§Ä¡"));
+	SendMessage("ë°°ê²½", "SKYBOXë¡œë”©", "default");
+	$ì´ë²¤íŠ¸ì§€ì—­ë¼ì¸ì•ˆê·¸ë¦¼ = 0;
+//	SendMessage("ìœ ì €", "ìœ„ì¹˜", "" + FindPoint("ì‹œì‘ìœ„ì¹˜"));
 
 
-//	SendMessage("¹è°æ", "BSPCOM", "wayp");
-//	SendMessage("¹è°æ", "BSPMODE", "1");
+//	SendMessage("ë°°ê²½", "BSPCOM", "wayp");
+//	SendMessage("ë°°ê²½", "BSPMODE", "1");
 
-	SendMessage("À¯Àú", "È¹µæ", "Çãµå");
-	SendMessage("À¯Àú", "È¹µæ", "´ÙÀÌ¾î¸®");
-	SendMessage("À¯Àú", "È¹µæ", "°¡¹æ");
-	SendMessage("À¯Àú", "È¹µæ", "Áöµµ");
-	SendMessage("À¯Àú", "È¹µæ", "ÇÚµåÆù");
-	SendMessage("À¯Àú", "È¹µæ", "Æ÷Áî");
+	SendMessage("ìœ ì €", "íšë“", "í—ˆë“œ");
+	SendMessage("ìœ ì €", "íšë“", "ë‹¤ì´ì–´ë¦¬");
+	SendMessage("ìœ ì €", "íšë“", "ê°€ë°©");
+	SendMessage("ìœ ì €", "íšë“", "ì§€ë„");
+	SendMessage("ìœ ì €", "íšë“", "í•¸ë“œí°");
+	SendMessage("ìœ ì €", "íšë“", "í¬ì¦ˆ");
 
-// case MSG_PRESSUREGAUGE_OFF :, "°¡½º°ÔÀÌÁö²¨",
-//	SendMessage("Çãµå", "°¡½º°ÔÀÌÁöÄÑ", "600");
+// case MSG_PRESSUREGAUGE_OFF :, "ê°€ìŠ¤ê²Œì´ì§€êº¼",
+//	SendMessage("í—ˆë“œ", "ê°€ìŠ¤ê²Œì´ì§€ì¼œ", "600");
 
-	SendMessage("À¯Àú", "È¹µæ", "ÅÂ±ØÆĞ");
-	SendMessage("À¯Àú", "È¹µæ", "¶óÀÌÅÍ");
-	SendMessage("À¯Àú", "È¹µæ", "¼º³É");
-	SendMessage("À¯Àú", "È¹µæ", "·»ÅÏ");
-	SendMessage("À¯Àú", "È¹µæ", "µµ½Ã¶ô");
-	SendMessage("À¯Àú", "È¹µæ", "À½·á¼ö");
-	SendMessage("À¯Àú", "È¹µæ", "µ¿Àü 10");
-	SendMessage("À¯Àú", "È¹µæ", "»çÀÎÆæ 2");
+	SendMessage("ìœ ì €", "íšë“", "íƒœê·¹íŒ¨");
+	SendMessage("ìœ ì €", "íšë“", "ë¼ì´í„°");
+	SendMessage("ìœ ì €", "íšë“", "ì„±ëƒ¥");
+	SendMessage("ìœ ì €", "íšë“", "ë Œí„´");
+	SendMessage("ìœ ì €", "íšë“", "ë„ì‹œë½");
+	SendMessage("ìœ ì €", "íšë“", "ìŒë£Œìˆ˜");
+	SendMessage("ìœ ì €", "íšë“", "ë™ì „ 10");
+	SendMessage("ìœ ì €", "íšë“", "ì‚¬ì¸íœ 2");
 
-	SendMessage("À¯Àú", "È¹µæ", "¼º³É");
-	SendMessage("À¯Àú", "È¹µæ", "´Ù¿ìÂ¡");
-	SendMessage("À¯Àú", "È¹µæ", "¶óÀÌÅÍ");
-	SendMessage("À¯Àú", "È¹µæ", "·»ÅÏ");
-//	SendMessage("À¯Àú", "È¹µæ", "ÅÂ±ØÆĞ");
-//	SendMessage("À¯Àú", "È¹µæ", "½ºÇÁ·¹ÀÌ");
-//	SendMessage("À¯Àú", "È¹µæ", "¼öÀ§º¯ÀåÅ°Æ®");
-//	SendMessage("À¯Àú", "È¹µæ", "Àü±âÃæ°İ±â");	
+	SendMessage("ìœ ì €", "íšë“", "ì„±ëƒ¥");
+	SendMessage("ìœ ì €", "íšë“", "ë‹¤ìš°ì§•");
+	SendMessage("ìœ ì €", "íšë“", "ë¼ì´í„°");
+	SendMessage("ìœ ì €", "íšë“", "ë Œí„´");
+//	SendMessage("ìœ ì €", "íšë“", "íƒœê·¹íŒ¨");
+//	SendMessage("ìœ ì €", "íšë“", "ìŠ¤í”„ë ˆì´");
+//	SendMessage("ìœ ì €", "íšë“", "ìˆ˜ìœ„ë³€ì¥í‚¤íŠ¸");
+//	SendMessage("ìœ ì €", "íšë“", "ì „ê¸°ì¶©ê²©ê¸°");	
 
-//	SendMessage("À¯Àú", "È¹µæ", "¼±¹°ºÀÅõ");
-//	SendMessage("À¯Àú", "È¹µæ", "¼Ò¿µ´ÙÀÌ¾î¸®");
-//	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "10," + ConvTime(GetTime()));
+//	SendMessage("ìœ ì €", "íšë“", "ì„ ë¬¼ë´‰íˆ¬");
+//	SendMessage("ìœ ì €", "íšë“", "ì†Œì˜ë‹¤ì´ì–´ë¦¬");
+//	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "10," + ConvTime(GetTime()));
 
-//	SendMessage("ÀÚ¸·","È°¼ºÈ­","");
-	//SendMessage("ÀÚ¸·", "¼±ÅÃ", "°í¹« º§Æ®¸¦ Áı´Â´Ù.\n±×³É °£´Ù.");
-	//SendMessage("ÀÚ¸·", "¼±ÅÃ_°¡·Î", "Å×ÀÌÇÁ¸¦ Áı´Â´Ù\n±×³É°£´Ù\n1\n2\n3");
-//	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", "°í¹« º§Æ®¸¦ Áı´Â´Ù.\n±×³É °£´Ù.");
+//	SendMessage("ìë§‰","í™œì„±í™”","");
+	//SendMessage("ìë§‰", "ì„ íƒ", "ê³ ë¬´ ë²¨íŠ¸ë¥¼ ì§‘ëŠ”ë‹¤.\nê·¸ëƒ¥ ê°„ë‹¤.");
+	//SendMessage("ìë§‰", "ì„ íƒ_ê°€ë¡œ", "í…Œì´í”„ë¥¼ ì§‘ëŠ”ë‹¤\nê·¸ëƒ¥ê°„ë‹¤\n1\n2\n3");
+//	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", "ê³ ë¬´ ë²¨íŠ¸ë¥¼ ì§‘ëŠ”ë‹¤.\nê·¸ëƒ¥ ê°„ë‹¤.");
 
-//	SendMessage("À¯Àú", "È¹µæ", "¸ñÀÇÁ¶°¢");
-//	SendMessage("À¯Àú", "È¹µæ", "³²ÀÚÅ»ÀÇ½Ç¶óÄ¿¿­¼è");
-//	SendMessage("À¯Àú", "È¹µæ", "¿©»ş¿ö½Ç¿­¼è");
-//	SendMessage("À¯Àú", "È¹µæ", "³²»ş¿ö½Ç¿­¼è");
-//	SendMessage("À¯Àú", "È¹µæ", "¼Ò¹æÀåÄ¡·¹¹ö");
-//	SendMessage("À¯Àú", "È¹µæ", "¸ñÀÇÁ¶°¢");
+//	SendMessage("ìœ ì €", "íšë“", "ëª©ì˜ì¡°ê°");
+//	SendMessage("ìœ ì €", "íšë“", "ë‚¨ìíƒˆì˜ì‹¤ë¼ì»¤ì—´ì‡ ");
+//	SendMessage("ìœ ì €", "íšë“", "ì—¬ìƒ¤ì›Œì‹¤ì—´ì‡ ");
+//	SendMessage("ìœ ì €", "íšë“", "ë‚¨ìƒ¤ì›Œì‹¤ì—´ì‡ ");
+//	SendMessage("ìœ ì €", "íšë“", "ì†Œë°©ì¥ì¹˜ë ˆë²„");
+//	SendMessage("ìœ ì €", "íšë“", "ëª©ì˜ì¡°ê°");
 
-//	SendMessage("À¯Àú", "È¹µæ", "¼ÒÈ­±âA");
-//	SendMessage("À¯Àú", "È¹µæ", "¼ÒÈ­±âB");
+//	SendMessage("ìœ ì €", "íšë“", "ì†Œí™”ê¸°A");
+//	SendMessage("ìœ ì €", "íšë“", "ì†Œí™”ê¸°B");
 //
-//	SendMessage("À¯Àú", "È¹µæ", "¼ÒÈ­±âC");
-	SendMessage("À¯Àú", "È¹µæ", "°­´çÁöµµ");
+//	SendMessage("ìœ ì €", "íšë“", "ì†Œí™”ê¸°C");
+	SendMessage("ìœ ì €", "íšë“", "ê°•ë‹¹ì§€ë„");
 
 }
 
 
-_½Å°üÀ¸·ÎÀÌµ¿()
+_ì‹ ê´€ìœ¼ë¡œì´ë™()
 {
-//	if ($EnterObj == "À¯Àú" )
+//	if ($EnterObj == "ìœ ì €" )
 //	{
-		SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-		SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-		SendMessage("ÀÚ¸·", "½ÇÇàÇÔ¼ö", "_gym._½Å°üÀ¸·ÎÀÌµ¿Á¦´ë·Î");
-		SendMessage("ÀÚ¸·", "¼±ÅÃ", GetString("s221"));
+		SendMessage("ìë§‰", "í™œì„±í™”", "");
+		SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+		SendMessage("ìë§‰", "ì‹¤í–‰í•¨ìˆ˜", "_gym._ì‹ ê´€ìœ¼ë¡œì´ë™ì œëŒ€ë¡œ");
+		SendMessage("ìë§‰", "ì„ íƒ", GetString("s221"));
 //	}
 }
 
-_½Å°üÀ¸·ÎÀÌµ¿Á¦´ë·Î()
+_ì‹ ê´€ìœ¼ë¡œì´ë™ì œëŒ€ë¡œ()
 {
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
 
 	if($G_UserSelect == 0)
 	{
 		Destroy();
 //		SetTimer(0, "_new.Create");
-		RunScript("À¯Àú", "_new.Create");
+		RunScript("ìœ ì €", "_new.Create");
 	}
 }
 
 _Golast()
 {
-//	TextOut("¸·ÆÇÀ¸·Î ÀÌµ¿", 5); 
+//	TextOut("ë§‰íŒìœ¼ë¡œ ì´ë™", 5); 
 	Destroy();
 	RunScript("", "_last.Create");
 }
 
-_¼º¾Æ¿£µù()
+_ì„±ì•„ì—”ë”©()
 {
-	if($¼º¾Æ_È£°¨µµ > $¼º¾Æ_È£°¨µµ±âÁØ_ÇØÇÇ_³ë¸»)
+	if($ì„±ì•„_í˜¸ê°ë„ > $ì„±ì•„_í˜¸ê°ë„ê¸°ì¤€_í•´í”¼_ë…¸ë§)
 	{
-		$¿£µùtype = 4;
-		SendMessage("¸ÅÅ©·Î","Play","sc32-1.cut01");
+		$ì—”ë”©type = 4;
+		SendMessage("ë§¤í¬ë¡œ","Play","sc32-1.cut01");
 	}
 	else
 	{
-		$¿£µùtype = 5;
-		SendMessage("¸ÅÅ©·Î","Play","sc32-2.cut01");
+		$ì—”ë”©type = 5;
+		SendMessage("ë§¤í¬ë¡œ","Play","sc32-2.cut01");
 	}
 }
 
-_ÁöÇö¿£µù()
+_ì§€í˜„ì—”ë”©()
 {
-	if($ÁöÇö_È£°¨µµ > $ÁöÇö_È£°¨µµ±âÁØ_ÇØÇÇ_³ë¸»)
+	if($ì§€í˜„_í˜¸ê°ë„ > $ì§€í˜„_í˜¸ê°ë„ê¸°ì¤€_í•´í”¼_ë…¸ë§)
 	{
-		$¿£µùtype = 6;
-		SendMessage("¸ÅÅ©·Î","Play","sc30.cut01");
+		$ì—”ë”©type = 6;
+		SendMessage("ë§¤í¬ë¡œ","Play","sc30.cut01");
 	}
 	else
 	{
-		$¿£µùtype = 5;
-		SendMessage("¸ÅÅ©·Î","Play","sc31.cut01");
+		$ì—”ë”©type = 5;
+		SendMessage("ë§¤í¬ë¡œ","Play","sc31.cut01");
 	}
 }
 
-_ÁöÇö¿£µùÆÄÆ¼Å¬()
+_ì§€í˜„ì—”ë”©íŒŒí‹°í´()
 {
-	SendMessage("ÆÄÆ¼1", "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb " + FindPoint("ÁöÇöÆÄÆ¼Å¬¹Ù´Ú1") + " " + FindPoint("ÁöÇöÆÄÆ¼Å¬¹Ù´Ú2") +" *target_pos sphere(in) " + FindPoint("ÁöÇö¿£µùÆÄÆ¼Å¬") + " 40 " + GetWDBParticle("particle.wdb", "ÁöÇöÆÄÆ¼Å¬¹Ù´Ú", "ÆÄÆ¼Å¬³»¿ë") );
-	SendMessage("ÆÄÆ¼2", "ÆÄÆ¼Å¬»ı¼º", "*start_pos aabb " + GetEventAABB("ÇØÇÇ¾Øµù²É°¡·ç¹Ú½º1") + " *target_pos aabb " +  GetEventAABB("ÇØÇÇ¾Øµù²É°¡·ç¹Ú½º2") + " " + GetWDBParticle("particle.wdb", "ÇØÇÇ¿£µù²É°¡·ç¹Ú½º", "ÆÄÆ¼Å¬³»¿ë"));
+	SendMessage("íŒŒí‹°1", "íŒŒí‹°í´ìƒì„±", "*start_pos aabb " + FindPoint("ì§€í˜„íŒŒí‹°í´ë°”ë‹¥1") + " " + FindPoint("ì§€í˜„íŒŒí‹°í´ë°”ë‹¥2") +" *target_pos sphere(in) " + FindPoint("ì§€í˜„ì—”ë”©íŒŒí‹°í´") + " 40 " + GetWDBParticle("particle.wdb", "ì§€í˜„íŒŒí‹°í´ë°”ë‹¥", "íŒŒí‹°í´ë‚´ìš©") );
+	SendMessage("íŒŒí‹°2", "íŒŒí‹°í´ìƒì„±", "*start_pos aabb " + GetEventAABB("í•´í”¼ì•¤ë”©ê½ƒê°€ë£¨ë°•ìŠ¤1") + " *target_pos aabb " +  GetEventAABB("í•´í”¼ì•¤ë”©ê½ƒê°€ë£¨ë°•ìŠ¤2") + " " + GetWDBParticle("particle.wdb", "í•´í”¼ì—”ë”©ê½ƒê°€ë£¨ë°•ìŠ¤", "íŒŒí‹°í´ë‚´ìš©"));
 }
 
-// - -- --- --- --------+ [±â°è5] +------ ------- ------ ----- --- -- -- - - - -  -
+// - -- --- --- --------+ [ê¸°ê³„5] +------ ------- ------ ----- --- -- -- - - - -  -
 
-_±â°è5_Init()
+_ê¸°ê³„5_Init()
 {
-//	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "handle _gym._±â°è5_ÇÚµé");
-//	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "body _gym._±â°è5_¸öÅë");
-//	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "bound1 null");
+//	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "handle _gym._ê¸°ê³„5_í•¸ë“¤");
+//	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "body _gym._ê¸°ê³„5_ëª¸í†µ");
+//	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "bound1 null");
 	SetObjValue("STEP", 0);
 
 	SetObjValue("LOOK", 0);
 }
 
-_±â°è5_ÇÚµé.pick()
+_ê¸°ê³„5_í•¸ë“¤.pick()
 {
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
-_±â°è5_ÇÚµé.click()
+_ê¸°ê³„5_í•¸ë“¤.click()
 {
 	$Step = GetObjValue("STEP");
 
 	switch($Step)
 	{
 		case 0 :
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¿­±â1");
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì—´ê¸°1");
 			SetObjValue("STEP", 1);
 			break;
 
 		case 1 :
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¿­±â2");
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì—´ê¸°2");
 			SetObjValue("STEP", 2);
-			SendMessage("", "½ºÅ©¸³Æ®ÇØÁ¦", "handle");
+			SendMessage("", "ìŠ¤í¬ë¦½íŠ¸í•´ì œ", "handle");
 			break;
 	}
 }
 
-_±â°è5_¸öÅë.pick()
+_ê¸°ê³„5_ëª¸í†µ.pick()
 {
-	return GetObjValue("LOOK") == 0 ? "º¸±â" : "Àâ±â";
+	return GetObjValue("LOOK") == 0 ? "ë³´ê¸°" : "ì¡ê¸°";
 }
 
-_±â°è5_¸öÅë.click()
+_ê¸°ê³„5_ëª¸í†µ.click()
 {
 	if (GetObjValue("LOOK") == 0)
 	{
@@ -387,252 +387,252 @@ _±â°è5_¸öÅë.click()
 		TextOut(GetString("s185"), 5);
 }
 
-_±â°è5_¹öÆ°_¹«´ë¸·.pick()
+_ê¸°ê³„5_ë²„íŠ¼_ë¬´ëŒ€ë§‰.pick()
 {
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
-_±â°è5_¹öÆ°_¹«´ë¸·.click()
+_ê¸°ê³„5_ë²„íŠ¼_ë¬´ëŒ€ë§‰.click()
 {
 	TextOut(GetString("s186"), 5);
 }
 
-_±â°è5_¹öÆ°_¶óÀÌÆ®.pick()
+_ê¸°ê³„5_ë²„íŠ¼_ë¼ì´íŠ¸.pick()
 {
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
-_±â°è5_¹öÆ°_¶óÀÌÆ®.click()
+_ê¸°ê³„5_ë²„íŠ¼_ë¼ì´íŠ¸.click()
 {
 	TextOut(GetString("s187"), 5);
 }
 
-_±â°è5_¹öÆ°_¹®.pick()
+_ê¸°ê³„5_ë²„íŠ¼_ë¬¸.pick()
 {
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
-_±â°è5_¹öÆ°_¹®.click()
+_ê¸°ê³„5_ë²„íŠ¼_ë¬¸.click()
 {
 	TextOut(GetString("s188"), 4);
 
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", FindPoint("CAM¹®0") + " " + FindPoint("CAM¹®0TAG"));
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", FindPoint("CAMë¬¸0") + " " + FindPoint("CAMë¬¸0TAG"));
 
-	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-	SetTimer(3, "_gym._Ä«¸Ş¶ó¿ø»óÅÂ·Î");
-	SetTimer(1, "°­´ç¹®._¿­¾î *obj ¹®O");
+	SendMessage("ìë§‰", "í™œì„±í™”", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+	SetTimer(3, "_gym._ì¹´ë©”ë¼ì›ìƒíƒœë¡œ");
+	SetTimer(1, "ê°•ë‹¹ë¬¸._ì—´ì–´ *obj ë¬¸O");
 }
 
-// - -- --- --- --------+ [¹èÀüÆÇ] +------ ------- ------ ----- --- -- -- - - - -  -
+// - -- --- --- --------+ [ë°°ì „íŒ] +------ ------- ------ ----- --- -- -- - - - -  -
 
-_¹èÀüÆÇ_Init()
+_ë°°ì „íŒ_Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "handle °­´ç¹®._¹æÇâ1"); // °­´ç¹®°ú °øÀ¯
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "bound1 null");
-	SetObjValue("STATUS", "¼­ÀÖ±â");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "handle ê°•ë‹¹ë¬¸._ë°©í–¥1"); // ê°•ë‹¹ë¬¸ê³¼ ê³µìœ 
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "bound1 null");
+	SetObjValue("STATUS", "ì„œìˆê¸°");
 
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "power _gym._¹èÀüÆÇ_Àü¿ø"); // °­´ç¹®°ú °øÀ¯
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "bound2 null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "power _gym._ë°°ì „íŒ_ì „ì›"); // ê°•ë‹¹ë¬¸ê³¼ ê³µìœ 
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "bound2 null");
 	SendMessage("", "TurnGlow", "off 0");
 }
 
-_¹èÀüÆÇ_Àü¿ø.pick()
+_ë°°ì „íŒ_ì „ì›.pick()
 {
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
-_¹èÀüÆÇ_Àü¿ø.click()
+_ë°°ì „íŒ_ì „ì›.click()
 {
 	SendMessage("", "TurnGlow", "on 0");
-	SendMessage("", "½ºÅ©¸³Æ®ÇØÁ¦", "power"); // °­´ç¹®°ú °øÀ¯
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸í•´ì œ", "power"); // ê°•ë‹¹ë¬¸ê³¼ ê³µìœ 
 	TextOut(GetString("s189"), 5);
 
-	SendMessage("¹«´ëÁ¶Á¤±â°è", "½ºÅ©¸³Æ®¼³Á¤", "b1 _gym._±â°è5_¹öÆ°_¹«´ë¸·");
-	SendMessage("¹«´ëÁ¶Á¤±â°è", "½ºÅ©¸³Æ®¼³Á¤", "b2 _gym._±â°è5_¹öÆ°_¶óÀÌÆ®");
-	SendMessage("¹«´ëÁ¶Á¤±â°è", "½ºÅ©¸³Æ®¼³Á¤", "b3 _gym._±â°è5_¹öÆ°_¹®");
-	SendMessage("¹«´ëÁ¶Á¤±â°è", "½ºÅ©¸³Æ®ÇØÁ¦", "body");
+	SendMessage("ë¬´ëŒ€ì¡°ì •ê¸°ê³„", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "b1 _gym._ê¸°ê³„5_ë²„íŠ¼_ë¬´ëŒ€ë§‰");
+	SendMessage("ë¬´ëŒ€ì¡°ì •ê¸°ê³„", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "b2 _gym._ê¸°ê³„5_ë²„íŠ¼_ë¼ì´íŠ¸");
+	SendMessage("ë¬´ëŒ€ì¡°ì •ê¸°ê³„", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "b3 _gym._ê¸°ê³„5_ë²„íŠ¼_ë¬¸");
+	SendMessage("ë¬´ëŒ€ì¡°ì •ê¸°ê³„", "ìŠ¤í¬ë¦½íŠ¸í•´ì œ", "body");
 }
 
 //////////////////////////////////////////////////////////////////
-//		Àº¹Ì AI
+//		ì€ë¯¸ AI
 //
 
-_Àº¹Ì.StartUp()
+_ì€ë¯¸.StartUp()
 {	
-	SendMessage("", "°ªÁöÁ¤", "Æ÷±â½Ã°£ 60");
-	SendMessage("", "°ªÁöÁ¤", "½ºÆ®¸³Æ®ºÒ¸®°Å¸® 1");
-	SendMessage("", "°ø°İ´ë»óÃß°¡", "À¯Àú");
-	SendMessage("", "°È±âµ¿ÀÛ", "´ÙÄ£ÈÄ°È±â");
+	SendMessage("", "ê°’ì§€ì •", "í¬ê¸°ì‹œê°„ 60");
+	SendMessage("", "ê°’ì§€ì •", "ìŠ¤íŠ¸ë¦½íŠ¸ë¶ˆë¦¬ê±°ë¦¬ 1");
+	SendMessage("", "ê³µê²©ëŒ€ìƒì¶”ê°€", "ìœ ì €");
+	SendMessage("", "ê±·ê¸°ë™ì‘", "ë‹¤ì¹œí›„ê±·ê¸°");
 	SetObjValue("waitpoint", "0 0 0");
-//	SetTimer(0,"_gym._Àº¹Ì.Ã·ºÎÅÍ *obj Àº¹Ì");
+//	SetTimer(0,"_gym._ì€ë¯¸.ì²¨ë¶€í„° *obj ì€ë¯¸");
 }
 
-_Àº¹Ì.Ã·ºÎÅÍ()
+_ì€ë¯¸.ì²¨ë¶€í„°()
 {	
-	$AI_Àº¹Ì = ON;		
-	SendMessage("", "µû¶ó°¡±â", "À¯Àú");	
-	SendMessage("", "°Å¸®Ã¼Å©", "on");
+	$AI_ì€ë¯¸ = ON;		
+	SendMessage("", "ë”°ë¼ê°€ê¸°", "ìœ ì €");	
+	SendMessage("", "ê±°ë¦¬ì²´í¬", "on");
 }
 
-_Àº¹Ì.Ã·ºÎÅÍ2()
+_ì€ë¯¸.ì²¨ë¶€í„°2()
 {
-	SendMessage("", "µû¶ó°¡±â", "À¯Àú");	
-	SendMessage("", "°Å¸®Ã¼Å©", "on");
+	SendMessage("", "ë”°ë¼ê°€ê¸°", "ìœ ì €");	
+	SendMessage("", "ê±°ë¦¬ì²´í¬", "on");
 }
 
-_Àº¹Ì.Process()
+_ì€ë¯¸.Process()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "´ÙÄ£ÈÄ¼­ÀÖ±â");	
-	SendMessage("", "»¡¸®µ¹±âÆ÷ÀÎÆ®", "" + GetObjValue("waitpoint"));
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë‹¤ì¹œí›„ì„œìˆê¸°");	
+	SendMessage("", "ë¹¨ë¦¬ëŒê¸°í¬ì¸íŠ¸", "" + GetObjValue("waitpoint"));
 }
 
-_Àº¹Ì.LockOn()
+_ì€ë¯¸.LockOn()
 {	
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	SendMessage("", "µ¿ÀÛÃëÇÏ±â", "´ÙÄ£ÈÄ°ø°İ");	
+	SendMessage("", "ë™ì‘ì·¨í•˜ê¸°", "ë‹¤ì¹œí›„ê³µê²©");	
 }
 
-_Àº¹Ì.Stare()
+_ì€ë¯¸.Stare()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	SendMessage("", "ÃÄ´Ùº¸±â", "À¯Àú");
+	SendMessage("", "ì³ë‹¤ë³´ê¸°", "ìœ ì €");
 }
 
-_Àº¹Ì.StareNone()
+_ì€ë¯¸.StareNone()
 {	
-	SendMessage("", "ÃÄ´Ùº¸Áö¸»±â", "");
+	SendMessage("", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
 }
 
-_Àº¹Ì.MoveFail()
+_ì€ë¯¸.MoveFail()
 {	
 	SendMessage("", "Stop", "");
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "´ÙÄ£ÈÄ¼­ÀÖ±â");
-	SendMessage("", "»¡¸®µ¹±âÆ÷ÀÎÆ®", "" + GetObjPos("À¯Àú"));
-	if($AI_Àº¹Ì == ON)
-		SetTimer(1, "_gym._Àº¹Ì.Ã·ºÎÅÍ2");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë‹¤ì¹œí›„ì„œìˆê¸°");
+	SendMessage("", "ë¹¨ë¦¬ëŒê¸°í¬ì¸íŠ¸", "" + GetObjPos("ìœ ì €"));
+	if($AI_ì€ë¯¸ == ON)
+		SetTimer(1, "_gym._ì€ë¯¸.ì²¨ë¶€í„°2");
 }
 
-_Àº¹Ì.FailChase()
+_ì€ë¯¸.FailChase()
 {	
-	SendMessage("", "µû¶ó°¡±â", "");
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "´ÙÄ£ÈÄ¼­ÀÖ±â");
-	if($AI_Àº¹Ì == ON)
-		SetTimer(1, "_gym._Àº¹Ì.Ã·ºÎÅÍ2");
+	SendMessage("", "ë”°ë¼ê°€ê¸°", "");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë‹¤ì¹œí›„ì„œìˆê¸°");
+	if($AI_ì€ë¯¸ == ON)
+		SetTimer(1, "_gym._ì€ë¯¸.ì²¨ë¶€í„°2");
 }
 
-_Àº¹Ì.Disable()
+_ì€ë¯¸.Disable()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	$AI_Àº¹Ì = OFF;	
+	$AI_ì€ë¯¸ = OFF;	
 	SendMessage("", "Stop", "");
-	SendMessage("", "µû¶ó°¡±â", "");
-	SendMessage("", "°Å¸®Ã¼Å©", "off");
+	SendMessage("", "ë”°ë¼ê°€ê¸°", "");
+	SendMessage("", "ê±°ë¦¬ì²´í¬", "off");
 }
 
-_Àº¹ÌRevive()
+_ì€ë¯¸Revive()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	if($°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª == FALSE)
+	if($ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ == FALSE)
 	{
-		$°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª = TRUE;
-		SendMessage("Àº¹Ì", "µû¶ó°¡±â", "À¯Àú");
+		$ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ = TRUE;
+		SendMessage("ì€ë¯¸", "ë”°ë¼ê°€ê¸°", "ìœ ì €");
 	}
 }
 
-_Àº¹ÌWaitA()
+_ì€ë¯¸WaitA()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	if($°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª == TRUE)
+	if($ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ == TRUE)
 	{
-		$°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª = FALSE;
+		$ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ = FALSE;
 		SetObjValue("waitpoint", FindPoint("directionA"));
-		SendMessage("Àº¹Ì", "µû¶ó°¡±â", "");	
-		SendMessage("Àº¹Ì", "ÀÌµ¿", FindPoint("waitpointA") + " ´ÙÄ£ÈÄ°È±â");
+		SendMessage("ì€ë¯¸", "ë”°ë¼ê°€ê¸°", "");	
+		SendMessage("ì€ë¯¸", "ì´ë™", FindPoint("waitpointA") + " ë‹¤ì¹œí›„ê±·ê¸°");
 	}
 }
 
-_Àº¹ÌWaitB()
+_ì€ë¯¸WaitB()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	if($°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª == TRUE)
+	if($ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ == TRUE)
 	{
-		$°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª = FALSE;
+		$ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ = FALSE;
 		SetObjValue("waitpoint", FindPoint("directionB"));
-		SendMessage("Àº¹Ì", "µû¶ó°¡±â", "");	
-		SendMessage("Àº¹Ì", "ÀÌµ¿", FindPoint("waitpointB") + " ´ÙÄ£ÈÄ°È±â");
+		SendMessage("ì€ë¯¸", "ë”°ë¼ê°€ê¸°", "");	
+		SendMessage("ì€ë¯¸", "ì´ë™", FindPoint("waitpointB") + " ë‹¤ì¹œí›„ê±·ê¸°");
 	}
 }
 
-_Àº¹ÌWaitC()
+_ì€ë¯¸WaitC()
 {
-	if($AI_Àº¹Ì == OFF)
+	if($AI_ì€ë¯¸ == OFF)
 		return;
 
-	if($°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª == TRUE)
+	if($ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ == TRUE)
 	{
-		$°­´ç_¼¼È¯_°­´ç³»ºÎ¿¡ÀÖ³ª = FALSE;
+		$ê°•ë‹¹_ì„¸í™˜_ê°•ë‹¹ë‚´ë¶€ì—ìˆë‚˜ = FALSE;
 		SetObjValue("waitpoint", FindPoint("directionC"));
-		SendMessage("Àº¹Ì", "µû¶ó°¡±â", "");	
-		SendMessage("Àº¹Ì", "ÀÌµ¿", FindPoint("waitpointC") + " ´ÙÄ£ÈÄ°È±â");
+		SendMessage("ì€ë¯¸", "ë”°ë¼ê°€ê¸°", "");	
+		SendMessage("ì€ë¯¸", "ì´ë™", FindPoint("waitpointC") + " ë‹¤ì¹œí›„ê±·ê¸°");
 	}
 }
 
 
 //////////////////////////////////////////////////////
 
-_´õ¹Ì.StartUp()
+_ë”ë¯¸.StartUp()
 {
-	SetTimer(4, "_gym._´õ¹Ì.Å¸ÀÌ¸Ó");
+	SetTimer(4, "_gym._ë”ë¯¸.íƒ€ì´ë¨¸");
 }
 
-_´õ¹Ì.Å¸ÀÌ¸Ó()
+_ë”ë¯¸.íƒ€ì´ë¨¸()
 {
-	SendMessage("", "ÀÌµ¿", "" + GetObjPos("À¯Àú") + " °È±â");
-	SetTimer(4, "_gym._´õ¹Ì.Å¸ÀÌ¸Ó");
+	SendMessage("", "ì´ë™", "" + GetObjPos("ìœ ì €") + " ê±·ê¸°");
+	SetTimer(4, "_gym._ë”ë¯¸.íƒ€ì´ë¨¸");
 }
 
-_´õ¹Ì.Process()
+_ë”ë¯¸.Process()
 {
 	TextOut(GetString("s190"), 5); 
 }
 
 test.fire.Collision()
 {
-	TextOut("¾Æ¶ß°Å");
+	TextOut("ì•„ëœ¨ê±°");
 }
 
 test.fire.Init()
 {
-	SetObjValue("¹à±â", 1.0);
+	SetObjValue("ë°ê¸°", 1.0);
 }
 
 test.fire.Damage()
 {
-	SetObjValue("¹à±â", GetObjValue("¹à±â") - 0.2);
+	SetObjValue("ë°ê¸°", GetObjValue("ë°ê¸°") - 0.2);
 
-	if (GetObjValue("¹à±â") < 0.2)
+	if (GetObjValue("ë°ê¸°") < 0.2)
 	{
 		DeleteObject("");
-		TextOut("³ªÁ×¾î");
+		TextOut("ë‚˜ì£½ì–´");
 		return;
 	}
 
-	SendMessage("", "»çÀÌÁîº¯È¯", GetObjValue("¹à±â") + " 1");
-	TextOut("¾Æ¾ß¾Æ¾ß " + GetObjValue("¹à±â"));
+	SendMessage("", "ì‚¬ì´ì¦ˆë³€í™˜", GetObjValue("ë°ê¸°") + " 1");
+	TextOut("ì•„ì•¼ì•„ì•¼ " + GetObjValue("ë°ê¸°"));
 }

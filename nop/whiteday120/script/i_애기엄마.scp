@@ -7,22 +7,22 @@
 //				
 //				C h a r a c t o r S c r i p t F i l e 
 //
-//  (C) Sonnori 2000				i_¾Ö±â¾ö¸¶.scp
+//  (C) Sonnori 2000				i_ì• ê¸°ì—„ë§ˆ.scp
 //
-//	æğúìman: akekakek		last update: 2000.09.15
+//	ç†±è¡€man: akekakek		last update: 2000.09.15
 //  --------------------------------------------------
 
 Init()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "handle " + $G_File);
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "handle " + $G_File);
 }
 
 pick()
 {
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 	
 click()
 {
-	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s1002"));
+	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s1002"));
 }

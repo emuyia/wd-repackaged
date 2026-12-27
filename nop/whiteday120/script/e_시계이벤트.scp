@@ -7,18 +7,18 @@
 //				
 //					E v e n t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000				e_½Ã°èÀÌº¥Æ®.scp
+//  (C) Sonnori 2000				e_ì‹œê³„ì´ë²¤íŠ¸.scp
 //
-//	æğúìman: agneau			last EventMode: 2001.05.11
+//	ç†±è¡€man: agneau			last EventMode: 2001.05.11
 //  --------------------------------------------------
 
 Init()
 {
-	if($b_±¥Á¾½Ã°è·£´ı == 0)
+	if($b_ê´˜ì¢…ì‹œê³„ëœë¤ == 0)
 	{
-		$b_±¥Á¾½Ã°è·£´ı = 1;
-		$standard_min = Random(60);			// ±âÁØ ºĞ
-		$standard_hour = Random(12);		// ±âÁØ ½Ã°¢		
+		$b_ê´˜ì¢…ì‹œê³„ëœë¤ = 1;
+		$standard_min = Random(60);			// ê¸°ì¤€ ë¶„
+		$standard_hour = Random(12);		// ê¸°ì¤€ ì‹œê°		
 		Random_time();
 	}
 	
@@ -26,141 +26,141 @@ Init()
 	SetObjValue("minute", $standard_min);
 	SetObjValue("Step", 0);	
 	
-	SendMessage("", "º»È¸Àü", "spit2 " + GetObjValue("min_angle") + " 2");	
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "info " + $G_File);
+	SendMessage("", "ë³¸íšŒì „", "spit2 " + GetObjValue("min_angle") + " 2");	
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "info " + $G_File);
 }
 
 Random_time()
 {
 	for($flag = FALSE; $flag == FALSE;)
 	{		
-		$È­½Ç_hour = Random(12);
-		if(($È­½Ç_hour - $standard_hour - 3) % 12 != 0)		
+		$í™”ì‹¤_hour = Random(12);
+		if(($í™”ì‹¤_hour - $standard_hour - 3) % 12 != 0)		
 			$flag = TRUE;					
 	}
 
 	for($flag = FALSE; $flag == FALSE;)
 	{				
-		$ÄÄÇ»ÅÍµ¿È£È¸_hour = Random(12);
-		if(($ÄÄÇ»ÅÍµ¿È£È¸_hour - $standard_hour - 8) % 12 != 0)		
+		$ì»´í“¨í„°ë™í˜¸íšŒ_hour = Random(12);
+		if(($ì»´í“¨í„°ë™í˜¸íšŒ_hour - $standard_hour - 8) % 12 != 0)		
 			$flag = TRUE;					
 	}
 
 	for($flag = FALSE; $flag == FALSE;)
 	{		
-		$¿ÀÄÃÆ®µ¿È£È¸_hour = Random(12);
-		if(($¿ÀÄÃÆ®µ¿È£È¸_hour - $standard_hour + 3) % 12 != 0)		
+		$ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_hour = Random(12);
+		if(($ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_hour - $standard_hour + 3) % 12 != 0)		
 			$flag = TRUE;					
 	}
 }
 
-InitÁö±¸°úÇĞ½Ç()
+Initì§€êµ¬ê³¼í•™ì‹¤()
 {
 	Init();
 	$hour = 30.0 * $standard_hour + 0.5 * $standard_min;
 	SetObjValue("hour",$standard_hour);	
 	SetObjValue("hour_angle", $hour);	
-	SetObjValue("clock", "$Áö±¸°úÇĞ½Ç_clock");
+	SetObjValue("clock", "$ì§€êµ¬ê³¼í•™ì‹¤_clock");
 	
-	SendMessage("", "º»È¸Àü", "spit1 " + GetObjValue("hour_angle") + " 2");		
+	SendMessage("", "ë³¸íšŒì „", "spit1 " + GetObjValue("hour_angle") + " 2");		
 }
 
-InitÈ­½Ç()
+Inití™”ì‹¤()
 {
 	Init();
-	$hour = 30.0 * $È­½Ç_hour + 0.5 * $standard_min;
-	SetObjValue("hour",$È­½Ç_hour);	
+	$hour = 30.0 * $í™”ì‹¤_hour + 0.5 * $standard_min;
+	SetObjValue("hour",$í™”ì‹¤_hour);	
 	SetObjValue("hour_angle", $hour);
 	SetObjValue("correct_hour", $standard_hour + 3);
-	SetObjValue("clock", "$È­½Ç_clock");
+	SetObjValue("clock", "$í™”ì‹¤_clock");
 
-	SendMessage("", "º»È¸Àü", "spit1 " + GetObjValue("hour_angle") + " 2");	
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "right " + $G_File + ".right");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "left " + $G_File + ".left");
+	SendMessage("", "ë³¸íšŒì „", "spit1 " + GetObjValue("hour_angle") + " 2");	
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "right " + $G_File + ".right");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "left " + $G_File + ".left");
 
-	$È­½Ç_clock = OFF;
+	$í™”ì‹¤_clock = OFF;
 }
 
-InitÄÄÇ»ÅÍµ¿È£È¸()
+Initì»´í“¨í„°ë™í˜¸íšŒ()
 {
 	Init();
-	$hour = 30.0 * $ÄÄÇ»ÅÍµ¿È£È¸_hour + 0.5 * $standard_min;
-	SetObjValue("hour",$ÄÄÇ»ÅÍµ¿È£È¸_hour);
+	$hour = 30.0 * $ì»´í“¨í„°ë™í˜¸íšŒ_hour + 0.5 * $standard_min;
+	SetObjValue("hour",$ì»´í“¨í„°ë™í˜¸íšŒ_hour);
 	SetObjValue("hour_angle", $hour);
 	SetObjValue("correct_hour", $standard_hour + 8);
-	SetObjValue("clock", "$ÄÄÇ»ÅÍµ¿È£È¸_clock");
+	SetObjValue("clock", "$ì»´í“¨í„°ë™í˜¸íšŒ_clock");
 
-	SendMessage("", "º»È¸Àü", "spit1 " + GetObjValue("hour_angle") + " 2");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "right " + $G_File + ".right");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "left " + $G_File + ".left");
+	SendMessage("", "ë³¸íšŒì „", "spit1 " + GetObjValue("hour_angle") + " 2");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "right " + $G_File + ".right");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "left " + $G_File + ".left");
 
-	$ÄÄÇ»ÅÍµ¿È£È¸_clock = OFF;
+	$ì»´í“¨í„°ë™í˜¸íšŒ_clock = OFF;
 }
 
-Init¿ÀÄÃÆ®µ¿È£È¸()
+Initì˜¤ì»¬íŠ¸ë™í˜¸íšŒ()
 {
 	Init();
-	$hour = 30.0 * $¿ÀÄÃÆ®µ¿È£È¸_hour + 0.5 * $standard_min;
-	SetObjValue("hour",$¿ÀÄÃÆ®µ¿È£È¸_hour);	
+	$hour = 30.0 * $ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_hour + 0.5 * $standard_min;
+	SetObjValue("hour",$ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_hour);	
 	SetObjValue("hour_angle", $hour);
 	SetObjValue("correct_hour", $standard_hour - 3);
-	SetObjValue("clock", "$¿ÀÄÃÆ®µ¿È£È¸_clock");
+	SetObjValue("clock", "$ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_clock");
 	SetObjValue("OpenFlag", 0);
 
-	SendMessage("", "º»È¸Àü", "spit1 " + GetObjValue("hour_angle") + " 2");	
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "right " + $G_File + ".right");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "left " + $G_File + ".left");	
+	SendMessage("", "ë³¸íšŒì „", "spit1 " + GetObjValue("hour_angle") + " 2");	
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "right " + $G_File + ".right");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "left " + $G_File + ".left");	
 
-	$¿ÀÄÃÆ®µ¿È£È¸_clock = OFF;
+	$ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_clock = OFF;
 }
 
 pick()
 {
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
-		return "ÀÚµ¿ÈÄÁø";
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
+		return "ìë™í›„ì§„";
 
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 
 click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));		
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));		
 		return;
 	}
 
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
 	{
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "Á¶ÀÛºÒ°¡.wav");
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s12"));
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì¡°ì‘ë¶ˆê°€.wav");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s12"));
 		return;
 	}
 
 	if(GetObjValue("Step") == 0)
 	{
-		if(GetObjValue("clock") == "$Áö±¸°úÇĞ½Ç_clock")
-			SetTimer(300, "e_ÇÚµåÆù¸Ş½ÃÁö._½Å°ü½Ã°èÀÌº¥Æ®");
+		if(GetObjValue("clock") == "$ì§€êµ¬ê³¼í•™ì‹¤_clock")
+			SetTimer(300, "e_í•¸ë“œí°ë©”ì‹œì§€._ì‹ ê´€ì‹œê³„ì´ë²¤íŠ¸");
 		SetObjValue("Step", 1);
 	}
 
-//	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-//	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");	
-//	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("" + GetObjValue("clock")));
-// doocubÀÌ °íÃÆÀ½
+//	SendMessage("ìë§‰", "í™œì„±í™”", "");
+//	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");	
+//	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("" + GetObjValue("clock")));
+// doocubì´ ê³ ì³¤ìŒ
 
-	RunScript("", "english_conv.e_½Ã°èÀÌº¥Æ®");
+	RunScript("", "english_conv.e_ì‹œê³„ì´ë²¤íŠ¸");
 	
-//	SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3,The clock reads " + GetObjValue("hour") + " hours and " + GetObjValue("minute") + " minutes.");
+//	SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3,The clock reads " + GetObjValue("hour") + " hours and " + GetObjValue("minute") + " minutes.");
 //	SetTimer(3,"end");
 }
 
 door.pick()
 {
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 door.click()
@@ -168,12 +168,12 @@ door.click()
 	switch(GetObjValue("OpenFlag"))
 	{
 		case 0:
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¿­±â");
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì—´ê¸°");
 			SetObjValue("OpenFlag", 1);
 			break;
 
 		case 1:
-			SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "´İ±â");
+			SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë‹«ê¸°");
 			SetObjValue("OpenFlag", 0);
 			break;
 	}
@@ -182,41 +182,41 @@ door.click()
 right.pick()
 {
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
-		return "ÀÚµ¿ÈÄÁø";
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
+		return "ìë™í›„ì§„";
 
 	if(GetObjValue("Step") <= 1)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "¿À¸¥ÂÊÈ¸Àü";
+	return "ì˜¤ë¥¸ìª½íšŒì „";
 }
 
 right.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));		
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));		
 		return;
 	}
 
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
 	{
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "Á¶ÀÛºÒ°¡.wav");
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s12"));
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì¡°ì‘ë¶ˆê°€.wav");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s12"));
 		return;
 	}
 
 	if(GetObjValue("Step") == 0)
 	{
-//		SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-//		SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");	
-//		SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("" + GetObjValue("clock")));
+//		SendMessage("ìë§‰", "í™œì„±í™”", "");
+//		SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");	
+//		SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("" + GetObjValue("clock")));
 
-//		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3,The clock reads " + GetObjValue("hour") + " hours and " + GetObjValue("minute") + " minutes.");		
+//		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3,The clock reads " + GetObjValue("hour") + " hours and " + GetObjValue("minute") + " minutes.");		
 		
-		RunScript("", "english_conv.e_½Ã°èÀÌº¥Æ®");
+		RunScript("", "english_conv.e_ì‹œê³„ì´ë²¤íŠ¸");
 
 		SetObjValue("Step", 1);
 //		SetTimer(3,"end");
@@ -225,7 +225,7 @@ right.click()
 
 	if(GetObjValue("Step") == 1)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s13"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s13"));
 		SetObjValue("Step", 2);
 		return;
 	}
@@ -237,8 +237,8 @@ right.click()
 		SetObjValue("hour", 0);
 		SetObjValue("hour_angle", 0.5 * $standard_min);
 	}
-	SendMessage("", "º»È¸Àü", "spit1 " + GetObjValue("hour_angle") + " 2");
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/½Ã°è¹Ù´Ã.wav");
+	SendMessage("", "ë³¸íšŒì „", "spit1 " + GetObjValue("hour_angle") + " 2");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì‹œê³„ë°”ëŠ˜.wav");
 
 	Check_Hour();
 }
@@ -246,41 +246,41 @@ right.click()
 left.pick()
 {
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
-		return "ÀÚµ¿ÈÄÁø";
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
+		return "ìë™í›„ì§„";
 
 	if(GetObjValue("Step") <= 1)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "¿ŞÂÊÈ¸Àü";
+	return "ì™¼ìª½íšŒì „";
 }
 
 left.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));		
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));		
 		return;
 	}
 
-	if($¼öÀ§ÃßÀû¸ğµå == ON)
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == ON)
 	{
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "Á¶ÀÛºÒ°¡.wav");
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("s12"));
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì¡°ì‘ë¶ˆê°€.wav");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("s12"));
 		return;
 	}
 
 	if(GetObjValue("Step") == 0)
 	{
-//		SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-//		SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");	
-//		SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("" + GetObjValue("clock")));
+//		SendMessage("ìë§‰", "í™œì„±í™”", "");
+//		SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");	
+//		SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("" + GetObjValue("clock")));
 
-//		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3,The clock reads " + GetObjValue("hour") + " hours and " + GetObjValue("minute") + " minutes.");
+//		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3,The clock reads " + GetObjValue("hour") + " hours and " + GetObjValue("minute") + " minutes.");
 		
-		RunScript("", "english_conv.e_½Ã°èÀÌº¥Æ®");
+		RunScript("", "english_conv.e_ì‹œê³„ì´ë²¤íŠ¸");
 
 		SetObjValue("Step", 1);
 //		SetTimer(3,"end");		
@@ -289,7 +289,7 @@ left.click()
 
 	if(GetObjValue("Step") == 1)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s13"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s13"));
 		SetObjValue("Step", 2);
 		return;
 	}
@@ -301,8 +301,8 @@ left.click()
 		SetObjValue("hour", 11);
 		SetObjValue("hour_angle", 0.5 * $standard_min - 30.0);
 	}
-	SendMessage("", "º»È¸Àü", "spit1 " + GetObjValue("hour_angle") + " 2");
-	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/½Ã°è¹Ù´Ã.wav");
+	SendMessage("", "ë³¸íšŒì „", "spit1 " + GetObjValue("hour_angle") + " 2");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ì‹œê³„ë°”ëŠ˜.wav");
 
 	Check_Hour();
 }
@@ -315,29 +315,29 @@ Check_Hour()
 	else
 		SetValue(GetObjValue("clock"), OFF);	
 
-	if($È­½Ç_clock == ON && $ÄÄÇ»ÅÍµ¿È£È¸_clock == ON && $¿ÀÄÃÆ®µ¿È£È¸_clock == ON && $½Å°ü_¼¼È¯_½Ã°èÀÌº¥Æ® == FALSE)	
+	if($í™”ì‹¤_clock == ON && $ì»´í“¨í„°ë™í˜¸íšŒ_clock == ON && $ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ_clock == ON && $ì‹ ê´€_ì„¸í™˜_ì‹œê³„ì´ë²¤íŠ¸ == FALSE)	
 	{
-		$½Å°ü_¼¼È¯_½Ã°èÀÌº¥Æ® = TRUE;
-		show_´Ù¿ìÂ¡();	
-		if($¼öÀ§ÃßÀû¸ğµå == OFF)
-			SendMessage("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§.Disable");
+		$ì‹ ê´€_ì„¸í™˜_ì‹œê³„ì´ë²¤íŠ¸ = TRUE;
+		show_ë‹¤ìš°ì§•();	
+		if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == OFF)
+			SendMessage("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„.Disable");
 	}
 }
 
-show_´Ù¿ìÂ¡()
+show_ë‹¤ìš°ì§•()
 {
-	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "on");	
-	SendMessage("ÀÚ¸·", "È°¼ºÈ­", "");
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "ÄÑ±â");
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸±â", "" + FindCamera("´Ù¿ìÂ¡ÀÌº¥Æ®"));		
+	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "on");	
+	SendMessage("ìë§‰", "í™œì„±í™”", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ì¼œê¸°");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ê¸°", "" + FindCamera("ë‹¤ìš°ì§•ì´ë²¤íŠ¸"));		
 	
-	if(TakeObjValue("½ºÀ§Ä¡_¿ÀÄÃÆ®µ¿È£È¸", "TurnOnFlag") == OFF)
+	if(TakeObjValue("ìŠ¤ìœ„ì¹˜_ì˜¤ì»¬íŠ¸ë™í˜¸íšŒ", "TurnOnFlag") == OFF)
 	{
-		LoadObject("WObjDyLight", "´Ù¿ìÂ¡ÀÌº¥Æ®Á¶¸í", "*pos " + FindPoint("´Ù¿ìÂ¡ÀÌº¥Æ®") + " *diffuse ffff55 *intensity 150");
-		SendMessage("´Ù¿ìÂ¡ÀÌº¥Æ®Á¶¸í", "ÄÑ±â", "");
+		LoadObject("WObjDyLight", "ë‹¤ìš°ì§•ì´ë²¤íŠ¸ì¡°ëª…", "*pos " + FindPoint("ë‹¤ìš°ì§•ì´ë²¤íŠ¸") + " *diffuse ffff55 *intensity 150");
+		SendMessage("ë‹¤ìš°ì§•ì´ë²¤íŠ¸ì¡°ëª…", "ì¼œê¸°", "");
 	}
 
-	ChangeObjValue("L½ºÆ½Ä³ºñ³İ", "Lock", UNLOCK);
+	ChangeObjValue("LìŠ¤í‹±ìºë¹„ë„·", "Lock", UNLOCK);
 	SetTimer(1, 2, 2,"shake");
 	SetTImer(7, "opendoor");
 	SetTimer(10, "end");
@@ -345,22 +345,22 @@ show_´Ù¿ìÂ¡()
 
 shake()
 {	
-	SendMessage("L½ºÆ½Ä³ºñ³İ", "¾Ö´Ï¸ŞÀÌ¼Ç", "Èçµé¸®±â");
+	SendMessage("LìŠ¤í‹±ìºë¹„ë„·", "ì• ë‹ˆë©”ì´ì…˜", "í”ë“¤ë¦¬ê¸°");
 }
 
 opendoor()
 {
-	SendMessage("L½ºÆ½Ä³ºñ³İ", "¾Ö´Ï¸ŞÀÌ¼Ç", "¿­±â");
+	SendMessage("LìŠ¤í‹±ìºë¹„ë„·", "ì• ë‹ˆë©”ì´ì…˜", "ì—´ê¸°");
 }
 
 end()
 {	
-	DeleteObject("´Ù¿ìÂ¡ÀÌº¥Æ®Á¶¸í");
-	SendMessage("Ä«¸Ş¶ó", "ÃÄ´Ùº¸Áö¸»±â", "");
-	SendMessage("ÀÚ¸·", "¿ÍÀÌµå¸ğµå", "²ô±â");
-	SendMessage("ÀÚ¸·", "ºñÈ°¼º", "");
-	SendMessage("À¯Àú", "Ä«¸Ş¶ó3ÀÎÄªºä", "off");	
+	DeleteObject("ë‹¤ìš°ì§•ì´ë²¤íŠ¸ì¡°ëª…");
+	SendMessage("ì¹´ë©”ë¼", "ì³ë‹¤ë³´ì§€ë§ê¸°", "");
+	SendMessage("ìë§‰", "ì™€ì´ë“œëª¨ë“œ", "ë„ê¸°");
+	SendMessage("ìë§‰", "ë¹„í™œì„±", "");
+	SendMessage("ìœ ì €", "ì¹´ë©”ë¼3ì¸ì¹­ë·°", "off");	
 
-	if($¼öÀ§ÃßÀû¸ğµå == OFF)
-		RunScript("Á¤Âû¿ë¼öÀ§", "Ä³¸¯ÅÍ_¼öÀ§._Á¤Áö");
+	if($ìˆ˜ìœ„ì¶”ì ëª¨ë“œ == OFF)
+		RunScript("ì •ì°°ìš©ìˆ˜ìœ„", "ìºë¦­í„°_ìˆ˜ìœ„._ì •ì§€");
 }

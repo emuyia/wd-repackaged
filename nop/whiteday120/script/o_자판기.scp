@@ -7,129 +7,129 @@
 //				
 //					O b j e c t S c r i p t F i l e 
 //
-//  (C) Sonnori 2000					ÀÚÆÇ±â.scp
+//  (C) Sonnori 2000					ìíŒê¸°.scp
 //
-//	æğúìman: agneau			last update: 2001.05.03
+//	ç†±è¡€man: agneau			last update: 2001.05.03
 //  --------------------------------------------------
 
 // *lum1 1-lamp 255 0 0 0 0 0 *lumsize 5 *lumdis 0 *lum2 2-lamp 255 0 0 0 0 0 *lumsize 5 *lumdis 0 *lum3 3-lamp 255 0 0 0 0 0 *lumsize 5 *lumdis 0 *lum4 4-lamp 255 0 0 0 0 0 *lumsize 5 *lumdis 0 *lum5 5-lamp 255 0 0 0 0 0 *lumsize 5 *lumdis 0 *lum6 6-lamp 255 0 0 0 0 0 *lumsize 5 *lumdis 0
 
 Init()
 {	
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "slot " + $G_File + ".slot");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "change " + $G_File + ".change");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "outlet " + $G_File + ".outlet");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "slot " + $G_File + ".slot");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "change " + $G_File + ".change");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "outlet " + $G_File + ".outlet");
 
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyA null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyB null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyC null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyA null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyB null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyC null");
 
 	SetObjValue("can", FALSE);
 	SetObjValue("coin", 0);
 	SetObjValue("OpenFlag", 0);
 	SetObjValue("motion", OFF);
 
-	for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+	for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 	{
-		SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "button" + $i + " " + $G_File + ".button" + $i);	
+		SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "button" + $i + " " + $G_File + ".button" + $i);	
 		SendMessage("", "TurnGlow", "hide " + $i);	
-		SendMessage("", "ÆäÀÌµå", $i + "-lamp 0 0 0");
+		SendMessage("", "í˜ì´ë“œ", $i + "-lamp 0 0 0");
 	}	
 	
-	SendMessage("", "ÆäÀÌµå", "coin 0 0 0");
+	SendMessage("", "í˜ì´ë“œ", "coin 0 0 0");
 }
 
-InitÄµÄ¿ÇÇ()
+Initìº”ì»¤í”¼()
 {	
-	SetObjValue("item", "ÄµÄ¿ÇÇ");	
-	SetObjValue("¹öÆ°°³¼ö", 6);		
+	SetObjValue("item", "ìº”ì»¤í”¼");	
+	SetObjValue("ë²„íŠ¼ê°œìˆ˜", 6);		
 	Init();			
-	SendMessage("", "ÆäÀÌµå", "can 0 0 0");
+	SendMessage("", "í˜ì´ë“œ", "can 0 0 0");
 }
 
-Initµµ½Ã¶ô()
+Initë„ì‹œë½()
 {	
-	SetObjValue("item", "µµ½Ã¶ô");	
-	SetObjValue("¹öÆ°°³¼ö", 4);
+	SetObjValue("item", "ë„ì‹œë½");	
+	SetObjValue("ë²„íŠ¼ê°œìˆ˜", 4);
 	Init();	
-	SendMessage("", "ÆäÀÌµå", "food 0 0 0");
+	SendMessage("", "í˜ì´ë“œ", "food 0 0 0");
 }
 
-InitÀ½·á¼ö()
+InitìŒë£Œìˆ˜()
 {
 	
-	SetObjValue("item", "ÄáÀÇ´«");	
-	SetObjValue("¹öÆ°°³¼ö", 3);
+	SetObjValue("item", "ì½©ì˜ëˆˆ");	
+	SetObjValue("ë²„íŠ¼ê°œìˆ˜", 3);
 	Init();	
-	SendMessage("", "ÆäÀÌµå", "soy 0 0 0");
+	SendMessage("", "í˜ì´ë“œ", "soy 0 0 0");
 }
 
-InitÆĞ½º¸Ç()
+InitíŒ¨ìŠ¤ë§¨()
 {	
-	SetObjValue("item", "µµ½Ã¶ô");	
-	SetObjValue("¹öÆ°°³¼ö", 4);
+	SetObjValue("item", "ë„ì‹œë½");	
+	SetObjValue("ë²„íŠ¼ê°œìˆ˜", 4);
 	Init();		
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "door " + $G_File + ".door");
-	SendMessage("", "ÆäÀÌµå", "food 0 0 0");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "door " + $G_File + ".door");
+	SendMessage("", "í˜ì´ë“œ", "food 0 0 0");
 }
 
 button1.pick()
 {
-	if(GetObjValue("MotionName") == "1¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "1ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 button1.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "1¹ø´©¸§");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "1ë²ˆëˆ„ë¦„");
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		RunScript("", "english_conv.o_ÀÚÆÇ±â_1");
+		RunScript("", "english_conv.o_ìíŒê¸°_1");
 		return;
 	}
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
+		case "ìº”ì»¤í”¼":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "ÄáÀÇ´«":
+		case "ì½©ì˜ëˆˆ":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "µµ½Ã¶ô":
+		case "ë„ì‹œë½":
 			SetObjValue("coin", GetObjValue("coin") - 2);			
 			break;
 	}
 		
 	SetObjValue("can", TRUE);
 	SetObjValue("motion", ON);
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "1¹ø´©¸§");	
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "1ë²ˆëˆ„ë¦„");	
 	SetTimer(1, "can_out");	
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+		for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 			SendMessage("", "TurnGlow", "hide " + $i);	
 	}
 }
@@ -138,20 +138,20 @@ can_out()
 {
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
-			SendMessage("", "ÆäÀÌµå", "can 0 1 1");
+		case "ìº”ì»¤í”¼":
+			SendMessage("", "í˜ì´ë“œ", "can 0 1 1");
 			break;
 
-		case "ÄáÀÇ´«":
-			SendMessage("", "ÆäÀÌµå", "soy 0 1 1");
+		case "ì½©ì˜ëˆˆ":
+			SendMessage("", "í˜ì´ë“œ", "soy 0 1 1");
 			break;
 
-		case "µµ½Ã¶ô":
-			SendMessage("", "ÆäÀÌµå", "food 0 1 1");
+		case "ë„ì‹œë½":
+			SendMessage("", "í˜ì´ë“œ", "food 0 1 1");
 			break;
 	}
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "Äµ¶³¾îÁö±â");
-	SendMessage("", "½Ã²ô·¯¿ö", "1");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ìº”ë–¨ì–´ì§€ê¸°");
+	SendMessage("", "ì‹œë„ëŸ¬ì›Œ", "1");
 	SetTimer(0.5, "Fall_End");
 }
 
@@ -162,451 +162,451 @@ Fall_End()
 
 button2.pick()
 {
-	if(GetObjValue("MotionName") == "2¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "2ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 button2.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "2¹ø´©¸§");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "2ë²ˆëˆ„ë¦„");
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		RunScript("", "english_conv.o_ÀÚÆÇ±â_1");
+		RunScript("", "english_conv.o_ìíŒê¸°_1");
 		return;
 	}
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
+		case "ìº”ì»¤í”¼":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "ÄáÀÇ´«":
+		case "ì½©ì˜ëˆˆ":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "µµ½Ã¶ô":
+		case "ë„ì‹œë½":
 			SetObjValue("coin", GetObjValue("coin") - 2);			
 			break;
 	}
 		
 	SetObjValue("can", TRUE);
 	SetObjValue("motion", ON);
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "2¹ø´©¸§");	
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "2ë²ˆëˆ„ë¦„");	
 	SetTimer(1,"can_out");
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+		for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 			SendMessage("", "TurnGlow", "hide " + $i);	
 	}
 }
 
 button3.pick()
 {
-	if(GetObjValue("MotionName") == "3¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "3ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 button3.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "3¹ø´©¸§");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "3ë²ˆëˆ„ë¦„");
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		RunScript("", "english_conv.o_ÀÚÆÇ±â_1");
+		RunScript("", "english_conv.o_ìíŒê¸°_1");
 		return;
 	}
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
+		case "ìº”ì»¤í”¼":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "ÄáÀÇ´«":
+		case "ì½©ì˜ëˆˆ":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "µµ½Ã¶ô":
+		case "ë„ì‹œë½":
 			SetObjValue("coin", GetObjValue("coin") - 2);			
 			break;
 	}
 		
 	SetObjValue("can", TRUE);
 	SetObjValue("motion", ON);
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "3¹ø´©¸§");	
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "3ë²ˆëˆ„ë¦„");	
 	SetTimer(1,"can_out");
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+		for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 			SendMessage("", "TurnGlow", "hide " + $i);	
 	}
 }
 
 button4.pick()
 {	
-	if(GetObjValue("MotionName") == "4¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "4ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 button4.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "4¹ø´©¸§");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "4ë²ˆëˆ„ë¦„");
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		RunScript("", "english_conv.o_ÀÚÆÇ±â_1");
+		RunScript("", "english_conv.o_ìíŒê¸°_1");
 		return;
 	}
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
+		case "ìº”ì»¤í”¼":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "ÄáÀÇ´«":
+		case "ì½©ì˜ëˆˆ":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "µµ½Ã¶ô":
+		case "ë„ì‹œë½":
 			SetObjValue("coin", GetObjValue("coin") - 2);			
 			break;
 	}
 		
 	SetObjValue("can", TRUE);
 	SetObjValue("motion", ON);
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "4¹ø´©¸§");	
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "4ë²ˆëˆ„ë¦„");	
 	SetTimer(1,"can_out");
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+		for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 			SendMessage("", "TurnGlow", "hide " + $i);	
 	}
 }
 
 button5.pick()
 {
-	if(GetObjValue("MotionName") == "5¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "5ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 button5.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "5¹ø´©¸§");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "5ë²ˆëˆ„ë¦„");
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		RunScript("", "english_conv.o_ÀÚÆÇ±â_1");
+		RunScript("", "english_conv.o_ìíŒê¸°_1");
 		return;
 	}
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
+		case "ìº”ì»¤í”¼":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "ÄáÀÇ´«":
+		case "ì½©ì˜ëˆˆ":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "µµ½Ã¶ô":
+		case "ë„ì‹œë½":
 			SetObjValue("coin", GetObjValue("coin") - 2);			
 			break;
 	}
 		
 	SetObjValue("can", TRUE);
 	SetObjValue("motion", ON);
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "5¹ø´©¸§");	
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "5ë²ˆëˆ„ë¦„");	
 	SetTimer(1,"can_out");
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+		for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 			SendMessage("", "TurnGlow", "hide " + $i);	
 	}
 }
 
 button6.pick()
 {
-	if(GetObjValue("MotionName") == "6¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "6ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 button6.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "6¹ø´©¸§");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "6ë²ˆëˆ„ë¦„");
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		if(GetObjValue("item") == "ÄµÄ¿ÇÇ")
-			SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", "¹èÃâ±¸¿¡ " + GetObjValue("item") + "°¡ ³²¾ÆÀÖ´Ù.");
+		if(GetObjValue("item") == "ìº”ì»¤í”¼")
+			SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", "ë°°ì¶œêµ¬ì— " + GetObjValue("item") + "ê°€ ë‚¨ì•„ìˆë‹¤.");
 		else
-			SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", "¹èÃâ±¸¿¡ " + GetObjValue("item") + "ÀÌ ³²¾ÆÀÖ´Ù.");
+			SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", "ë°°ì¶œêµ¬ì— " + GetObjValue("item") + "ì´ ë‚¨ì•„ìˆë‹¤.");
 		return;
 	}
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ":
+		case "ìº”ì»¤í”¼":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "ÄáÀÇ´«":
+		case "ì½©ì˜ëˆˆ":
 			SetObjValue("coin", GetObjValue("coin") - 1);			
 			break;
 
-		case "µµ½Ã¶ô":
+		case "ë„ì‹œë½":
 			SetObjValue("coin", GetObjValue("coin") - 2);			
 			break;
 	}
 		
 	SetObjValue("can", TRUE);
 	SetObjValue("motion", ON);
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "6¹ø´©¸§");	
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "6ë²ˆëˆ„ë¦„");	
 	SetTimer(1,"can_out");
 
-	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "µµ½Ã¶ô"))
+	if(GetObjValue("coin") == 0 || (GetObjValue("coin") == 1 && GetObjValue("item") == "ë„ì‹œë½"))
 	{
-		for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+		for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 			SendMessage("", "TurnGlow", "hide " + $i);	
 	}
 }
 
 door.pick()
 {
-	if($G_UserItem == "ÀÚÆÇ±â¿­¼è")
-		return "i¿­¼è9";			
+	if($G_UserItem == "ìíŒê¸°ì—´ì‡ ")
+		return "iì—´ì‡ 9";			
 
-	if($¹®_ÆĞ½º¸ÇÀÚÆÇ±â == LOCK || $b_³ë¸®±º == 1)
+	if($ë¬¸_íŒ¨ìŠ¤ë§¨ìíŒê¸° == LOCK || $b_ë…¸ë¦¬êµ° == 1)
 		return "";
 
-	if(GetObjValue("MotionName") == "¿­±â" || GetObjValue("MotionName") == "´İ±â" || GetObjValue("motion") == 1);
+	if(GetObjValue("MotionName") == "ì—´ê¸°" || GetObjValue("MotionName") == "ë‹«ê¸°" || GetObjValue("motion") == 1);
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return;
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";	
+		return "ë³´ê¸°";	
 
-	if($¹®_ÆĞ½º¸ÇÀÚÆÇ±â == UNLOCK)
-		return "Àâ±â";	
+	if($ë¬¸_íŒ¨ìŠ¤ë§¨ìíŒê¸° == UNLOCK)
+		return "ì¡ê¸°";	
 }
 
 door.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if($¹®_ÆĞ½º¸ÇÀÚÆÇ±â == LOCK && $G_UserItem == "ÀÚÆÇ±â¿­¼è")
+	if($ë¬¸_íŒ¨ìŠ¤ë§¨ìíŒê¸° == LOCK && $G_UserItem == "ìíŒê¸°ì—´ì‡ ")
 	{		
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s101"));	
-		SendMessage("À¯Àú", "Æó±â", "@ÀÚÆÇ±â¿­¼è");
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "½Å°ü_¾ÈÂÊ¿­±â.wav");
-		$¹®_ÆĞ½º¸ÇÀÚÆÇ±â = UNLOCK;
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s101"));	
+		SendMessage("ìœ ì €", "íê¸°", "@ìíŒê¸°ì—´ì‡ ");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ì‹ ê´€_ì•ˆìª½ì—´ê¸°.wav");
+		$ë¬¸_íŒ¨ìŠ¤ë§¨ìíŒê¸° = UNLOCK;
 		return;		
 	}
 	
 	if(GetObjValue("can") == FALSE)
-		SendMessage("", "ÆäÀÌµå", "food 0 0 0");	
+		SendMessage("", "í˜ì´ë“œ", "food 0 0 0");	
 
 	if(GetObjValue("OpenFlag") == 0)
 	{		
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¿­±â 0.5");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ì—´ê¸° 0.5");
 		SetObjValue("OpenFlag", 1);
-		if($b_³ë¸®±º == 0)					
+		if($b_ë…¸ë¦¬êµ° == 0)					
 		{
-			$b_³ë¸®±º = 1;			
-			SetTimer(1, "³ë¸®±º.appear *obj ³ë¸®±º");
+			$b_ë…¸ë¦¬êµ° = 1;			
+			SetTimer(1, "ë…¸ë¦¬êµ°.appear *obj ë…¸ë¦¬êµ°");
 		}
 		return;
 	}
 
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "´İ±â 0.5");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë‹«ê¸° 0.5");
 	SetObjValue("OpenFlag", 0);
 }
 
 slot.pick()
 {	
-	if(GetObjValue("MotionName") == "¹İÈ¯" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
+	if(GetObjValue("MotionName") == "ë°˜í™˜" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == 1)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	if($G_UserItem == "µ¿Àü")
-		return "iµ¿Àü";	
+	if($G_UserItem == "ë™ì „")
+		return "ië™ì „";	
 		
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 
 slot.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if($G_UserItem == "µ¿Àü")
+	if($G_UserItem == "ë™ì „")
 	{
 		SetObjValue("coin", GetObjValue("coin") + 1);
-		SendMessage("", "ÆäÀÌµå", "coin 0 1 1");
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "µ¿ÀüÅõÀÔ");
-		SendMessage("À¯Àú", "Æó±â", "@µ¿Àü");		
+		SendMessage("", "í˜ì´ë“œ", "coin 0 1 1");
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë™ì „íˆ¬ì…");
+		SendMessage("ìœ ì €", "íê¸°", "@ë™ì „");		
 
-	if(GetObjValue("item") == "µµ½Ã¶ô" && GetObjValue("coin") == 1)
+	if(GetObjValue("item") == "ë„ì‹œë½" && GetObjValue("coin") == 1)
 		return;
 
-	for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+	for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 		SendMessage("", "TurnGlow", "on " + $i);	
 	}
 	else	
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s102"));	
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s102"));	
 }
 
 change.pick()
 {	
-	if(GetObjValue("MotionName") == "¹İÈ¯" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == ON)
+	if(GetObjValue("MotionName") == "ë°˜í™˜" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…" || GetObjValue("OpenFlag") == 1 || GetObjValue("motion") == ON)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 change.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
 	if(GetObjValue("coin") == 0)
 	{		
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "ºó¹İÈ¯");	
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë¹ˆë°˜í™˜");	
 		return;
 	}
 
 	if(GetObjValue("coin") == 1)	
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü");			
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „");			
 	else	
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));						
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));						
 
-	RunScript("", "english_conv.o_ÀÚÆÇ±â_2");
+	RunScript("", "english_conv.o_ìíŒê¸°_2");
 
 	SetObjValue("coin", 0);
 
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¹İÈ¯");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë°˜í™˜");
 
-	for($i = 1; $i < GetObjValue("¹öÆ°°³¼ö") + 1; $i++)
+	for($i = 1; $i < GetObjValue("ë²„íŠ¼ê°œìˆ˜") + 1; $i++)
 		SendMessage("", "TurnGlow", "hide " + $i);	
 }
 
@@ -614,43 +614,43 @@ outlet.pick()
 {
 	if(GetObjValue("motion") == ON)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
 	if(GetObjValue("can") == TRUE)	
-		return "Àâ±â";
+		return "ì¡ê¸°";
 		
-	return "º¸±â";	
+	return "ë³´ê¸°";	
 }
 
 outlet.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
 	if(GetObjValue("can") == TRUE)
 	{
-		SendMessage("À¯Àú", "È¹µæ", "" + GetObjValue("item"));		
+		SendMessage("ìœ ì €", "íšë“", "" + GetObjValue("item"));		
 		SetObjValue("can", FALSE);			
 		switch(GetObjValue("item"))
 		{
-			case "ÄµÄ¿ÇÇ" :
-				SendMessage("", "ÆäÀÌµå", "can 1 1 0");
+			case "ìº”ì»¤í”¼" :
+				SendMessage("", "í˜ì´ë“œ", "can 1 1 0");
 				break;
 
-			case "ÄáÀÇ´«" :
-				SendMessage("", "ÆäÀÌµå", "soy 1 1 0");
+			case "ì½©ì˜ëˆˆ" :
+				SendMessage("", "í˜ì´ë“œ", "soy 1 1 0");
 				break;
 
-			case "µµ½Ã¶ô" :
-				SendMessage("", "ÆäÀÌµå", "food 1 1 0");
+			case "ë„ì‹œë½" :
+				SendMessage("", "í˜ì´ë“œ", "food 1 1 0");
 				break;
 		}
 		return;
@@ -658,16 +658,16 @@ outlet.click()
 
 	switch(GetObjValue("item"))
 	{
-		case "ÄµÄ¿ÇÇ" :
-			SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s103"));
+		case "ìº”ì»¤í”¼" :
+			SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s103"));
 			break;
 
-		case "ÄáÀÇ´«" :
-			SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s104"));
+		case "ì½©ì˜ëˆˆ" :
+			SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s104"));
 			break;
 
-		case "µµ½Ã¶ô" :
-			SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s105"));
+		case "ë„ì‹œë½" :
+			SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s105"));
 			break;
 	}
 	return;
@@ -676,29 +676,29 @@ outlet.click()
 lever.pick()
 {
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	if(GetObjValue("µ¿ÀÛ") == ON)
+	if(GetObjValue("ë™ì‘") == ON)
 		return "";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 lever.click()
 {
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", "¾îµÎ¿ö¼­ Àß º¸ÀÌÁö ¾Ê´Â´Ù.");
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", "ì–´ë‘ì›Œì„œ ì˜ ë³´ì´ì§€ ì•ŠëŠ”ë‹¤.");
 		return;
 	}
 
-	if(GetObjValue("coin") != 0 && GetObjValue("µ¿ÀÛ") == OFF)	
+	if(GetObjValue("coin") != 0 && GetObjValue("ë™ì‘") == OFF)	
 	{
-		SetObjValue("µ¿ÀÛ", ON);
+		SetObjValue("ë™ì‘", ON);
 		start_game();		
 	}
 	
-//	SendMessage("»ç¿îµå", "¿¬ÁÖ", "data/sound/ÀÚÆÇ±âÀÛµ¿.wav");
+//	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "data/sound/ìíŒê¸°ì‘ë™.wav");
 }
 
 start_game()
@@ -708,7 +708,7 @@ start_game()
 
 	if($min % 10 == 0 && $special_costume == FALSE)
 	{
-//		SendMessage("À¯Àú", "È¹µæ", "¼öÀ§ÀÇ»ó");
+//		SendMessage("ìœ ì €", "íšë“", "ìˆ˜ìœ„ì˜ìƒ");
 		$special_costume = TRUE;
 		SetTimer(4,"result");
 		return;
@@ -717,7 +717,7 @@ start_game()
 	if($sec % 30 == 0 && $special_bingo == FALSE)
 	{
 		SetObjValue("coin", GetObjValue("coin") * 5);
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));			
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));			
 
 		$special_bingo = TRUE;
 	}
@@ -727,10 +727,10 @@ start_game()
 		{
 			case 0:
 				SetObjValue("coin", GetObjValue("coin") * 2);
-				SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));
+				SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));
 				break;
 			case 2:
-				SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));
+				SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));
 				break;			
 			case 1:
 			case 3:
@@ -740,61 +740,61 @@ start_game()
 	}
 
 	if(GetObjValue("coin") < 8)
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "µ¿Àü0" + GetObjValue("coin") + ".wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ë™ì „0" + GetObjValue("coin") + ".wav");
 	else if(GetObjValue("coin") < 11)
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "µ¿Àü08.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ë™ì „08.wav");
 	else if(GetObjValue("coin") < 16)
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "µ¿Àü15.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ë™ì „15.wav");
 	else
-		SendMessage("»ç¿îµå", "¿¬ÁÖ", "µ¿Àü20.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼", "ë™ì „20.wav");
 		
 	SetTimer(4,"result");
 }
 
 result()
 {
-	if(TakeObjValue("½½·Ô¸Ó½ÅÀÚÆÇ±â", "coin") == 0)
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("vend03"));
+	if(TakeObjValue("ìŠ¬ë¡¯ë¨¸ì‹ ìíŒê¸°", "coin") == 0)
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("vend03"));
 	else
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·Â", "3," + GetString("vend04") + TakeObjValue("½½·Ô¸Ó½ÅÀÚÆÇ±â", "coin") + GetString("vend05"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥", "3," + GetString("vend04") + TakeObjValue("ìŠ¬ë¡¯ë¨¸ì‹ ìíŒê¸°", "coin") + GetString("vend05"));
 
-	ChangeObjValue("½½·Ô¸Ó½ÅÀÚÆÇ±â", "coin", 0);
-	ChangeObjValue("½½·Ô¸Ó½ÅÀÚÆÇ±â", "µ¿ÀÛ", OFF);
-	$coin_½½·Ô¸Ó½Å = 0;	
+	ChangeObjValue("ìŠ¬ë¡¯ë¨¸ì‹ ìíŒê¸°", "coin", 0);
+	ChangeObjValue("ìŠ¬ë¡¯ë¨¸ì‹ ìíŒê¸°", "ë™ì‘", OFF);
+	$coin_ìŠ¬ë¡¯ë¨¸ì‹  = 0;	
 }
 
 */
 
-////////////////////////////// ·ê·ç¶ö¶ó ºüÂôÄÚ //////////////////////////////
+////////////////////////////// ë£°ë£¨ë„ë¼ ë¹ ì°¡ì½” //////////////////////////////
 
 
 
-_ºüÂôÄÚ.SetUp()
+_ë¹ ì°¡ì½”.SetUp()
 {
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "slot " + $G_File + ".insert");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "change " + $G_File + ".changes");	
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "slot " + $G_File + ".insert");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "change " + $G_File + ".changes");	
 
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyA null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyB null");
-	SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "dummyC null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyA null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyB null");
+	SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "dummyC null");
 	
-	SetObjValue("coin", $coin_½½·Ô¸Ó½Å);
+	SetObjValue("coin", $coin_ìŠ¬ë¡¯ë¨¸ì‹ );
 	SetObjValue("Game", OFF);			// 
-	SetObjValue("MotionName", "¼­ÀÖ±â");
+	SetObjValue("MotionName", "ì„œìˆê¸°");
 
 	for($i = 1; $i < 7; $i++)
 	{
-		SendMessage("", "½ºÅ©¸³Æ®¼³Á¤", "button" + $i + " " + $G_File + ".choice" + $i);	
+		SendMessage("", "ìŠ¤í¬ë¦½íŠ¸ì„¤ì •", "button" + $i + " " + $G_File + ".choice" + $i);	
 		SendMessage("", "TurnGlow", "hide " + $i);	
-		SendMessage("", "ÆäÀÌµå", $i + "-lamp 0 0 0");
-		SendMessage("", "¹ß±¤»ö", $i + " 150 50 50");
+		SendMessage("", "í˜ì´ë“œ", $i + "-lamp 0 0 0");
+		SendMessage("", "ë°œê´‘ìƒ‰", $i + " 150 50 50");
 	}	
 	
-	SendMessage("", "ÆäÀÌµå", "coin 0 0 0");
+	SendMessage("", "í˜ì´ë“œ", "coin 0 0 0");
 
 	if(GetObjValue("coin") > 0)
 	{
-		SendMessage("", "Á¡µîÇÏ±â", "on");		
+		SendMessage("", "ì ë“±í•˜ê¸°", "on");		
 		SetTimer(0, "start_sound");
 	}
 		
@@ -802,361 +802,361 @@ _ºüÂôÄÚ.SetUp()
 
 insert.pick()
 {
-	if(GetObjValue("Game") == ON || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("Game") == ON || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	if($G_UserItem == "µ¿Àü");
-		return "iµ¿Àü";
+	if($G_UserItem == "ë™ì „");
+		return "ië™ì „";
 
-	return "º¸±â";
+	return "ë³´ê¸°";
 }
 
 insert.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}
 
-	if($bet_½½·Ô¸Ó½Å == 10)
+	if($bet_ìŠ¬ë¡¯ë¨¸ì‹  == 10)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s106"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s106"));
 		return;
 	}
 
-	if($G_UserItem != "µ¿Àü")
+	if($G_UserItem != "ë™ì „")
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s102"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s102"));
 		return;
 	}
 
 	if(GetObjValue("coin") == 6)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s107"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s107"));
 		return;
 	}	
 
 	if(GetObjValue("coin") == 0)
 	{
-		SendMessage("", "Á¡µîÇÏ±â", "on");
-		SendMessage("", "½Ã²ô·¯¿ö", "3");
+		SendMessage("", "ì ë“±í•˜ê¸°", "on");
+		SendMessage("", "ì‹œë„ëŸ¬ì›Œ", "3");
 	}
 
-	SendMessage("À¯Àú", "Æó±â", "@µ¿Àü");
+	SendMessage("ìœ ì €", "íê¸°", "@ë™ì „");
 	SetObjValue("coin", GetObjValue("coin") + 1);	
-	SendMessage("", "ÆäÀÌµå", "coin 0 1 1");
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "µ¿ÀüÅõÀÔ");
-	$coin_½½·Ô¸Ó½Å++;
+	SendMessage("", "í˜ì´ë“œ", "coin 0 1 1");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë™ì „íˆ¬ì…");
+	$coin_ìŠ¬ë¡¯ë¨¸ì‹ ++;
 	SetTimer(1, "start_sound");
 }
 
 start_sound()
 {
-	SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " ½½·Ô¸Ó½Å½ÃÀÛ,½½·Ô¸Ó½Å.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ìŠ¬ë¡¯ë¨¸ì‹ ì‹œì‘,ìŠ¬ë¡¯ë¨¸ì‹ .wav");
 }
 
 choice1.pick()
 {
-	if(GetObjValue("MotionName") == "1¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "1ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 choice1.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}		
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "1¹ø´©¸§");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "1ë²ˆëˆ„ë¦„");
 
 	if(GetObjValue("coin") > 0 && GetObjValue("Game") == OFF)
 	{				
 		SetObjValue("Game", ON);
-		SendMessage("", "¹ß±¤", "1 on");
+		SendMessage("", "ë°œê´‘", "1 on");
 		SendMessage("", "GlowFlicker", "1");				
 	}
 }
 
 choice2.pick()
 {
-	if(GetObjValue("MotionName") == "2¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "2ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 choice2.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}		
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "2¹ø´©¸§");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "2ë²ˆëˆ„ë¦„");
 
 	if(GetObjValue("coin") > 0 && GetObjValue("Game") == OFF)
 	{				
 		SetObjValue("Game", ON);
-		SendMessage("", "¹ß±¤", "2 on");
+		SendMessage("", "ë°œê´‘", "2 on");
 		SendMessage("", "GlowFlicker", "2");				
 	}
 }
 
 choice3.pick()
 {
-	if(GetObjValue("MotionName") == "3¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "3ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 choice3.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}	
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "3¹ø´©¸§");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "3ë²ˆëˆ„ë¦„");
 
 	if(GetObjValue("coin") > 0 && GetObjValue("Game") == OFF)
 	{				
 		SetObjValue("Game", ON);
-		SendMessage("", "¹ß±¤", "3 on");
+		SendMessage("", "ë°œê´‘", "3 on");
 		SendMessage("", "GlowFlicker", "3");		
 	}
 }
 
 choice4.pick()
 {
-	if(GetObjValue("MotionName") == "4¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "4ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 choice4.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}	
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "4¹ø´©¸§");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "4ë²ˆëˆ„ë¦„");
 
 	if(GetObjValue("coin") > 0 && GetObjValue("Game") == OFF)
 	{				
 		SetObjValue("Game", ON);
-		SendMessage("", "¹ß±¤", "6 on");
+		SendMessage("", "ë°œê´‘", "6 on");
 		SendMessage("", "GlowFlicker", "4");		
 	}
 }
 
 choice5.pick()
 {
-	if(GetObjValue("MotionName") == "5¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "5ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 choice5.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}	
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "5¹ø´©¸§");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "5ë²ˆëˆ„ë¦„");
 
 	if(GetObjValue("coin") > 0 && GetObjValue("Game") == OFF)
 	{				
 		SetObjValue("Game", ON);
-		SendMessage("", "¹ß±¤", "5 on");
+		SendMessage("", "ë°œê´‘", "5 on");
 		SendMessage("", "GlowFlicker", "5");		
 	}
 }
 
 choice6.pick()
 {
-	if(GetObjValue("MotionName") == "6¹ø´©¸§" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "6ë²ˆëˆ„ë¦„" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 choice6.click()
 {	
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4"));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4"));
 		return;
 	}		
 	
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "6¹ø´©¸§");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "6ë²ˆëˆ„ë¦„");
 
 	if(GetObjValue("coin") > 0 && GetObjValue("Game") == OFF)
 	{				
 		SetObjValue("Game", ON);
-		SendMessage("", "¹ß±¤", "4 on");
+		SendMessage("", "ë°œê´‘", "4 on");
 		SendMessage("", "GlowFlicker", "6");		
 	}
 }
 
 changes.pick()
 {	
-	if(GetObjValue("MotionName") == "¹İÈ¯" || GetObjValue("MotionName") == "µ¿ÀüÅõÀÔ")
+	if(GetObjValue("MotionName") == "ë°˜í™˜" || GetObjValue("MotionName") == "ë™ì „íˆ¬ì…")
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
-		return "º¸±â";
+		return "ë³´ê¸°";
 
-	return "Àâ±â";
+	return "ì¡ê¸°";
 }
 
 changes.click()
 {
 	if(GetObjValue("Game") == ON)
 	{
-		SendMessage("", "Ä³½¬ÃÊ±âÈ­", "");
+		SendMessage("", "ìºì‰¬ì´ˆê¸°í™”", "");
 		return "";
 	}
 
 	if($G_LightFactor < $standard_light)
 	{
-		SendMessage("ÀÚ¸·", "¹®ÀÚÃâ·ÂÈÄ´ë±â", GetString("s4));
+		SendMessage("ìë§‰", "ë¬¸ìì¶œë ¥í›„ëŒ€ê¸°", GetString("s4));
 		return;
 	}	
 
 	if(GetObjValue("coin") == 0 || GetObjValue("Game") == ON)
 	{		
-		SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "ºó¹İÈ¯");	
+		SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë¹ˆë°˜í™˜");	
 		return;
 	}	
 
 	if(GetObjValue("coin") == 1)	
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü");			
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „");			
 	else	
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));						
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));						
 
-	RunScript("", "english_conv.o_ÀÚÆÇ±â_2");
+	RunScript("", "english_conv.o_ìíŒê¸°_2");
 
-	SendMessage("»ç¿îµå", "¿¬ÁÖ¸ØÃã", "½½·Ô¸Ó½Å½ÃÀÛ.wav");
-	SendMessage("", "Á¡µîÇÏ±â", "off");	
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼ë©ˆì¶¤", "ìŠ¬ë¡¯ë¨¸ì‹ ì‹œì‘.wav");
+	SendMessage("", "ì ë“±í•˜ê¸°", "off");	
 
 	SetObjValue("coin", 0);
-	$coin_½½·Ô¸Ó½Å = 0;
+	$coin_ìŠ¬ë¡¯ë¨¸ì‹  = 0;
 
-	SendMessage("", "¾Ö´Ï¸ŞÀÌ¼Ç", "¹İÈ¯");
+	SendMessage("", "ì• ë‹ˆë©”ì´ì…˜", "ë°˜í™˜");
 
 	for($i = 1; $i < 7; $i++)
 		SendMessage("", "TurnGlow", "hide " + $i);	
 }
 
-_ºüÂôÄÚ.¶ì¹Ù()
+_ë¹ ì°¡ì½”.ë ë°”()
 {
-	$bet_½½·Ô¸Ó½Å++;		
+	$bet_ìŠ¬ë¡¯ë¨¸ì‹ ++;		
 	SetObjValue("coin", 0);
-	$coin_½½·Ô¸Ó½Å = 0;
-	SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " ÀÚÆÇ±â_¾È´çÃ·.wav");	
+	$coin_ìŠ¬ë¡¯ë¨¸ì‹  = 0;
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ìíŒê¸°_ì•ˆë‹¹ì²¨.wav");	
 
 	SetTimer(1, "End");
 }
 
-_ºüÂôÄÚ.»Í°¡()
+_ë¹ ì°¡ì½”.ë½•ê°€()
 {
-	$bet_½½·Ô¸Ó½Å++;	
-	SendMessagE("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " ÀÚÆÇ±â_´çÃ·.wav");
+	$bet_ìŠ¬ë¡¯ë¨¸ì‹ ++;	
+	SendMessagE("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ìíŒê¸°_ë‹¹ì²¨.wav");
 
 
 	if(GetObjValue("coin") == 1)
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü");
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „");
 	else
-		SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));
+		SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));
 
-	RunScript("", "english_conv.o_ÀÚÆÇ±â_3");
+	RunScript("", "english_conv.o_ìíŒê¸°_3");
 
-	SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " µ¿Àü0" + GetObjValue("coin") + "°³.wav");
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ë™ì „0" + GetObjValue("coin") + "ê°œ.wav");
 
 	SetObjValue("coin", 0);
-	$coin_½½·Ô¸Ó½Å = 0;
+	$coin_ìŠ¬ë¡¯ë¨¸ì‹  = 0;
 
 	SetTimer(6, "End");
 }
 
-_ºüÂôÄÚ.»Í°¡»Í°¡()
+_ë¹ ì°¡ì½”.ë½•ê°€ë½•ê°€()
 {
-	$bet_½½·Ô¸Ó½Å++;	
-	SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " ÀÚÆÇ±â_´çÃ·.wav");
+	$bet_ìŠ¬ë¡¯ë¨¸ì‹ ++;	
+	SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ìíŒê¸°_ë‹¹ì²¨.wav");
 
 	SetObjValue("coin", GetObjValue("coin") * 4);
-	SendMessage("À¯Àú", "È¹µæ", "@µ¿Àü " + GetObjValue("coin"));
+	SendMessage("ìœ ì €", "íšë“", "@ë™ì „ " + GetObjValue("coin"));
 
-	RunScript("", "english_conv.o_ÀÚÆÇ±â_3");
+	RunScript("", "english_conv.o_ìíŒê¸°_3");
 
 	if(GetObjValue("coin") < 8)
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " µ¿Àü0" + GetObjValue("coin") + "°³.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ë™ì „0" + GetObjValue("coin") + "ê°œ.wav");
 	else if(GetObjValue("coin") < 11)
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " µ¿Àü08°³.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ë™ì „08ê°œ.wav");
 	else
-		SendMessage("»ç¿îµå", "¿¬ÁÖ3d", GetObjPos("") + " µ¿Àü15°³.wav");
+		SendMessage("ì‚¬ìš´ë“œ", "ì—°ì£¼3d", GetObjPos("") + " ë™ì „15ê°œ.wav");
 
 	SetObjValue("coin", 0);
-	$coin_½½·Ô¸Ó½Å = 0;
+	$coin_ìŠ¬ë¡¯ë¨¸ì‹  = 0;
 
 	SetTimer(6, "End");
 }
@@ -1167,6 +1167,6 @@ End()
 	for($i = 1; $i < 7; $i++)
 	{
 		SendMessage("", "TurnGlow", "hide " + $i);	
-		SendMessage("", "¹ß±¤", $i + " off");
+		SendMessage("", "ë°œê´‘", $i + " off");
 	}
 }
